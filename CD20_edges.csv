@@ -1,1 +1,42 @@
 source;target;kind
+
+
+07-01 Diesel engine and engine mounting;07-02 Fuel tank, supply and return circuit;S;Fuel pump and filter mounts to the engine
+07-01 Diesel engine and engine mounting;07-02 Fuel tank, supply and return circuit;H; supplies fuel
+07-01 Diesel engine and engine mounting;07-03 Engine air intake and filtration;S; mounts to engine
+07-01 Diesel engine and engine mounting;07-04 Exhaust / aftertreatment assembly;S; mounts to engine
+07-01 Diesel engine and engine mounting;07-04 Exhaust / aftertreatment assembly;T; hot exhaust gasses
+07-01 Diesel engine and engine mounting;07-05 Engine cooling and ventilation;S; radiator mounted to the engine
+07-01 Diesel engine and engine mounting;07-05 Engine cooling and ventilation;H; coolant in the radiators
+07-01 Diesel engine and engine mounting;07-05 Engine cooling and ventilation;T; coolant temperature in the radiators
+07-01 Diesel engine and engine mounting;07-05 Engine cooling and ventilation;L; water pump and fan driven by engine belt (asuming fan is belt driven)
+07-01 Diesel engine and engine mounting;07-06 Engine starter, alternator and engine ECU;S; starter and alternator mounted to the engine
+07-01 Diesel engine and engine mounting;07-06 Engine starter, alternator and engine ECU;L; starter tansfering load to engine fly wheel
+07-01 Diesel engine and engine mounting;07-06 Engine starter, alternator and engine ECU;I; ECU getting engine data
+07-01 Diesel engine and engine mounting;07-06 Engine starter, alternator and engine ECU;E; ECU powering injectors and glow plugs
+07-02 Fuel tank, supply and return circuit;07-06 Engine starter, alternator and engine ECU;I; ECU getting fuel level data
+07-02 Fuel tank, supply and return circuit;07-06 Engine starter, alternator and engine ECU;E; Fuel pump powered trough ECU and Relays
+07-03 Engine air intake and filtration;07-06 Engine starter, alternator and engine ECU;I; air temp sensor in intake
+07-04 Exhaust / aftertreatment assembly;07-06 Engine starter, alternator and engine ECU;I; Lambda sensor in exhaust
+07-05 Engine cooling and ventilation;07-06 Engine starter, alternator and engine ECU;I; coolant temp signal, cooling fan controll
+
+
+08-01 400 Vac supply inlet and main isolation;08-02 AC protection / distribution and LCL filter;E; 400 V from inlet into distribution part 8 is still work in progress
+08-01 400 Vac supply inlet and main isolation;08-07 High-voltage cabling, connectors and EMC bonding;E; supply cables carry power from inlet
+08-02 AC protection / distribution and LCL filter;08-03 Active front end (AC/DC converter);E; filtered AC to front end
+08-02 AC protection / distribution and LCL filter;08-07 High-voltage cabling, connectors and EMC bonding;E; cables carry power from distribution
+08-03 Active front end (AC/DC converter);08-04 DC link, precharge and contactors;I; DC link voltage feedback to front end
+08-03 Active front end (AC/DC converter);08-04 DC link, precharge and contactors;E; front end charging the DC link
+08-03 Active front end (AC/DC converter);08-07 High-voltage cabling, connectors and EMC bonding;E; cables carry power to front end
+08-03 Active front end (AC/DC converter);08-09 Battery interface / battery pack and energy management;I; energy management sets power from grid
+08-04 DC link, precharge and contactors;08-06 Main motor inverter / controller;E; DC link feeds inverter
+08-04 DC link, precharge and contactors;08-07 High-voltage cabling, connectors and EMC bonding;E; DC cables carry power from DC link
+08-04 DC link, precharge and contactors;08-08 DC/DC converters for low-voltage supply;E; DC link feeds DC/DC converter
+08-04 DC link, precharge and contactors;08-09 Battery interface / battery pack and energy management;I; contactor and precharge control
+08-04 DC link, precharge and contactors;08-09 Battery interface / battery pack and energy management;E; battery connected to DC link
+08-05 PM electric motor and mounting;08-06 Main motor inverter / controller;I; motor speed and temp signal to inverter
+08-05 PM electric motor and mounting;08-06 Main motor inverter / controller;E; inverter powering the motor
+08-05 PM electric motor and mounting;08-07 High-voltage cabling, connectors and EMC bonding;E; motor cables and earth bonding to motor housing
+08-06 Main motor inverter / controller;08-07 High-voltage cabling, connectors and EMC bonding;E; cables carry power from inverter
+08-07 High-voltage cabling, connectors and EMC bonding;08-08 DC/DC converters for low-voltage supply;E; cables carry power to DC/DC
+08-07 High-voltage cabling, connectors and EMC bonding;08-09 Battery interface / battery pack and energy management;E; cables carry power to and from battery
