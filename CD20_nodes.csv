@@ -1,0 +1,111 @@
+name;kind;labels;parent
+01 Undercarriage and travel;component;group;
+02 Upper carriage and stability;component;group;
+03 Leader and positioning;component;group;
+04 Drilling and working equipment;component;group;
+05 Winch and rope handling;component;group;
+06 Hydraulic power and distribution;component;group;
+07 Diesel prime mover and fuel;component;group;
+08 Electric prime mover and HV power;component;group;
+09 Cooling and thermal management;component;group;
+10 Low-voltage electrical installation;component;group;
+11 Automation, operator interface and data;component;group;
+12 Safety and protective functions;component;group;
+01-01 Crawler chassis and cross-frame;component;C;01 Undercarriage and travel
+01-02 Left and right track assemblies (chains, shoes, rollers, idlers);component;C;01 Undercarriage and travel
+01-03 Track tensioning assemblies;component;C;01 Undercarriage and travel
+01-04 Track drive motors and reduction gears;component;C;01 Undercarriage and travel
+01-05 Slewing ring and mounting interface;component;C;01 Undercarriage and travel
+01-06 Hydraulic rotary swivel / centre joint;component;C;01 Undercarriage and travel
+02-01 Main welded upper frame and mounting interfaces;component;M;02 Upper carriage and stability
+02-02 Slew drive motor, gearbox and pinion;component;C;02 Upper carriage and stability
+02-03 Front and rear stabilisers / outriggers;component;C;02 Upper carriage and stability
+02-04 Outrigger cylinders, feet and locking devices;component;C;02 Upper carriage and stability
+02-05 Ballast / counterweight and retainers;component;M;02 Upper carriage and stability
+02-06 Sliding table and guide mechanism;component;C;02 Upper carriage and stability
+02-07 Sliding-table hydraulic cylinders;component;C;02 Upper carriage and stability
+02-08 Guards, access panels and service supports;component;M;02 Upper carriage and stability
+03-01 Leader base / tilting piece and pivot joints;component;C;03 Leader and positioning
+03-02 Leader sections and bolted joints;component;C;03 Leader and positioning
+03-03 Leader raising / tilting cylinders;component;C;03 Leader and positioning
+03-04 Leader alignment and positioning linkages;component;C;03 Leader and positioning
+03-05 Leader guide rails / wear elements;component;C;03 Leader and positioning
+03-06 Top jib / crown structure and sheaves;component;C;03 Leader and positioning
+03-07 Leader transport supports and locking provisions;component;C;03 Leader and positioning
+04-01 Rotary head / drill drive assembly;component;C;04 Drilling and working equipment
+04-02 Rotary head hydraulic motors and gearing;component;C;04 Drilling and working equipment
+04-03 Rack-and-pinion feed / pull-down drive;component;C;04 Drilling and working equipment
+04-04 Rotary head carriage and guide rollers;component;C;04 Drilling and working equipment
+04-05 Casing / tube clamping frame;component;C;04 Drilling and working equipment
+04-06 Clamping jaws, sliders and cylinders;component;C;04 Drilling and working equipment
+04-07 Drilling tools, casing and adapters;component;O;04 Drilling and working equipment
+04-08 Grout / concrete connection and tooling interfaces;component;O;04 Drilling and working equipment
+05-01 Main / auxiliary winch assembly (as configured);component;M;05 Winch and rope handling
+05-02 Winch hydraulic drive and brake;component;C;05 Winch and rope handling
+05-03 Wire rope, hook and termination;component;M;05 Winch and rope handling
+05-04 Sheaves, rope guides and guards;component;C;05 Winch and rope handling
+05-05 Winch holding and overload protection interfaces;component;C;05 Winch and rope handling
+06-01 Main hydraulic pump set;component;M;06 Hydraulic power and distribution
+06-02 Pump drive gearbox / mechanical coupling;component;M;06 Hydraulic power and distribution
+06-03 Pilot / auxiliary hydraulic pump circuit;component;M;06 Hydraulic power and distribution
+06-04 Hydraulic reservoir, breathers and level indication;component;C;06 Hydraulic power and distribution
+06-05 Pressure, return and case-drain filtration;component;C;06 Hydraulic power and distribution
+06-06 Main proportional valve manifolds;component;M;06 Hydraulic power and distribution
+06-07 Auxiliary / function-selection manifolds;component;C;06 Hydraulic power and distribution
+06-08 Load-holding, relief and check valves;component;C;06 Hydraulic power and distribution
+06-09 Pipes, hoses, fittings and bulkhead interfaces;component;M;06 Hydraulic power and distribution
+06-10 Hydraulic pressure / temperature monitoring;component;C;06 Hydraulic power and distribution
+07-01 Diesel engine and engine mounting;component;D;07 Diesel prime mover and fuel
+07-02 Fuel tank, supply and return circuit;component;D;07 Diesel prime mover and fuel
+07-03 Engine air intake and filtration;component;D;07 Diesel prime mover and fuel
+07-04 Exhaust / aftertreatment assembly;component;D;07 Diesel prime mover and fuel
+07-05 Engine cooling and ventilation;component;D;07 Diesel prime mover and fuel
+07-06 Engine starter, alternator and engine ECU;component;D;07 Diesel prime mover and fuel
+08-01 400 Vac supply inlet and main isolation;component;E;08 Electric prime mover and HV power
+08-02 AC protection / distribution and LCL filter;component;E;08 Electric prime mover and HV power
+08-03 Active front end (AC/DC converter);component;E;08 Electric prime mover and HV power
+08-04 DC link, precharge and contactors;component;E;08 Electric prime mover and HV power
+08-05 PM electric motor and mounting;component;E;08 Electric prime mover and HV power
+08-06 Main motor inverter / controller;component;E;08 Electric prime mover and HV power
+08-07 High-voltage cabling, connectors and EMC bonding;component;E;08 Electric prime mover and HV power
+08-08 DC/DC converters for low-voltage supply;component;E;08 Electric prime mover and HV power
+08-09 Battery interface / battery pack and energy management;component;O;08 Electric prime mover and HV power
+09-01 Hydraulic oil cooler and fan;component;M;09 Cooling and thermal management
+09-02 Hydraulic cooling bypass / temperature control;component;M;09 Cooling and thermal management
+09-03 Engine coolant loop and radiator;component;D;09 Cooling and thermal management
+09-04 Glycol coolant pump, reservoir and piping;component;E;09 Cooling and thermal management
+09-05 Electric motor / drive liquid cooling circuit;component;E;09 Cooling and thermal management
+09-06 Glycol cooler and fan;component;E;09 Cooling and thermal management
+09-07 Variable-speed drives for cooling and auxiliary pumps;component;E;09 Cooling and thermal management
+09-08 Temperature sensors and thermal alarms;component;M;09 Cooling and thermal management
+10-01 24 V battery and distribution / protection;component;M;10 Low-voltage electrical installation
+10-02 Control cabinet(s), junction boxes and enclosures;component;M;10 Low-voltage electrical installation
+10-03 Machine wiring harnesses and connectors;component;M;10 Low-voltage electrical installation
+10-04 Lighting, warning beacons and audible signals;component;C;10 Low-voltage electrical installation
+10-05 Grounding, bonding and EMC provisions;component;M;10 Low-voltage electrical installation
+10-06 Power supply monitoring and diagnostics;component;M;10 Low-voltage electrical installation
+11-01 Main PLC / machine controller;component;M;11 Automation, operator interface and data
+11-02 Remote I/O modules and CAN networks;component;M;11 Automation, operator interface and data
+11-03 Operator HMI / display and controls;component;M;11 Automation, operator interface and data
+11-04 Radio remote-control transmitter and receiver;component;C;11 Automation, operator interface and data
+11-05 Position, speed, pressure and load sensors;component;M;11 Automation, operator interface and data
+11-06 Proportional valve control and motion logic;component;M;11 Automation, operator interface and data
+11-07 Prime mover / power management software;component;M;11 Automation, operator interface and data
+11-08 Diagnostics, alarms and event logging;component;M;11 Automation, operator interface and data
+11-09 Remote access / telemetry interface;component;O;11 Automation, operator interface and data
+12-01 Emergency-stop devices and stop logic;component;M;12 Safety and protective functions
+12-02 Motion interlocks and limit switches;component;M;12 Safety and protective functions
+12-03 Load holding and safe hydraulic states;component;C;12 Safety and protective functions
+12-04 Stability / operating envelope supervision;component;M;12 Safety and protective functions
+12-05 Guards, access protection and warning labels;component;M;12 Safety and protective functions
+12-06 HV isolation, discharge and electrical protection;component;E;12 Safety and protective functions
+12-07 Drive fault response / safe torque-off interface;component;E;12 Safety and protective functions
+12-08 Emergency recovery / manual lowering provisions;component;M;12 Safety and protective functions
+Organisation;organisation;group;
+Fundex Middelburg;organisation;org;Organisation
+Hydrauvision Schoondijke;organisation;org;Organisation
+Hydrauvision Yerseke;organisation;org;Organisation
+Hydrauvision Raamsdonksveer;organisation;org;Organisation
+Hydrauvision IJmuiden;organisation;org;Organisation
+Technotron Schoondijke;organisation;org;Organisation
+Technotron Heerenveen;organisation;org;Organisation
