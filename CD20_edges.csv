@@ -45,14 +45,20 @@ source;target;kind
 11-02 Remote I/O modules and CAN networks;11-01 Main PLC / machine controller;I;I/O modules send input status back to the PLC
 11-01 Main PLC / machine controller;11-03 Operator HMI / display and controls;I;PLC sends machine status to the HMI display
 11-03 Operator HMI / display and controls;11-01 Main PLC / machine controller;I;operator inputs from the HMI go to the PLC
-11-04 Radio remote-control transmitter and receiver;11-01 Main PLC / machine controller;I;radio receiver passes operator commands to the PLC (to check)
+11-04 Radio remote-control transmitter and receiver;11-01 Main PLC / machine controller;I;radio receiver passes operator commands to the PLC
 11-05 Position, speed, pressure and load sensors;11-01 Main PLC / machine controller;I;sensor signals go to the PLC (directly or via the I/O modules, to check)
 11-01 Main PLC / machine controller;11-06 Proportional valve control and motion logic;I;PLC runs the motion logic and valve control
 11-05 Position, speed, pressure and load sensors;11-06 Proportional valve control and motion logic;I;position and pressure feedback used in the motion logic
-11-01 Main PLC / machine controller;11-07 Prime mover / power management software;I;power management software runs on / is coordinated by the PLC (to check)
-11-05 Position, speed, pressure and load sensors;11-07 Prime mover / power management software;I;speed, pressure and load feedback used for power management (to check)
+11-01 Main PLC / machine controller;11-07 Prime mover / power management software;I;power management software runs on / is coordinated by the PLC 
+11-05 Position, speed, pressure and load sensors;11-07 Prime mover / power management software;I;speed, pressure and load feedback used for power management
 11-01 Main PLC / machine controller;11-08 Diagnostics, alarms and event logging;I;PLC faults and events go to diagnostics and the event log
 11-08 Diagnostics, alarms and event logging;11-03 Operator HMI / display and controls;I;alarms shown on the HMI
-11-08 Diagnostics, alarms and event logging;11-09 Remote access / telemetry interface;I;diagnostic and event data sent to the remote access / telemetry interface (optional)
-11-09 Remote access / telemetry interface;11-01 Main PLC / machine controller;I;remote access to the machine controller (optional, to check)
+11-08 Diagnostics, alarms and event logging;11-09 Remote access / telemetry interface;I;diagnostic and event data sent to the remote access / telemetry interface
+11-09 Remote access / telemetry interface;11-01 Main PLC / machine controller;I;remote access to the machine controller 
 
+12-01 Emergency-stop devices and stop logic;12-07 Drive fault response / safe torque-off interface;I;emergency stop triggers the drive fault response / safe torque-off 
+12-02 Motion interlocks and limit switches;12-03 Load holding and safe hydraulic states;I;interlock trip holds the hydraulics in a safe state
+12-04 Stability / operating envelope supervision;12-02 Motion interlocks and limit switches;I;envelope supervision triggers the motion interlocks 
+12-05 Guards, access protection and warning labels;12-02 Motion interlocks and limit switches;I;guard and access switches feed the interlocks 
+12-07 Drive fault response / safe torque-off interface;12-06 HV isolation, discharge and electrical protection;I;drive fault triggers HV isolation and discharge
+12-08 Emergency recovery / manual lowering provisions;12-03 Load holding and safe hydraulic states;H;manual lowering opens the load-holding valves
