@@ -102,10 +102,23 @@ name;kind;labels;parent
 12-07 Drive fault response / safe torque-off interface;component;E;12 Safety and protective functions
 12-08 Emergency recovery / manual lowering provisions;component;M;12 Safety and protective functions
 Organisation;organisation;group;
-Fundex Middelburg;organisation;org;Organisation
-Hydrauvision Schoondijke;organisation;org;Organisation
-Hydrauvision Yerseke;organisation;org;Organisation
-Hydrauvision Raamsdonksveer;organisation;org;Organisation
-Hydrauvision IJmuiden;organisation;org;Organisation
-Technotron Schoondijke;organisation;org;Organisation
-Technotron Heerenveen;organisation;org;Organisation
+Fundex Equipment;organisation;company;Organisation
+Fundex - Engineering;organisation;Middelburg;Fundex Equipment
+Fundex - Manufacturing and assembly;organisation;Middelburg;Fundex Equipment
+Fundex - Commissioning and service;organisation;Middelburg;Fundex Equipment
+Hydrauvision;organisation;company;Organisation
+Hydrauvision - Hydraulic systems;organisation;Schoondijke,Raamsdonksveer;Hydrauvision
+Hydrauvision - Mechanical and structural engineering;organisation;Schoondijke,Raamsdonksveer;Hydrauvision
+Hydrauvision - Industrial automation and software;organisation;Schoondijke,Raamsdonksveer;Hydrauvision
+Hydrauvision - Drive and power systems;organisation;unknown;Hydrauvision
+Hydrauvision - System engineering and integration;organisation;unknown;Hydrauvision
+Hydrauvision - Assembly and service;organisation;Schoondijke,Raamsdonksveer,Dordrecht,IJmuiden,Yerseke,Zele;Hydrauvision
+Hydrauvision - Group shared services;organisation;Schoondijke;Hydrauvision
+Technotron;organisation;company;Organisation
+Technotron - Electrical and instrumentation engineering;organisation;Schoondijke,Raamsdonksveer;Technotron
+Technotron - Automation and controls;organisation;Schoondijke,Raamsdonksveer;Technotron
+Technotron - Panels and commissioning;organisation;Schoondijke,Raamsdonksveer,Heerenveen;Technotron
+XYZ Dynamics;organisation;company;Organisation
+XYZ Dynamics - Electrification and mechatronics;organisation;Best;XYZ Dynamics
+Project management and system engineering;organisation;unknown;Organisation
+
