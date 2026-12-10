@@ -1,5 +1,26 @@
 source;target;kind
 
+05-01 Main / auxiliary winch assembly (as configured);05-03 Wire rope, hook and termination;L;pulls the rope
+05-03 Wire rope, hook and termination;05-04 Sheaves, rope guides and guards;L;rope tension to sheaves
+05-02 Winch hydraulic drive and brake;05-01 Main / auxiliary winch assembly (as configured);L; turns the winch drum
+05-02 Winch hydraulic drive and brake;05-01 Main / auxiliary winch assembly (as configured);S; drive housing is mounted to the winch assembly
+05-01 Main / auxiliary winch assembly (as configured);05-03 Wire rope, hook and termination;S; anchors the wire rope end to the winch drum
+05-01 Main / auxiliary winch assembly (as configured);05-04 Sheaves, rope guides and guards;S; winch frame supports the rope guide
+
+06-05 Pressure, return and case-drain filtration;06-04 Hydraulic reservoir, breathers and level indication;H; returns filtered oil directly to the reservoir
+06-02 Pump drive gearbox / mechanical coupling;06-01 Main hydraulic pump set;S; provides the mounting flange for the hydraulic pump
+06-03 Pilot / auxiliary hydraulic pump circuit;06-06 Main proportional valve manifolds;H; supplies pilot oil to operate the main manifold valves
+06-02 Pump drive gearbox / mechanical coupling;06-01 Main hydraulic pump set;L;drives the hydraulic pump
+06-04 Hydraulic reservoir, breathers and level indication;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;feeds oil to suction line
+06-09 Pipes, hoses, fittings and bulkhead interfaces;06-01 Main hydraulic pump set;H;feeds oil to the pump
+06-01 Main hydraulic pump set;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;feeds oil to the system
+06-09 Pipes, hoses, fittings and bulkhead interfaces;06-06 Main proportional valve manifolds;H;carries oil to the valve manifold
+06-06 Main proportional valve manifolds;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;carries oil to the system
+06-09 Pipes, hoses, fittings and bulkhead interfaces;06-06 Main proportional valve manifolds;S; inlet fitting is mechanically fastened to the manifold port
+06-09 Pipes, hoses, fittings and bulkhead interfaces;06-05 Pressure, return and case-drain filtration;H; carries returning oil to the return filter
+06-05 Pressure, return and case-drain filtration;06-04 Hydraulic reservoir, breathers and level indication;H; returns filtered oil to the reservoir
+06-05 Pressure, return and case-drain filtration;06-04 Hydraulic reservoir, breathers and level indication;H; returns filtered oil to the reservoir
+
 
 07-01 Diesel engine and engine mounting;07-02 Fuel tank, supply and return circuit;S;Fuel pump and filter mounts to the engine
 07-01 Diesel engine and engine mounting;07-02 Fuel tank, supply and return circuit;H; supplies fuel
