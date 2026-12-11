@@ -1,5 +1,30 @@
-source;target;kind
-
+source;target;kind;
+01-01 Crawler chassis and cross-frame;01-02 Left and right track assemblies (chains, shoes, rollers, idlers);S;The crawler chassis provides mounting points for the left and right track assemblies
+01-01 Crawler chassis and cross-frame;01-03 Track tensioning assemblies;S;The undercarriage structure provides mounting and reaction points for the track tensioners
+01-01 Crawler chassis and cross-frame;01-04 Track drive motors and reduction gears;S;The undercarriage supports the fixed drive motor and reduction gear housings
+01-01 Crawler chassis and cross-frame;01-05 Slewing ring and mounting interface;S;The cross-frame provides the lower mounting face for the slewing ring
+01-01 Crawler chassis and cross-frame;01-06 Hydraulic rotary swivel / centre joint;S;The undercarriage provides a fixed reference for the lower side of the rotary swivel
+01-02 Left and right track assemblies (chains, shoes, rollers, idlers);01-01 Crawler chassis and cross-frame;L;Ground support and traction forces pass from the tracks to the crawler chassis
+01-03 Track tensioning assemblies;01-02 Left and right track assemblies (chains, shoes, rollers, idlers);L;The tensioner loads the idler to maintain track-chain tension
+01-04 Track drive motors and reduction gears;01-01 Crawler chassis and cross-frame;L;Drive torque produces a reaction through the fixed gearbox mounts into the undercarriage
+01-04 Track drive motors and reduction gears;01-02 Left and right track assemblies (chains, shoes, rollers, idlers);L;The reduction gear transmits torque to the track drive sprocket
+01-04 Track drive motors and reduction gears;01-06 Hydraulic rotary swivel / centre joint;H;Travel motor return oil passes back through the rotary swivel if the travel circuit is routed through it
+01-05 Slewing ring and mounting interface;01-01 Crawler chassis and cross-frame;L;The slewing ring transfers upper structure forces and overturning moments to the cross-frame
+01-06 Hydraulic rotary swivel / centre joint;01-04 Track drive motors and reduction gears;H;The rotary swivel routes pressurised hydraulic oil to the track drive motors across the rotating joint
+02-01 Main welded upper frame and mounting interfaces;02-02 Slew drive motor, gearbox and pinion;S;The upper frame provides the mounting points for the slew drive motor and gearbox
+02-01 Main welded upper frame and mounting interfaces;02-03 Front and rear stabilisers / outriggers;S;The upper frame provides attachment points for the stabiliser assemblies
+02-01 Main welded upper frame and mounting interfaces;02-05 Ballast / counterweight and retainers;S;The upper frame provides mounting and retention points for the ballast
+02-01 Main welded upper frame and mounting interfaces;02-06 Sliding table and guide mechanism;S;The upper frame supports the sliding-table guide mechanism
+02-01 Main welded upper frame and mounting interfaces;02-07 Sliding-table hydraulic cylinders;S;The upper frame provides the fixed-side attachment for the sliding-table cylinders
+02-02 Slew drive motor, gearbox and pinion;02-01 Main welded upper frame and mounting interfaces;L;Slewing torque produces a reaction at the gearbox mounts on the upper frame
+02-03 Front and rear stabilisers / outriggers;02-01 Main welded upper frame and mounting interfaces;L;Ground reactions pass from the deployed outriggers into the frame through their mounting points
+02-03 Front and rear stabilisers / outriggers;02-04 Outrigger cylinders, feet and locking devices;S;The outrigger structure locates and supports the cylinders and locking hardware
+02-04 Outrigger cylinders, feet and locking devices;02-03 Front and rear stabilisers / outriggers;L;Ground reactions from the deployed feet pass through the cylinder or locking assembly into the outrigger structure
+02-05 Ballast / counterweight and retainers;02-01 Main welded upper frame and mounting interfaces;L;Ballast weight and inertial forces pass into the upper frame through its supports and retainers
+02-06 Sliding table and guide mechanism;02-01 Main welded upper frame and mounting interfaces;L;The sliding table transfers guide reaction forces into the upper frame
+02-06 Sliding table and guide mechanism;02-07 Sliding-table hydraulic cylinders;S;The moving table provides the attachment point for the moving end of the hydraulic cylinders
+02-07 Sliding-table hydraulic cylinders;02-06 Sliding table and guide mechanism;L;The cylinders apply push and pull forces to move the sliding table
+02-08 Guards, access panels and service supports;02-01 Main welded upper frame and mounting interfaces;S;The guards, access panels and service supports attach to the upper frame at mounting points
 03-01 Leader base / tilting piece and pivot joints;03-02 Leader sections and bolted joints;S;leader sections are bolted to the base and tilting piece
 03-01 Leader base / tilting piece and pivot joints;03-04 Leader alignment and positioning linkages;S;leader base and tilting piece are connected to the alignment linkages
 03-02 Leader sections and bolted joints;03-03 Leader raising / tilting cylinders;S;leader sections are connected to the raising and tilting cylinders
@@ -9,7 +34,6 @@ source;target;kind
 03-02 Leader sections and bolted joints;03-03 Leader raising / tilting cylinders;L;leader sections are raised and tilted by the cylinders
 03-02 Leader sections and bolted joints;03-07 Leader transport supports and locking provisions;L;leader sections are supported and locked for transport
 03-01 Leader base / tilting piece and pivot joints;03-02 Leader sections and bolted joints;L;main load path when fully erected
-
 04-01 Rotary head / drill drive assembly;04-02 Rotary head hydraulic motors and gearing;L;rotary head is driven by the hydraulic motors
 04-01 Rotary head / drill drive assembly;04-03 Rack-and-pinion feed / pull-down drive;L;feeds the drill
 04-01 Rotary head / drill drive assembly;04-03 Rack-and-pinion feed / pull-down drive;S;bolted on the head
@@ -24,14 +48,12 @@ source;target;kind
 04-05 Casing / tube clamping frame;04-06 Clamping jaws, sliders and cylinders;S;clamping jaws are mounted to the clamping frame
 04-06 Clamping jaws, sliders and cylinders;04-07 Drilling tools, casing and adapters;L;clamping jaws hold the casing / tube
 04-07 Drilling tools, casing and adapters;04-08 Grout / concrete connection and tooling interfaces;S;concrete connection is mounted to the drilling tools
-
 05-01 Main / auxiliary winch assembly (as configured);05-03 Wire rope, hook and termination;L;pulls the rope
 05-03 Wire rope, hook and termination;05-04 Sheaves, rope guides and guards;L;rope tension to sheaves
 05-02 Winch hydraulic drive and brake;05-01 Main / auxiliary winch assembly (as configured);L; turns the winch drum
 05-02 Winch hydraulic drive and brake;05-01 Main / auxiliary winch assembly (as configured);S; drive housing is mounted to the winch assembly
 05-01 Main / auxiliary winch assembly (as configured);05-03 Wire rope, hook and termination;S; anchors the wire rope end to the winch drum
 05-01 Main / auxiliary winch assembly (as configured);05-04 Sheaves, rope guides and guards;S; winch frame supports the rope guide
-
 06-05 Pressure, return and case-drain filtration;06-04 Hydraulic reservoir, breathers and level indication;H; returns filtered oil directly to the reservoir
 06-02 Pump drive gearbox / mechanical coupling;06-01 Main hydraulic pump set;S; provides the mounting flange for the hydraulic pump
 06-03 Pilot / auxiliary hydraulic pump circuit;06-06 Main proportional valve manifolds;H; supplies pilot oil to operate the main manifold valves
@@ -45,8 +67,6 @@ source;target;kind
 06-09 Pipes, hoses, fittings and bulkhead interfaces;06-05 Pressure, return and case-drain filtration;H; carries returning oil to the return filter
 06-05 Pressure, return and case-drain filtration;06-04 Hydraulic reservoir, breathers and level indication;H; returns filtered oil to the reservoir
 06-05 Pressure, return and case-drain filtration;06-04 Hydraulic reservoir, breathers and level indication;H; returns filtered oil to the reservoir
-
-
 07-01 Diesel engine and engine mounting;07-02 Fuel tank, supply and return circuit;S;Fuel pump and filter mounts to the engine
 07-01 Diesel engine and engine mounting;07-02 Fuel tank, supply and return circuit;H; supplies fuel
 07-01 Diesel engine and engine mounting;07-03 Engine air intake and filtration;S; mounts to engine
@@ -65,8 +85,6 @@ source;target;kind
 07-03 Engine air intake and filtration;07-06 Engine starter, alternator and engine ECU;I; air temp sensor in intake
 07-04 Exhaust / aftertreatment assembly;07-06 Engine starter, alternator and engine ECU;I; Lambda sensor in exhaust
 07-05 Engine cooling and ventilation;07-06 Engine starter, alternator and engine ECU;I; coolant temp signal, cooling fan controll
-
-
 08-01 400 Vac supply inlet and main isolation;08-02 AC protection / distribution and LCL filter;E; 400 V from inlet into distribution part 8 is still work in progress
 08-01 400 Vac supply inlet and main isolation;08-07 High-voltage cabling, connectors and EMC bonding;E; supply cables carry power from inlet
 08-02 AC protection / distribution and LCL filter;08-03 Active front end (AC/DC converter);E; filtered AC to front end
@@ -86,7 +104,6 @@ source;target;kind
 08-06 Main motor inverter / controller;08-07 High-voltage cabling, connectors and EMC bonding;E; cables carry power from inverter
 08-07 High-voltage cabling, connectors and EMC bonding;08-08 DC/DC converters for low-voltage supply;E; cables carry power to DC/DC
 08-07 High-voltage cabling, connectors and EMC bonding;08-09 Battery interface / battery pack and energy management;E; cables carry power to and from battery
-
 11-01 Main PLC / machine controller;11-02 Remote I/O modules and CAN networks;I;PLC sends commands to the I/O modules over CAN
 11-02 Remote I/O modules and CAN networks;11-01 Main PLC / machine controller;I;I/O modules send input status back to the PLC
 11-01 Main PLC / machine controller;11-03 Operator HMI / display and controls;I;PLC sends machine status to the HMI display
@@ -101,7 +118,6 @@ source;target;kind
 11-08 Diagnostics, alarms and event logging;11-03 Operator HMI / display and controls;I;alarms shown on the HMI
 11-08 Diagnostics, alarms and event logging;11-09 Remote access / telemetry interface;I;diagnostic and event data sent to the remote access / telemetry interface
 11-09 Remote access / telemetry interface;11-01 Main PLC / machine controller;I;remote access to the machine controller 
-
 12-01 Emergency-stop devices and stop logic;12-07 Drive fault response / safe torque-off interface;I;emergency stop triggers the drive fault response / safe torque-off 
 12-02 Motion interlocks and limit switches;12-03 Load holding and safe hydraulic states;I;interlock trip holds the hydraulics in a safe state
 12-04 Stability / operating envelope supervision;12-02 Motion interlocks and limit switches;I;envelope supervision triggers the motion interlocks 
