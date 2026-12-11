@@ -1,5 +1,30 @@
 source;target;kind
 
+03-01 Leader base / tilting piece and pivot joints;03-02 Leader sections and bolted joints;S;leader sections are bolted to the base and tilting piece
+03-01 Leader base / tilting piece and pivot joints;03-04 Leader alignment and positioning linkages;S;leader base and tilting piece are connected to the alignment linkages
+03-02 Leader sections and bolted joints;03-03 Leader raising / tilting cylinders;S;leader sections are connected to the raising and tilting cylinders
+03-02 Leader sections and bolted joints;03-05 Leader guide rails / wear elements;S;leader sections are connected to the guide rails and wear elements
+03-02 Leader sections and bolted joints;03-06 Top jib / crown structure and sheaves;S;top jib is bolted to the leader sections
+03-02 Leader sections and bolted joints;03-07 Leader transport supports and locking provisions;S;leader lies on these when folded for transport
+03-02 Leader sections and bolted joints;03-03 Leader raising / tilting cylinders;L;leader sections are raised and tilted by the cylinders
+03-02 Leader sections and bolted joints;03-07 Leader transport supports and locking provisions;L;leader sections are supported and locked for transport
+03-01 Leader base / tilting piece and pivot joints;03-02 Leader sections and bolted joints;L;main load path when fully erected
+
+04-01 Rotary head / drill drive assembly;04-02 Rotary head hydraulic motors and gearing;L;rotary head is driven by the hydraulic motors
+04-01 Rotary head / drill drive assembly;04-03 Rack-and-pinion feed / pull-down drive;L;feeds the drill
+04-01 Rotary head / drill drive assembly;04-03 Rack-and-pinion feed / pull-down drive;S;bolted on the head
+04-01 Rotary head / drill drive assembly;04-04 Rotary head carriage and guide rollers;L;sits in the carriage and is guided by the rollers
+04-01 Rotary head / drill drive assembly;04-04 Rotary head carriage and guide rollers;S;sits in the carriage and is guided by the rollers
+04-01 Rotary head / drill drive assembly;04-05 Casing / tube clamping frame;S;clamping frame is mounted to the rotary head
+04-01 Rotary head / drill drive assembly;04-06 Clamping jaws, sliders and cylinders;S;clamping jaws are mounted to the clamping frame
+04-02 Rotary head hydraulic motors and gearing;04-04 Rotary head carriage and guide rollers;S;hydraulic motors are mounted to the carriage
+04-03 Rack-and-pinion feed / pull-down drive;04-07 Drilling tools, casing and adapters;L;pulls the drill string down
+04-04 Rotary head carriage and guide rollers;04-07 Drilling tools, casing and adapters;L;guides the drill string down
+04-05 Casing / tube clamping frame;04-06 Clamping jaws, sliders and cylinders;L;jaws sit on the frame
+04-05 Casing / tube clamping frame;04-06 Clamping jaws, sliders and cylinders;S;clamping jaws are mounted to the clamping frame
+04-06 Clamping jaws, sliders and cylinders;04-07 Drilling tools, casing and adapters;L;clamping jaws hold the casing / tube
+04-07 Drilling tools, casing and adapters;04-08 Grout / concrete connection and tooling interfaces;S;concrete connection is mounted to the drilling tools
+
 05-01 Main / auxiliary winch assembly (as configured);05-03 Wire rope, hook and termination;L;pulls the rope
 05-03 Wire rope, hook and termination;05-04 Sheaves, rope guides and guards;L;rope tension to sheaves
 05-02 Winch hydraulic drive and brake;05-01 Main / auxiliary winch assembly (as configured);L; turns the winch drum
