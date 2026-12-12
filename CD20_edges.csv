@@ -104,23 +104,92 @@ source;target;kind;
 08-06 Main motor inverter / controller;08-07 High-voltage cabling, connectors and EMC bonding;E; cables carry power from inverter
 08-07 High-voltage cabling, connectors and EMC bonding;08-08 DC/DC converters for low-voltage supply;E; cables carry power to DC/DC
 08-07 High-voltage cabling, connectors and EMC bonding;08-09 Battery interface / battery pack and energy management;E; cables carry power to and from battery
+11-01 Main PLC / machine controller;07-06 Engine starter, alternator and engine ECU;I;engine data and fault codes over CAN
+11-01 Main PLC / machine controller;08-06 Main motor inverter / controller;I;inverter status and fault codes over CAN
+11-01 Main PLC / machine controller;09-01 Hydraulic oil cooler and fan;I;fan control for the hydraulic oil cooler
+11-01 Main PLC / machine controller;09-02 Hydraulic cooling bypass / temperature control;I;temperature control of the cooling bypass
+11-01 Main PLC / machine controller;09-07 Variable-speed drives for cooling and auxiliary pumps;I;speed commands to the cooling and auxiliary drives
+11-01 Main PLC / machine controller;10-01 24 V battery and distribution / protection;E;PLC powered from the 24 V system
+11-01 Main PLC / machine controller;10-02 Control cabinet(s), junction boxes and enclosures;S;PLC is mounted in the control cabinet
 11-01 Main PLC / machine controller;11-02 Remote I/O modules and CAN networks;I;PLC sends commands to the I/O modules over CAN
-11-02 Remote I/O modules and CAN networks;11-01 Main PLC / machine controller;I;I/O modules send input status back to the PLC
 11-01 Main PLC / machine controller;11-03 Operator HMI / display and controls;I;PLC sends machine status to the HMI display
-11-03 Operator HMI / display and controls;11-01 Main PLC / machine controller;I;operator inputs from the HMI go to the PLC
-11-04 Radio remote-control transmitter and receiver;11-01 Main PLC / machine controller;I;radio receiver passes operator commands to the PLC
-11-05 Position, speed, pressure and load sensors;11-01 Main PLC / machine controller;I;sensor signals go to the PLC (directly or via the I/O modules, to check)
 11-01 Main PLC / machine controller;11-06 Proportional valve control and motion logic;I;PLC runs the motion logic and valve control
-11-05 Position, speed, pressure and load sensors;11-06 Proportional valve control and motion logic;I;position and pressure feedback used in the motion logic
-11-01 Main PLC / machine controller;11-07 Prime mover / power management software;I;power management software runs on / is coordinated by the PLC 
-11-05 Position, speed, pressure and load sensors;11-07 Prime mover / power management software;I;speed, pressure and load feedback used for power management
+11-01 Main PLC / machine controller;11-07 Prime mover / power management software;I;power management software runs on / is coordinated by the PLC
 11-01 Main PLC / machine controller;11-08 Diagnostics, alarms and event logging;I;PLC faults and events go to diagnostics and the event log
+11-01 Main PLC / machine controller;12-01 Emergency-stop devices and stop logic;I;a PLC fault can trigger the stop logic
+11-01 Main PLC / machine controller;12-02 Motion interlocks and limit switches;I;PLC reads and acts on the interlock status
+11-02 Remote I/O modules and CAN networks;05-02 Winch hydraulic drive and brake;E;brake release output from the I/O modules
+11-02 Remote I/O modules and CAN networks;06-06 Main proportional valve manifolds;E;I/O outputs drive the valve coils
+11-02 Remote I/O modules and CAN networks;06-07 Auxiliary / function-selection manifolds;E;I/O outputs drive the valve coils
+11-02 Remote I/O modules and CAN networks;10-01 24 V battery and distribution / protection;E;I/O modules powered from the 24 V system
+11-02 Remote I/O modules and CAN networks;10-02 Control cabinet(s), junction boxes and enclosures;S;I/O modules mounted in the junction boxes
+11-02 Remote I/O modules and CAN networks;10-03 Machine wiring harnesses and connectors;E;I/O signals and supply run through the machine harnesses
+11-02 Remote I/O modules and CAN networks;10-04 Lighting, warning beacons and audible signals;E;I/O outputs switch the beacons and horn
+11-02 Remote I/O modules and CAN networks;11-01 Main PLC / machine controller;I;I/O modules send input status back to the PLC
+11-03 Operator HMI / display and controls;02-01 Main welded upper frame and mounting interfaces;S;operator console mounted on the upper frame
+11-03 Operator HMI / display and controls;10-01 24 V battery and distribution / protection;E;HMI powered from the 24 V system
+11-03 Operator HMI / display and controls;11-01 Main PLC / machine controller;I;operator inputs from the HMI go to the PLC
+11-04 Radio remote-control transmitter and receiver;10-01 24 V battery and distribution / protection;E;radio receiver powered from the 24 V system
+11-04 Radio remote-control transmitter and receiver;11-01 Main PLC / machine controller;I;radio receiver passes operator commands to the PLC
+11-04 Radio remote-control transmitter and receiver;12-01 Emergency-stop devices and stop logic;I;emergency stop signal from the radio remote
+11-05 Position, speed, pressure and load sensors;02-03 Front and rear stabilisers / outriggers;I;outrigger position and ground contact measured
+11-05 Position, speed, pressure and load sensors;03-01 Leader base / tilting piece and pivot joints;S;leader inclination sensors mounted on the leader base
+11-05 Position, speed, pressure and load sensors;04-01 Rotary head / drill drive assembly;I;rotary head speed and torque pressure measured
+11-05 Position, speed, pressure and load sensors;04-04 Rotary head carriage and guide rollers;S;depth encoder mounted on the rotary head carriage
+11-05 Position, speed, pressure and load sensors;05-01 Main / auxiliary winch assembly (as configured);I;winch rope payout and line pull measured
+11-05 Position, speed, pressure and load sensors;06-10 Hydraulic pressure / temperature monitoring;I;hydraulic pressure and temperature values
+11-05 Position, speed, pressure and load sensors;09-08 Temperature sensors and thermal alarms;I;temperature values from the thermal sensors
+11-05 Position, speed, pressure and load sensors;11-01 Main PLC / machine controller;I;sensor signals go to the PLC
+11-05 Position, speed, pressure and load sensors;11-06 Proportional valve control and motion logic;I;position and pressure feedback used in the motion logic
+11-05 Position, speed, pressure and load sensors;11-07 Prime mover / power management software;I;speed, pressure and load feedback used for power management
+11-05 Position, speed, pressure and load sensors;12-04 Stability / operating envelope supervision;I;load, position and tilt data for the envelope supervision
+11-06 Proportional valve control and motion logic;06-01 Main hydraulic pump set;I;pump control signal (flow / displacement)
+11-06 Proportional valve control and motion logic;06-06 Main proportional valve manifolds;I;valve currents / commands for the main proportional valves
+11-06 Proportional valve control and motion logic;06-07 Auxiliary / function-selection manifolds;I;function selection commands for the auxiliary manifolds
+11-06 Proportional valve control and motion logic;12-02 Motion interlocks and limit switches;I;motion logic is blocked by the interlocks
+11-06 Proportional valve control and motion logic;12-04 Stability / operating envelope supervision;I;motion logic is limited by the envelope supervision
+11-07 Prime mover / power management software;06-01 Main hydraulic pump set;I;pump torque limit so the prime mover does not stall
+11-07 Prime mover / power management software;07-06 Engine starter, alternator and engine ECU;I;speed and torque request to the engine ECU
+11-07 Prime mover / power management software;08-03 Active front end (AC/DC converter);I;grid power limit for the active front end
+11-07 Prime mover / power management software;08-06 Main motor inverter / controller;I;speed and torque setpoint to the motor inverter
+11-07 Prime mover / power management software;08-09 Battery interface / battery pack and energy management;I;energy management setpoints for the battery
+11-08 Diagnostics, alarms and event logging;10-06 Power supply monitoring and diagnostics;I;power supply faults logged
 11-08 Diagnostics, alarms and event logging;11-03 Operator HMI / display and controls;I;alarms shown on the HMI
 11-08 Diagnostics, alarms and event logging;11-09 Remote access / telemetry interface;I;diagnostic and event data sent to the remote access / telemetry interface
-11-09 Remote access / telemetry interface;11-01 Main PLC / machine controller;I;remote access to the machine controller 
-12-01 Emergency-stop devices and stop logic;12-07 Drive fault response / safe torque-off interface;I;emergency stop triggers the drive fault response / safe torque-off 
+11-09 Remote access / telemetry interface;11-01 Main PLC / machine controller;I;remote access to the machine controller
+12-01 Emergency-stop devices and stop logic;05-02 Winch hydraulic drive and brake;E;winch brake applies on a stop
+12-01 Emergency-stop devices and stop logic;06-06 Main proportional valve manifolds;E;removes the power from the valve coils
+12-01 Emergency-stop devices and stop logic;07-06 Engine starter, alternator and engine ECU;I;stop request to the engine ECU
+12-01 Emergency-stop devices and stop logic;08-04 DC link, precharge and contactors;E;opens the contactors in the DC link
+12-01 Emergency-stop devices and stop logic;10-01 24 V battery and distribution / protection;E;stop circuit powered from the 24 V system
+12-01 Emergency-stop devices and stop logic;11-01 Main PLC / machine controller;I;stop signal to the PLC
+12-01 Emergency-stop devices and stop logic;11-04 Radio remote-control transmitter and receiver;I;stop status returned to the radio remote
+12-01 Emergency-stop devices and stop logic;12-03 Load holding and safe hydraulic states;I;stop signal puts the hydraulics in a safe state
+12-01 Emergency-stop devices and stop logic;12-07 Drive fault response / safe torque-off interface;I;emergency stop triggers the drive fault response / safe torque-off
+12-02 Motion interlocks and limit switches;02-06 Sliding table and guide mechanism;I;end positions of the sliding table detected
+12-02 Motion interlocks and limit switches;03-05 Leader guide rails / wear elements;S;limit switches mounted along the leader guide rails
+12-02 Motion interlocks and limit switches;04-04 Rotary head carriage and guide rollers;I;end positions of the rotary head carriage are detected
+12-02 Motion interlocks and limit switches;11-01 Main PLC / machine controller;I;interlock and limit-switch status to the PLC
+12-02 Motion interlocks and limit switches;11-06 Proportional valve control and motion logic;I;blocks motions in the motion logic
 12-02 Motion interlocks and limit switches;12-03 Load holding and safe hydraulic states;I;interlock trip holds the hydraulics in a safe state
-12-04 Stability / operating envelope supervision;12-02 Motion interlocks and limit switches;I;envelope supervision triggers the motion interlocks 
-12-05 Guards, access protection and warning labels;12-02 Motion interlocks and limit switches;I;guard and access switches feed the interlocks 
+12-03 Load holding and safe hydraulic states;02-04 Outrigger cylinders, feet and locking devices;H;outrigger cylinders are held and locked
+12-03 Load holding and safe hydraulic states;03-03 Leader raising / tilting cylinders;H;load on the leader cylinders is held
+12-03 Load holding and safe hydraulic states;04-06 Clamping jaws, sliders and cylinders;H;clamping cylinders stay closed on the casing
+12-03 Load holding and safe hydraulic states;05-02 Winch hydraulic drive and brake;L;winch brake holds the suspended load
+12-03 Load holding and safe hydraulic states;06-08 Load-holding, relief and check valves;H;load is held by the load-holding valves
+12-04 Stability / operating envelope supervision;02-03 Front and rear stabilisers / outriggers;I;outrigger status used for the stability check
+12-04 Stability / operating envelope supervision;03-01 Leader base / tilting piece and pivot joints;I;leader angle used for the stability check
+12-04 Stability / operating envelope supervision;11-05 Position, speed, pressure and load sensors;I;envelope supervision depends on the sensor data
+12-04 Stability / operating envelope supervision;11-06 Proportional valve control and motion logic;I;motions are limited outside the safe envelope
+12-04 Stability / operating envelope supervision;12-02 Motion interlocks and limit switches;I;envelope supervision triggers the motion interlocks
+12-05 Guards, access protection and warning labels;02-08 Guards, access panels and service supports;S;guards are fitted to the access panels and supports
+12-05 Guards, access protection and warning labels;05-04 Sheaves, rope guides and guards;S;guards are fitted to the sheaves and rope guides
+12-05 Guards, access protection and warning labels;12-02 Motion interlocks and limit switches;I;guard and access switches feed the interlocks
+12-06 HV isolation, discharge and electrical protection;08-01 400 Vac supply inlet and main isolation;E;isolates the supply
+12-06 HV isolation, discharge and electrical protection;08-04 DC link, precharge and contactors;E;discharges the DC link
+12-06 HV isolation, discharge and electrical protection;08-07 High-voltage cabling, connectors and EMC bonding;E;protective earth and insulation monitoring on the HV cabling
+12-06 HV isolation, discharge and electrical protection;10-05 Grounding, bonding and EMC provisions;E;protective earth uses the grounding and bonding system
+12-07 Drive fault response / safe torque-off interface;08-06 Main motor inverter / controller;I;safe torque-off input of the inverter
 12-07 Drive fault response / safe torque-off interface;12-06 HV isolation, discharge and electrical protection;I;drive fault triggers HV isolation and discharge
+12-08 Emergency recovery / manual lowering provisions;06-08 Load-holding, relief and check valves;H;manual lowering opens the load-holding valves
 12-08 Emergency recovery / manual lowering provisions;12-03 Load holding and safe hydraulic states;H;manual lowering opens the load-holding valves
