@@ -4,26 +4,58 @@ source;target;kind;
 01-01 Crawler chassis and cross-frame;01-04 Track drive motors and reduction gears;S;The undercarriage supports the fixed drive motor and reduction gear housings
 01-01 Crawler chassis and cross-frame;01-05 Slewing ring and mounting interface;S;The cross-frame provides the lower mounting face for the slewing ring
 01-01 Crawler chassis and cross-frame;01-06 Hydraulic rotary swivel / centre joint;S;The undercarriage provides a fixed reference for the lower side of the rotary swivel
+01-01 Crawler chassis and cross-frame;06-09 Pipes, hoses, fittings and bulkhead interfaces;S;The undercarriage provides clamp points for the travel hoses routed to the track motors
+01-01 Crawler chassis and cross-frame;10-05 Grounding, bonding and EMC provisions;E;The undercarriage is a chassis bonding point where a bonding connection is fitted
 01-02 Left and right track assemblies (chains, shoes, rollers, idlers);01-01 Crawler chassis and cross-frame;L;Ground support and traction forces pass from the tracks to the crawler chassis
+01-02 Left and right track assemblies (chains, shoes, rollers, idlers);12-04 Stability / operating envelope supervision;I;The track contact footprint defines the support boundary for stability checks in track-supported mode, if this mode is supervised
 01-03 Track tensioning assemblies;01-02 Left and right track assemblies (chains, shoes, rollers, idlers);L;The tensioner loads the idler to maintain track-chain tension
 01-04 Track drive motors and reduction gears;01-01 Crawler chassis and cross-frame;L;Drive torque produces a reaction through the fixed gearbox mounts into the undercarriage
 01-04 Track drive motors and reduction gears;01-02 Left and right track assemblies (chains, shoes, rollers, idlers);L;The reduction gear transmits torque to the track drive sprocket
 01-04 Track drive motors and reduction gears;01-06 Hydraulic rotary swivel / centre joint;H;Travel motor return oil passes back through the rotary swivel if the travel circuit is routed through it
+01-04 Track drive motors and reduction gears;11-05 Position, speed, pressure and load sensors;I;Track motor or gearbox speed is measured for travel feedback where speed sensing is fitted
 01-05 Slewing ring and mounting interface;01-01 Crawler chassis and cross-frame;L;The slewing ring transfers upper structure forces and overturning moments to the cross-frame
+01-05 Slewing ring and mounting interface;11-05 Position, speed, pressure and load sensors;I;Slew angle is measured at the ring or rotating joint where a position sensor is fitted
 01-06 Hydraulic rotary swivel / centre joint;01-04 Track drive motors and reduction gears;H;The rotary swivel routes pressurised hydraulic oil to the track drive motors across the rotating joint
+01-06 Hydraulic rotary swivel / centre joint;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;Travel pressure and return lines connect to the upper ports of the hydraulic swivel
+01-06 Hydraulic rotary swivel / centre joint;06-09 Pipes, hoses, fittings and bulkhead interfaces;S;Hose fittings fasten to the hydraulic swivel ports and seal the line connections
 02-01 Main welded upper frame and mounting interfaces;02-02 Slew drive motor, gearbox and pinion;S;The upper frame provides the mounting points for the slew drive motor and gearbox
 02-01 Main welded upper frame and mounting interfaces;02-03 Front and rear stabilisers / outriggers;S;The upper frame provides attachment points for the stabiliser assemblies
 02-01 Main welded upper frame and mounting interfaces;02-05 Ballast / counterweight and retainers;S;The upper frame provides mounting and retention points for the ballast
 02-01 Main welded upper frame and mounting interfaces;02-06 Sliding table and guide mechanism;S;The upper frame supports the sliding-table guide mechanism
 02-01 Main welded upper frame and mounting interfaces;02-07 Sliding-table hydraulic cylinders;S;The upper frame provides the fixed-side attachment for the sliding-table cylinders
+02-01 Main welded upper frame and mounting interfaces;01-05 Slewing ring and mounting interface;S;The upper frame bolts to the rotating side of the slewing ring
+02-01 Main welded upper frame and mounting interfaces;01-05 Slewing ring and mounting interface;L;The upper frame transmits its weight and operating loads into the slewing ring
+02-01 Main welded upper frame and mounting interfaces;03-01 Leader base / tilting piece and pivot joints;S;The upper frame provides the mounting interface for the leader-base pivot
+02-01 Main welded upper frame and mounting interfaces;03-01 Leader base / tilting piece and pivot joints;L;The upper frame reacts the working forces and moments at the leader-base pivot
+02-01 Main welded upper frame and mounting interfaces;03-03 Leader raising / tilting cylinders;S;The upper frame carries the fixed-end mounts for the leader tilting cylinders where they are frame-mounted
+02-01 Main welded upper frame and mounting interfaces;03-07 Leader transport supports and locking provisions;S;Transport supports for the stowed leader attach to the upper frame where fitted there
+02-01 Main welded upper frame and mounting interfaces;05-01 Main / auxiliary winch assembly (as configured);S;The upper frame provides mounting points for a frame-mounted winch, if configured
+02-01 Main welded upper frame and mounting interfaces;06-04 Hydraulic reservoir, breathers and level indication;S;The upper frame supports the hydraulic reservoir through its mounting brackets
+02-01 Main welded upper frame and mounting interfaces;06-09 Pipes, hoses, fittings and bulkhead interfaces;S;The upper frame provides clamp points and bulkhead mounts for hydraulic lines
+02-01 Main welded upper frame and mounting interfaces;07-01 Diesel engine and engine mounting;S;The upper frame supports the diesel engine through its mounts on the diesel version
+02-01 Main welded upper frame and mounting interfaces;07-02 Fuel tank, supply and return circuit;S;The upper frame supports and retains the fuel tank where it is frame-mounted on the diesel version
+02-01 Main welded upper frame and mounting interfaces;08-05 PM electric motor and mounting;S;The upper frame supports the main electric motor through its mounting points on the electric version
+02-01 Main welded upper frame and mounting interfaces;08-09 Battery interface / battery pack and energy management;S;The upper frame supports the battery enclosure if the electric version has an onboard frame-mounted pack
+02-01 Main welded upper frame and mounting interfaces;09-01 Hydraulic oil cooler and fan;S;The upper frame supports the hydraulic oil cooler and fan where the cooler assembly is frame-mounted
+02-01 Main welded upper frame and mounting interfaces;10-02 Control cabinet(s), junction boxes and enclosures;S;Electrical cabinets and junction boxes fasten to brackets on the upper frame
+02-01 Main welded upper frame and mounting interfaces;10-03 Machine wiring harnesses and connectors;S;Harness clips and cable supports fasten to the upper frame along the wiring route
+02-01 Main welded upper frame and mounting interfaces;10-05 Grounding, bonding and EMC provisions;E;Bonding straps connect the conductive upper frame to the machine bonding system
 02-02 Slew drive motor, gearbox and pinion;02-01 Main welded upper frame and mounting interfaces;L;Slewing torque produces a reaction at the gearbox mounts on the upper frame
+02-02 Slew drive motor, gearbox and pinion;01-05 Slewing ring and mounting interface;L;The slew pinion meshes with the slewing ring gear to transmit turning torque
+02-02 Slew drive motor, gearbox and pinion;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;Pressure and return hoses connect to the slew drive if it uses a hydraulic motor
 02-03 Front and rear stabilisers / outriggers;02-01 Main welded upper frame and mounting interfaces;L;Ground reactions pass from the deployed outriggers into the frame through their mounting points
 02-03 Front and rear stabilisers / outriggers;02-04 Outrigger cylinders, feet and locking devices;S;The outrigger structure locates and supports the cylinders and locking hardware
+02-03 Front and rear stabilisers / outriggers;11-05 Position, speed, pressure and load sensors;S;Outrigger-mounted position or contact sensors attach at the stabiliser assembly
 02-04 Outrigger cylinders, feet and locking devices;02-03 Front and rear stabilisers / outriggers;L;Ground reactions from the deployed feet pass through the cylinder or locking assembly into the outrigger structure
+02-04 Outrigger cylinders, feet and locking devices;06-08 Load-holding, relief and check valves;H;Port-mounted load-holding valves control oil leaving the outrigger cylinders where fitted
+02-04 Outrigger cylinders, feet and locking devices;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;Hydraulic hoses carry oil to and from the outrigger cylinder ports
 02-05 Ballast / counterweight and retainers;02-01 Main welded upper frame and mounting interfaces;L;Ballast weight and inertial forces pass into the upper frame through its supports and retainers
+02-05 Ballast / counterweight and retainers;12-04 Stability / operating envelope supervision;I;Ballast configuration is an input to the stability envelope if the control system uses selectable ballast settings
 02-06 Sliding table and guide mechanism;02-01 Main welded upper frame and mounting interfaces;L;The sliding table transfers guide reaction forces into the upper frame
 02-06 Sliding table and guide mechanism;02-07 Sliding-table hydraulic cylinders;S;The moving table provides the attachment point for the moving end of the hydraulic cylinders
+02-06 Sliding table and guide mechanism;12-02 Motion interlocks and limit switches;S;Table-mounted limit-switch brackets or trip targets attach to the sliding-table assembly where fitted
 02-07 Sliding-table hydraulic cylinders;02-06 Sliding table and guide mechanism;L;The cylinders apply push and pull forces to move the sliding table
+02-07 Sliding-table hydraulic cylinders;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;Hydraulic hoses supply and return oil at the sliding-table cylinder ports
 02-08 Guards, access panels and service supports;02-01 Main welded upper frame and mounting interfaces;S;The guards, access panels and service supports attach to the upper frame at mounting points
 03-01 Leader base / tilting piece and pivot joints;03-02 Leader sections and bolted joints;S;leader sections are bolted to the base and tilting piece
 03-01 Leader base / tilting piece and pivot joints;03-04 Leader alignment and positioning linkages;S;leader base and tilting piece are connected to the alignment linkages
