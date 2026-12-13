@@ -84,14 +84,27 @@ source;target;kind;
 05-03 Wire rope, hook and termination;05-04 Sheaves, rope guides and guards;L;rope tension to sheaves
 05-02 Winch hydraulic drive and brake;05-01 Main / auxiliary winch assembly (as configured);L; turns the winch drum
 05-02 Winch hydraulic drive and brake;05-01 Main / auxiliary winch assembly (as configured);S; drive housing is mounted to the winch assembly
+05-02 Winch hydraulic drive and brake;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;returns hydraulic oil from the winch motor to the return line
 05-01 Main / auxiliary winch assembly (as configured);05-03 Wire rope, hook and termination;S; anchors the wire rope end to the winch drum
 05-01 Main / auxiliary winch assembly (as configured);05-04 Sheaves, rope guides and guards;S; winch frame supports the rope guide
+05-01 Main / auxiliary winch assembly (as configured);02-01 Main welded upper frame and mounting interfaces;L;transfers winch reaction forces to the upper frame
 06-05 Pressure, return and case-drain filtration;06-04 Hydraulic reservoir, breathers and level indication;H; returns filtered oil directly to the reservoir
 06-02 Pump drive gearbox / mechanical coupling;06-01 Main hydraulic pump set;S; provides the mounting flange for the hydraulic pump
 06-03 Pilot / auxiliary hydraulic pump circuit;06-06 Main proportional valve manifolds;H; supplies pilot oil to operate the main manifold valves
 06-02 Pump drive gearbox / mechanical coupling;06-01 Main hydraulic pump set;L;drives the hydraulic pump
 06-04 Hydraulic reservoir, breathers and level indication;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;feeds oil to suction line
+06-04 Hydraulic reservoir, breathers and level indication;02-01 Main welded upper frame and mounting interfaces;L;transfers the weight of the reservoir and hydraulic oil to the upper frame
 06-09 Pipes, hoses, fittings and bulkhead interfaces;06-01 Main hydraulic pump set;H;feeds oil to the pump
+06-09 Pipes, hoses, fittings and bulkhead interfaces;01-06 Hydraulic rotary swivel / centre joint;H;supplies pressurised oil to the hydraulic rotary swivel
+06-09 Pipes, hoses, fittings and bulkhead interfaces;02-02 Slew drive motor, gearbox and pinion;H;supplies pressurised oil to the slew drive motor
+06-09 Pipes, hoses, fittings and bulkhead interfaces;02-04 Outrigger cylinders, feet and locking devices;H;supplies hydraulic oil to operate the outrigger cylinders
+06-09 Pipes, hoses, fittings and bulkhead interfaces;02-07 Sliding-table hydraulic cylinders;H;supplies hydraulic oil to move the sliding table
+06-09 Pipes, hoses, fittings and bulkhead interfaces;03-03 Leader raising / tilting cylinders;H;supplies hydraulic oil to raise and tilt the leader
+06-09 Pipes, hoses, fittings and bulkhead interfaces;04-02 Rotary head hydraulic motors and gearing;H;supplies pressurised oil to drive the rotary head
+06-09 Pipes, hoses, fittings and bulkhead interfaces;04-06 Clamping jaws, sliders and cylinders;H;supplies hydraulic oil to operate the clamping cylinders
+06-09 Pipes, hoses, fittings and bulkhead interfaces;05-02 Winch hydraulic drive and brake;H;supplies pressurised oil to operate the winch motor
+06-09 Pipes, hoses, fittings and bulkhead interfaces;09-01 Hydraulic oil cooler and fan;H;carries warm hydraulic oil to the oil cooler
+06-09 Pipes, hoses, fittings and bulkhead interfaces;09-01 Hydraulic oil cooler and fan;T;transfers heat from the hydraulic oil to the cooler
 06-01 Main hydraulic pump set;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;feeds oil to the system
 06-09 Pipes, hoses, fittings and bulkhead interfaces;06-06 Main proportional valve manifolds;H;carries oil to the valve manifold
 06-06 Main proportional valve manifolds;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;carries oil to the system
