@@ -184,6 +184,30 @@ source;target;kind;
 08-07 High-voltage cabling, connectors and EMC bonding;08-08 DC/DC converters for low-voltage supply;E; cables carry power to DC/DC
 08-07 High-voltage cabling, connectors and EMC bonding;08-09 Battery interface / battery pack and energy management;E; cables carry power to and from battery
 
+09-01 Hydraulic oil cooler and fan;09-02 Hydraulic cooling bypass / temperature control;H;Cooling bypass directs hydraulic oil through or around the oil cooler
+09-01 Hydraulic oil cooler and fan;09-02 Hydraulic cooling bypass / temperature control;T;Bypass regulates oil temperature by controlling flow through the cooler
+09-01 Hydraulic oil cooler and fan;09-08 Temperature sensors and thermal alarms;T;Oil temperature sensing at cooler or associated oil line 
+09-03 Engine coolant loop and radiator;09-08 Temperature sensors and thermal alarms;T;Engine coolant temperature sensing
+09-04 Glycol coolant pump, reservoir and piping;09-05 Electric motor / drive liquid cooling circuit;T;Glycol pump and piping circulate coolant through the motor and drive cooling circuit
+09-04 Glycol coolant pump, reservoir and piping;09-06 Glycol cooler and fan;T;Glycol circulation connects pump and piping to the coolant heat exchanger
+09-04 Glycol coolant pump, reservoir and piping;09-07 Variable-speed drives for cooling and auxiliary pumps;E;Variable-speed drive supplies the cooling pump motor
+09-04 Glycol coolant pump, reservoir and piping;09-08 Temperature sensors and thermal alarms;T;Glycol temperature sensing in coolant piping
+09-05 Electric motor / drive liquid cooling circuit;09-06 Glycol cooler and fan;T;Heat from the motor and drive coolant circuit is rejected through the glycol cooler
+09-05 Electric motor / drive liquid cooling circuit;09-08 Temperature sensors and thermal alarms;T;Motor or drive coolant temperature sensing
+
+10-01 24 V battery and distribution / protection;10-02 Control cabinet(s), junction boxes and enclosures;E;24 V distribution feeds low-voltage cabinet equipment
+10-01 24 V battery and distribution / protection;10-03 Machine wiring harnesses and connectors;E;24 V distribution supplies power through machine wiring harnesses
+10-01 24 V battery and distribution / protection;10-04 Lighting, warning beacons and audible signals;E;Low-voltage distribution powers lights, warning beacons and audible signals
+10-01 24 V battery and distribution / protection;10-06 Power supply monitoring and diagnostics;E;Power supply monitoring is electrically connected to the monitored 24 V distribution
+10-02 Control cabinet(s), junction boxes and enclosures;10-03 Machine wiring harnesses and connectors;E;Cabinet and junction box terminals connect to power wiring harnesses
+10-02 Control cabinet(s), junction boxes and enclosures;10-03 Machine wiring harnesses and connectors;S;Harness connectors and cable glands attach to cabinet or junction box enclosures
+10-02 Control cabinet(s), junction boxes and enclosures;10-05 Grounding, bonding and EMC provisions;E;Metal cabinet and enclosure bonding provides electrical protection and EMC continuity
+10-02 Control cabinet(s), junction boxes and enclosures;10-06 Power supply monitoring and diagnostics;S;Supply monitoring hardware mounts inside the control cabinet
+10-03 Machine wiring harnesses and connectors;10-04 Lighting, warning beacons and audible signals;E;Machine wiring carries power to lighting and warning devices
+10-03 Machine wiring harnesses and connectors;10-05 Grounding, bonding and EMC provisions;E;Harness grounding and shielding termination connect to bonding and EMC provisions
+10-03 Machine wiring harnesses and connectors;10-06 Power supply monitoring and diagnostics;E;Wiring provides power and electrical measurement connections to supply monitoring hardware 
+10-06 Power supply monitoring and diagnostics;10-03 Machine wiring harnesses and connectors;I;Supply monitoring diagnostic signals are carried by the wiring harness if hardwired
+
 11-01 Main PLC / machine controller;07-06 Engine starter, alternator and engine ECU;I;engine data and fault codes over CAN
 11-01 Main PLC / machine controller;08-06 Main motor inverter / controller;I;inverter status and fault codes over CAN
 11-01 Main PLC / machine controller;09-01 Hydraulic oil cooler and fan;I;fan control for the hydraulic oil cooler
