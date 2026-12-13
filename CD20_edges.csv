@@ -68,6 +68,24 @@ source;target;kind;
 03-02 Leader sections and bolted joints;03-03 Leader raising / tilting cylinders;L;leader sections are raised and tilted by the cylinders
 03-02 Leader sections and bolted joints;03-07 Leader transport supports and locking provisions;L;leader sections are supported and locked for transport
 03-01 Leader base / tilting piece and pivot joints;03-02 Leader sections and bolted joints;L;main load path when fully erected
+03-01 Leader base / tilting piece and pivot joints;02-01 Main welded upper frame and mounting interfaces;S;leader base and tilting piece are mounted to the upper frame
+03-01 Leader base / tilting piece and pivot joints;02-01 Main welded upper frame and mounting interfaces;L;load path
+03-03 Leader raising / tilting cylinders;02-01 Main welded upper frame and mounting interfaces;S;bolted connection
+03-07 Leader transport supports and locking provisions;02-01 Main welded upper frame and mounting interfaces;S;bolted connection
+03-03 Leader raising / tilting cylinders;02-01 Main welded upper frame and mounting interfaces;L;load path
+03-07 Leader transport supports and locking provisions;02-01 Main welded upper frame and mounting interfaces;L;load path
+03-02 Leader sections and bolted joints;04-01 Rotary head / drill drive assembly;S;leader sections are connected to the rotary head assembly
+03-02 Leader sections and bolted joints;04-01 Rotary head / drill drive assembly;L;leader sections are connected to the rotary head assembly
+03-06 Top jib / crown structure and sheaves;05-01 Main / auxiliary winch assembly (as configured);S;top jib holding the rope
+03-06 Top jib / crown structure and sheaves;05-01 Main / auxiliary winch assembly (as configured);L;top jib holding the rope
+03-06 Top jib / crown structure and sheaves;05-03 Wire rope, hook and termination;S;top jib holding the rope
+03-06 Top jib / crown structure and sheaves;05-04 Sheaves, rope guides and guards;S;top jib holding the rope
+03-03 Leader raising / tilting cylinders;06-01 Main hydraulic pump set;H;supplies hydraulic oil to the raising and tilting cylinders
+03-03 Leader raising / tilting cylinders;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;supplies hydraulic oil to the raising and tilting cylinders
+03-02 Leader sections and bolted joints;10-04 Lighting, warning beacons and audible signals;S;leader sections provide mounting points for the lights and beacons
+03-03 Leader raising / tilting cylinders;12-03 Load holding and safe hydraulic states;H;load holding valves maintain the leader position when the cylinders are not powered
+03-03 Leader raising / tilting cylinders;12-08 Emergency recovery / manual lowering provisions;S;manual lowering provisions are connected to the leader raising and tilting cylinders
+03-03 Leader raising / tilting cylinders;11-05 Position, speed, pressure and load sensors;I;leader raising and tilting cylinder pressure is measured for feedback where sensors are fitted
 
 04-01 Rotary head / drill drive assembly;04-02 Rotary head hydraulic motors and gearing;L;rotary head is driven by the hydraulic motors
 04-01 Rotary head / drill drive assembly;04-03 Rack-and-pinion feed / pull-down drive;L;feeds the drill
@@ -83,6 +101,15 @@ source;target;kind;
 04-05 Casing / tube clamping frame;04-06 Clamping jaws, sliders and cylinders;S;clamping jaws are mounted to the clamping frame
 04-06 Clamping jaws, sliders and cylinders;04-07 Drilling tools, casing and adapters;L;clamping jaws hold the casing / tube
 04-07 Drilling tools, casing and adapters;04-08 Grout / concrete connection and tooling interfaces;S;concrete connection is mounted to the drilling tools
+04-01 Rotary head / drill drive assembly;03-02 Leader sections and bolted joints;S;leader sections are mounted to the rotary head
+04-01 Rotary head / drill drive assembly;03-02 Leader sections and bolted joints;L;leader sections provide structural support for the rotary head
+04-02 Rotary head hydraulic motors and gearing;06-01 Main hydraulic pump set;H;supplies hydraulic oil to the rotary head motors
+04-02 Rotary head hydraulic motors and gearing;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;supplies hydraulic oil to the rotary head motors
+04-03 Rack-and-pinion feed / pull-down drive;06-01 Main hydraulic pump set;H;supplies hydraulic oil to the feed drive
+04-03 Rack-and-pinion feed / pull-down drive;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;supplies hydraulic oil to the feed drive
+04-02 Rotary head hydraulic motors and gearing;11-05 Position, speed, pressure and load sensors;I;rotary head speed and torque pressure is measured for feedback where sensors are fitted
+04-02 Rotary head hydraulic motors and gearing;12-03 Load holding and safe hydraulic states;H;load holding valves maintain the rotary head position when the motors are not powered
+04-02 Rotary head hydraulic motors and gearing;12-08 Emergency recovery / manual lowering provisions;S;manual lowering provisions are connected to the rotary head motors
 
 05-01 Main / auxiliary winch assembly (as configured);05-03 Wire rope, hook and termination;L;pulls the rope
 05-03 Wire rope, hook and termination;05-04 Sheaves, rope guides and guards;L;rope tension to sheaves
