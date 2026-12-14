@@ -326,3 +326,7 @@ Hydrauvision - Assembly and service;Hydrauvision - Mechanical and structural eng
 Hydrauvision - Assembly and service;Hydrauvision - System engineering and integration;I;Reports integration problems and testing results
 Hydrauvision - Assembly and service;Hydrauvision - Group shared services;I;Provides material and component requests
 Hydrauvision - Group shared services;Hydrauvision - Assembly and service;I;Provides material availability and delivery information
+
+Technotron - Electrical and instrumentation engineering;Technotron - Automation and controls;I; Provides wiring diagrams, sensor list, etc...
+Technotron - Electrical and instrumentation engineering;Technotron - Panels and commissioning;I; Provides wiring diagrams for the controll panels, function lists that need comissioning...
+Technotron - Automation and controls;Technotron - Panels and commissioning;I; Provides software for comissioning
