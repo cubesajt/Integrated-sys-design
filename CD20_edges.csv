@@ -1,4 +1,4 @@
-source;target;kind;
+source;target;kind;motivation
 01-01 Crawler chassis and cross-frame;01-02 Left and right track assemblies (chains, shoes, rollers, idlers);S;The crawler chassis provides mounting points for the left and right track assemblies
 01-01 Crawler chassis and cross-frame;01-03 Track tensioning assemblies;S;The undercarriage structure provides mounting and reaction points for the track tensioners
 01-01 Crawler chassis and cross-frame;01-04 Track drive motors and reduction gears;S;The undercarriage supports the fixed drive motor and reduction gear housings
@@ -208,13 +208,191 @@ source;target;kind;
 10-03 Machine wiring harnesses and connectors;10-06 Power supply monitoring and diagnostics;E;Wiring provides power and electrical measurement connections to supply monitoring hardware 
 10-06 Power supply monitoring and diagnostics;10-03 Machine wiring harnesses and connectors;I;Supply monitoring diagnostic signals are carried by the wiring harness if hardwired
 
-11-01 Main PLC / machine controller;07-06 Engine starter, alternator and engine ECU;I;engine data and fault codes over CAN
-11-01 Main PLC / machine controller;08-06 Main motor inverter / controller;I;inverter status and fault codes over CAN
-11-01 Main PLC / machine controller;09-01 Hydraulic oil cooler and fan;I;fan control for the hydraulic oil cooler
-11-01 Main PLC / machine controller;09-02 Hydraulic cooling bypass / temperature control;I;temperature control of the cooling bypass
-11-01 Main PLC / machine controller;09-07 Variable-speed drives for cooling and auxiliary pumps;I;speed commands to the cooling and auxiliary drives
-11-01 Main PLC / machine controller;10-01 24 V battery and distribution / protection;E;PLC powered from the 24 V system
-11-01 Main PLC / machine controller;10-02 Control cabinet(s), junction boxes and enclosures;S;PLC is mounted in the control cabinet
+10-05 Grounding, bonding and EMC provisions;01-01 Crawler chassis and cross-frame;E;The undercarriage is a chassis bonding point where a bonding connection is fitted
+09-01 Hydraulic oil cooler and fan;02-01 Main welded upper frame and mounting interfaces;S;The upper frame supports the hydraulic oil cooler and fan where the cooler assembly is frame-mounted
+02-01 Main welded upper frame and mounting interfaces;09-03 Engine coolant loop and radiator;S;The engine radiator assembly is supported by its machine mounting points, verify radiator mounting
+09-03 Engine coolant loop and radiator;02-01 Main welded upper frame and mounting interfaces;S;The engine radiator assembly is supported by its machine mounting points, verify radiator mounting
+02-01 Main welded upper frame and mounting interfaces;09-04 Glycol coolant pump, reservoir and piping;S;Glycol pump and reservoir mounting points and pipe supports connect to the upper frame
+09-04 Glycol coolant pump, reservoir and piping;02-01 Main welded upper frame and mounting interfaces;S;Glycol pump and reservoir mounting points and pipe supports connect to the upper frame
+02-01 Main welded upper frame and mounting interfaces;09-06 Glycol cooler and fan;S;The glycol cooler and fan assembly attaches to the upper frame or its brackets
+09-06 Glycol cooler and fan;02-01 Main welded upper frame and mounting interfaces;S;The glycol cooler and fan assembly attaches to the upper frame or its brackets
+02-01 Main welded upper frame and mounting interfaces;10-01 24 V battery and distribution / protection;S;Battery and low-voltage distribution hardware mount to the machine structure
+10-01 24 V battery and distribution / protection;02-01 Main welded upper frame and mounting interfaces;S;Battery and low-voltage distribution hardware mount to the machine structure
+10-02 Control cabinet(s), junction boxes and enclosures;02-01 Main welded upper frame and mounting interfaces;S;Electrical cabinets and junction boxes fasten to brackets on the upper frame
+10-03 Machine wiring harnesses and connectors;02-01 Main welded upper frame and mounting interfaces;S;Harness clips and cable supports fasten to the upper frame along the wiring route
+02-01 Main welded upper frame and mounting interfaces;10-04 Lighting, warning beacons and audible signals;S;Lighting and signalling devices attach to machine structure where fitted
+10-04 Lighting, warning beacons and audible signals;02-01 Main welded upper frame and mounting interfaces;S;Lighting and signalling devices attach to machine structure where fitted
+10-05 Grounding, bonding and EMC provisions;02-01 Main welded upper frame and mounting interfaces;E;Bonding straps connect the conductive upper frame to the machine bonding system
+03-02 Leader sections and bolted joints;10-03 Machine wiring harnesses and connectors;S;Leader-mounted cable supports attach the harness to leader sections where wired equipment is fitted
+10-03 Machine wiring harnesses and connectors;03-02 Leader sections and bolted joints;S;Leader-mounted cable supports attach the harness to leader sections where wired equipment is fitted
+03-02 Leader sections and bolted joints;10-05 Grounding, bonding and EMC provisions;E;Leader bonding connections maintain protective continuity where fitted
+10-05 Grounding, bonding and EMC provisions;03-02 Leader sections and bolted joints;E;Leader bonding connections maintain protective continuity where fitted
+04-04 Rotary head carriage and guide rollers;10-03 Machine wiring harnesses and connectors;S;A cable carrier or harness attachment connects moving carriage wiring where wired equipment is fitted
+10-03 Machine wiring harnesses and connectors;04-04 Rotary head carriage and guide rollers;S;A cable carrier or harness attachment connects moving carriage wiring where wired equipment is fitted
+06-03 Pilot / auxiliary hydraulic pump circuit;09-07 Variable-speed drives for cooling and auxiliary pumps;E;Auxiliary variable-speed drive supplies an electrically driven auxiliary pump where fitted
+09-07 Variable-speed drives for cooling and auxiliary pumps;06-03 Pilot / auxiliary hydraulic pump circuit;E;Auxiliary variable-speed drive supplies an electrically driven auxiliary pump where fitted
+06-04 Hydraulic reservoir, breathers and level indication;09-01 Hydraulic oil cooler and fan;H;The cooling loop returns cooled hydraulic oil to the reservoir system, verify the exact return path
+09-01 Hydraulic oil cooler and fan;06-04 Hydraulic reservoir, breathers and level indication;H;The cooling loop returns cooled hydraulic oil to the reservoir system, verify the exact return path
+06-04 Hydraulic reservoir, breathers and level indication;09-01 Hydraulic oil cooler and fan;T;Oil cooling capacity and the oil temperature in the reservoir are coupled
+09-01 Hydraulic oil cooler and fan;06-04 Hydraulic reservoir, breathers and level indication;T;Oil cooling capacity and the oil temperature in the reservoir are coupled
+06-05 Pressure, return and case-drain filtration;09-01 Hydraulic oil cooler and fan;H;The return filtration and cooler share an oil return circuit where connected in series
+09-01 Hydraulic oil cooler and fan;06-05 Pressure, return and case-drain filtration;H;The return filtration and cooler share an oil return circuit where connected in series
+06-06 Main proportional valve manifolds;10-03 Machine wiring harnesses and connectors;E;Machine wiring supplies electrical actuation power to proportional valve solenoids
+10-03 Machine wiring harnesses and connectors;06-06 Main proportional valve manifolds;E;Machine wiring supplies electrical actuation power to proportional valve solenoids
+06-06 Main proportional valve manifolds;10-03 Machine wiring harnesses and connectors;I;Machine wiring conveys proportional valve actuation commands
+10-03 Machine wiring harnesses and connectors;06-06 Main proportional valve manifolds;I;Machine wiring conveys proportional valve actuation commands
+06-07 Auxiliary / function-selection manifolds;10-03 Machine wiring harnesses and connectors;E;The harness supplies electrically operated auxiliary valve actuators where fitted
+10-03 Machine wiring harnesses and connectors;06-07 Auxiliary / function-selection manifolds;E;The harness supplies electrically operated auxiliary valve actuators where fitted
+06-07 Auxiliary / function-selection manifolds;10-03 Machine wiring harnesses and connectors;I;The harness carries commands to electrically operated auxiliary valves where fitted
+10-03 Machine wiring harnesses and connectors;06-07 Auxiliary / function-selection manifolds;I;The harness carries commands to electrically operated auxiliary valves where fitted
+09-01 Hydraulic oil cooler and fan;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;carries warm hydraulic oil to the oil cooler
+06-09 Pipes, hoses, fittings and bulkhead interfaces;09-01 Hydraulic oil cooler and fan;S;Oil cooler ports connect mechanically to the hydraulic line fittings
+09-01 Hydraulic oil cooler and fan;06-09 Pipes, hoses, fittings and bulkhead interfaces;S;Oil cooler ports connect mechanically to the hydraulic line fittings
+09-01 Hydraulic oil cooler and fan;06-09 Pipes, hoses, fittings and bulkhead interfaces;T;transfers heat from the hydraulic oil to the cooler
+06-09 Pipes, hoses, fittings and bulkhead interfaces;09-02 Hydraulic cooling bypass / temperature control;H;The cooling bypass connects to the hydraulic oil supply or return lines
+09-02 Hydraulic cooling bypass / temperature control;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;The cooling bypass connects to the hydraulic oil supply or return lines
+06-09 Pipes, hoses, fittings and bulkhead interfaces;09-02 Hydraulic cooling bypass / temperature control;S;Cooling bypass ports connect mechanically to hydraulic line fittings
+09-02 Hydraulic cooling bypass / temperature control;06-09 Pipes, hoses, fittings and bulkhead interfaces;S;Cooling bypass ports connect mechanically to hydraulic line fittings
+06-10 Hydraulic pressure / temperature monitoring;10-03 Machine wiring harnesses and connectors;E;Hydraulic sensor excitation or electrical supply travels through the harness where provided
+10-03 Machine wiring harnesses and connectors;06-10 Hydraulic pressure / temperature monitoring;E;Hydraulic sensor excitation or electrical supply travels through the harness where provided
+06-10 Hydraulic pressure / temperature monitoring;10-03 Machine wiring harnesses and connectors;I;Machine wiring conveys hydraulic pressure and temperature measurement signals
+10-03 Machine wiring harnesses and connectors;06-10 Hydraulic pressure / temperature monitoring;I;Machine wiring conveys hydraulic pressure and temperature measurement signals
+07-01 Diesel engine and engine mounting;09-03 Engine coolant loop and radiator;H;Engine coolant circulates between the engine coolant passages and radiator circuit
+09-03 Engine coolant loop and radiator;07-01 Diesel engine and engine mounting;H;Engine coolant circulates between the engine coolant passages and radiator circuit
+07-01 Diesel engine and engine mounting;09-03 Engine coolant loop and radiator;T;Diesel engine waste heat transfers into the engine coolant circuit
+09-03 Engine coolant loop and radiator;07-01 Diesel engine and engine mounting;T;Diesel engine waste heat transfers into the engine coolant circuit
+07-01 Diesel engine and engine mounting;10-05 Grounding, bonding and EMC provisions;E;Diesel engine conductive structure interfaces with machine bonding where fitted
+10-05 Grounding, bonding and EMC provisions;07-01 Diesel engine and engine mounting;E;Diesel engine conductive structure interfaces with machine bonding where fitted
+07-05 Engine cooling and ventilation;09-03 Engine coolant loop and radiator;T;The radiator rejects heat as part of the engine cooling and ventilation system
+09-03 Engine coolant loop and radiator;07-05 Engine cooling and ventilation;T;The radiator rejects heat as part of the engine cooling and ventilation system
+07-06 Engine starter, alternator and engine ECU;10-01 24 V battery and distribution / protection;E;The diesel electrical system exchanges starting and charging power with the battery and distribution
+10-01 24 V battery and distribution / protection;07-06 Engine starter, alternator and engine ECU;E;The diesel electrical system exchanges starting and charging power with the battery and distribution
+07-06 Engine starter, alternator and engine ECU;10-03 Machine wiring harnesses and connectors;E;Diesel starter, alternator and ECU low-voltage electrical connections interface with the machine wiring
+10-03 Machine wiring harnesses and connectors;07-06 Engine starter, alternator and engine ECU;E;Diesel starter, alternator and ECU low-voltage electrical connections interface with the machine wiring
+07-06 Engine starter, alternator and engine ECU;10-03 Machine wiring harnesses and connectors;I;The engine ECU exchanges command and status data through the machine communication wiring
+10-03 Machine wiring harnesses and connectors;07-06 Engine starter, alternator and engine ECU;I;The engine ECU exchanges command and status data through the machine communication wiring
+08-01 400 Vac supply inlet and main isolation;10-05 Grounding, bonding and EMC provisions;E;The AC supply inlet and isolation installation connect to protective earth
+10-05 Grounding, bonding and EMC provisions;08-01 400 Vac supply inlet and main isolation;E;The AC supply inlet and isolation installation connect to protective earth
+08-02 AC protection / distribution and LCL filter;10-05 Grounding, bonding and EMC provisions;E;AC protection and LCL filter equipment interface with protective earth and EMC bonding
+10-05 Grounding, bonding and EMC provisions;08-02 AC protection / distribution and LCL filter;E;AC protection and LCL filter equipment interface with protective earth and EMC bonding
+08-03 Active front end (AC/DC converter);10-05 Grounding, bonding and EMC provisions;E;Conductive active-front-end hardware interfaces with protective bonding and EMC provisions
+10-05 Grounding, bonding and EMC provisions;08-03 Active front end (AC/DC converter);E;Conductive active-front-end hardware interfaces with protective bonding and EMC provisions
+08-04 DC link, precharge and contactors;10-05 Grounding, bonding and EMC provisions;E;Conductive DC-link and contactor enclosures interface with protective bonding without implying a grounded DC bus
+10-05 Grounding, bonding and EMC provisions;08-04 DC link, precharge and contactors;E;Conductive DC-link and contactor enclosures interface with protective bonding without implying a grounded DC bus
+08-05 PM electric motor and mounting;09-05 Electric motor / drive liquid cooling circuit;H;Glycol coolant flows through the motor liquid cooling passages
+09-05 Electric motor / drive liquid cooling circuit;08-05 PM electric motor and mounting;H;Glycol coolant flows through the motor liquid cooling passages
+08-05 PM electric motor and mounting;09-05 Electric motor / drive liquid cooling circuit;T;The liquid cooling circuit removes heat from the electric motor
+09-05 Electric motor / drive liquid cooling circuit;08-05 PM electric motor and mounting;T;The liquid cooling circuit removes heat from the electric motor
+08-05 PM electric motor and mounting;10-05 Grounding, bonding and EMC provisions;E;The electric motor frame is connected to protective bonding
+10-05 Grounding, bonding and EMC provisions;08-05 PM electric motor and mounting;E;The electric motor frame is connected to protective bonding
+08-06 Main motor inverter / controller;09-05 Electric motor / drive liquid cooling circuit;H;Glycol coolant flows through the liquid-cooled drive heat exchanger where fitted
+09-05 Electric motor / drive liquid cooling circuit;08-06 Main motor inverter / controller;H;Glycol coolant flows through the liquid-cooled drive heat exchanger where fitted
+08-06 Main motor inverter / controller;09-05 Electric motor / drive liquid cooling circuit;T;The liquid cooling circuit removes heat from liquid-cooled inverter components
+09-05 Electric motor / drive liquid cooling circuit;08-06 Main motor inverter / controller;T;The liquid cooling circuit removes heat from liquid-cooled inverter components
+08-06 Main motor inverter / controller;10-03 Machine wiring harnesses and connectors;I;Main inverter command and status signals connect to machine control wiring
+10-03 Machine wiring harnesses and connectors;08-06 Main motor inverter / controller;I;Main inverter command and status signals connect to machine control wiring
+08-06 Main motor inverter / controller;10-05 Grounding, bonding and EMC provisions;E;The inverter enclosure and EMC terminations interface with protective bonding
+10-05 Grounding, bonding and EMC provisions;08-06 Main motor inverter / controller;E;The inverter enclosure and EMC terminations interface with protective bonding
+08-07 High-voltage cabling, connectors and EMC bonding;10-03 Machine wiring harnesses and connectors;E;HV and LV wiring interact through EMC coupling and require coordinated cable segregation and shielding
+10-03 Machine wiring harnesses and connectors;08-07 High-voltage cabling, connectors and EMC bonding;E;HV and LV wiring interact through EMC coupling and require coordinated cable segregation and shielding
+08-07 High-voltage cabling, connectors and EMC bonding;10-05 Grounding, bonding and EMC provisions;E;HV cable shields and bonding terminations interface with machine grounding and EMC provisions
+10-05 Grounding, bonding and EMC provisions;08-07 High-voltage cabling, connectors and EMC bonding;E;HV cable shields and bonding terminations interface with machine grounding and EMC provisions
+08-08 DC/DC converters for low-voltage supply;10-01 24 V battery and distribution / protection;E;The DC/DC converters feed the low-voltage distribution and battery charging circuit
+10-01 24 V battery and distribution / protection;08-08 DC/DC converters for low-voltage supply;E;The DC/DC converters feed the low-voltage distribution and battery charging circuit
+08-08 DC/DC converters for low-voltage supply;10-03 Machine wiring harnesses and connectors;E;DC/DC low-voltage output connects to the low-voltage wiring installation
+10-03 Machine wiring harnesses and connectors;08-08 DC/DC converters for low-voltage supply;E;DC/DC low-voltage output connects to the low-voltage wiring installation
+08-08 DC/DC converters for low-voltage supply;10-05 Grounding, bonding and EMC provisions;E;DC/DC converter enclosure bonding and LV reference arrangement interface with grounding provisions
+10-05 Grounding, bonding and EMC provisions;08-08 DC/DC converters for low-voltage supply;E;DC/DC converter enclosure bonding and LV reference arrangement interface with grounding provisions
+09-02 Hydraulic cooling bypass / temperature control;09-01 Hydraulic oil cooler and fan;H;Cooling bypass directs hydraulic oil through or around the oil cooler
+09-02 Hydraulic cooling bypass / temperature control;09-01 Hydraulic oil cooler and fan;T;Bypass regulates oil temperature by controlling flow through the cooler
+09-08 Temperature sensors and thermal alarms;09-01 Hydraulic oil cooler and fan;T;Oil temperature sensing at cooler or associated oil line
+09-01 Hydraulic oil cooler and fan;11-01 Main PLC / machine controller;I;fan control for the hydraulic oil cooler
+09-02 Hydraulic cooling bypass / temperature control;09-08 Temperature sensors and thermal alarms;I;Thermal sensor feedback controls the bypass where an electronic rather than thermostatic control is used
+09-08 Temperature sensors and thermal alarms;09-02 Hydraulic cooling bypass / temperature control;I;Thermal sensor feedback controls the bypass where an electronic rather than thermostatic control is used
+09-02 Hydraulic cooling bypass / temperature control;11-01 Main PLC / machine controller;I;temperature control of the cooling bypass
+09-08 Temperature sensors and thermal alarms;09-03 Engine coolant loop and radiator;T;Engine coolant temperature sensing
+09-04 Glycol coolant pump, reservoir and piping;09-05 Electric motor / drive liquid cooling circuit;H;Glycol coolant circulates through the pump and motor or drive liquid cooling circuit
+09-05 Electric motor / drive liquid cooling circuit;09-04 Glycol coolant pump, reservoir and piping;H;Glycol coolant circulates through the pump and motor or drive liquid cooling circuit
+09-05 Electric motor / drive liquid cooling circuit;09-04 Glycol coolant pump, reservoir and piping;T;Glycol pump and piping circulate coolant through the motor and drive cooling circuit
+09-04 Glycol coolant pump, reservoir and piping;09-06 Glycol cooler and fan;H;Glycol coolant circulates between the pump circuit and cooler
+09-06 Glycol cooler and fan;09-04 Glycol coolant pump, reservoir and piping;H;Glycol coolant circulates between the pump circuit and cooler
+09-06 Glycol cooler and fan;09-04 Glycol coolant pump, reservoir and piping;T;Glycol circulation connects pump and piping to the coolant heat exchanger
+09-07 Variable-speed drives for cooling and auxiliary pumps;09-04 Glycol coolant pump, reservoir and piping;E;Variable-speed drive supplies the cooling pump motor
+09-08 Temperature sensors and thermal alarms;09-04 Glycol coolant pump, reservoir and piping;T;Glycol temperature sensing in coolant piping
+09-04 Glycol coolant pump, reservoir and piping;10-05 Grounding, bonding and EMC provisions;E;Conductive coolant pump motor housing interfaces with protective bonding where required
+10-05 Grounding, bonding and EMC provisions;09-04 Glycol coolant pump, reservoir and piping;E;Conductive coolant pump motor housing interfaces with protective bonding where required
+09-05 Electric motor / drive liquid cooling circuit;09-06 Glycol cooler and fan;H;Motor and drive coolant passes through the heat rejection cooler in the same liquid circuit
+09-06 Glycol cooler and fan;09-05 Electric motor / drive liquid cooling circuit;H;Motor and drive coolant passes through the heat rejection cooler in the same liquid circuit
+09-06 Glycol cooler and fan;09-05 Electric motor / drive liquid cooling circuit;T;Heat from the motor and drive coolant circuit is rejected through the glycol cooler
+09-08 Temperature sensors and thermal alarms;09-05 Electric motor / drive liquid cooling circuit;T;Motor or drive coolant temperature sensing
+09-07 Variable-speed drives for cooling and auxiliary pumps;10-02 Control cabinet(s), junction boxes and enclosures;S;Auxiliary drive equipment fastens inside the control enclosure where cabinet-mounted
+10-02 Control cabinet(s), junction boxes and enclosures;09-07 Variable-speed drives for cooling and auxiliary pumps;S;Auxiliary drive equipment fastens inside the control enclosure where cabinet-mounted
+09-07 Variable-speed drives for cooling and auxiliary pumps;10-03 Machine wiring harnesses and connectors;I;Auxiliary drive command and fault feedback signals use the low-voltage control wiring where hardwired
+10-03 Machine wiring harnesses and connectors;09-07 Variable-speed drives for cooling and auxiliary pumps;I;Auxiliary drive command and fault feedback signals use the low-voltage control wiring where hardwired
+09-07 Variable-speed drives for cooling and auxiliary pumps;10-05 Grounding, bonding and EMC provisions;E;The auxiliary drive installation requires protective bonding and EMC continuity
+10-05 Grounding, bonding and EMC provisions;09-07 Variable-speed drives for cooling and auxiliary pumps;E;The auxiliary drive installation requires protective bonding and EMC continuity
+09-07 Variable-speed drives for cooling and auxiliary pumps;11-01 Main PLC / machine controller;I;speed commands to the cooling and auxiliary drives
+09-08 Temperature sensors and thermal alarms;10-01 24 V battery and distribution / protection;E;Powered thermal monitoring devices receive low-voltage supply where required
+10-01 24 V battery and distribution / protection;09-08 Temperature sensors and thermal alarms;E;Powered thermal monitoring devices receive low-voltage supply where required
+09-08 Temperature sensors and thermal alarms;10-03 Machine wiring harnesses and connectors;E;Temperature sensor excitation or supply is carried by the harness for powered sensors
+10-03 Machine wiring harnesses and connectors;09-08 Temperature sensors and thermal alarms;E;Temperature sensor excitation or supply is carried by the harness for powered sensors
+09-08 Temperature sensors and thermal alarms;10-03 Machine wiring harnesses and connectors;I;Temperature sensor signals are carried by the machine wiring harness
+10-03 Machine wiring harnesses and connectors;09-08 Temperature sensors and thermal alarms;I;Temperature sensor signals are carried by the machine wiring harness
+09-08 Temperature sensors and thermal alarms;11-01 Main PLC / machine controller;I;Temperature monitoring provides inputs to machine temperature control and protection logic
+09-08 Temperature sensors and thermal alarms;11-02 Remote I/O modules and CAN networks;I;Remote I/O receives temperature sensor signals where the sensors terminate at an I/O node
+09-08 Temperature sensors and thermal alarms;11-05 Position, speed, pressure and load sensors;I;temperature values from the thermal sensors
+09-08 Temperature sensors and thermal alarms;11-08 Diagnostics, alarms and event logging;I;Thermal alarms provide events for diagnostics and logging
+10-02 Control cabinet(s), junction boxes and enclosures;10-01 24 V battery and distribution / protection;E;24 V distribution feeds low-voltage cabinet equipment
+10-03 Machine wiring harnesses and connectors;10-01 24 V battery and distribution / protection;E;24 V distribution supplies power through machine wiring harnesses
+10-04 Lighting, warning beacons and audible signals;10-01 24 V battery and distribution / protection;E;Low-voltage distribution powers lights, warning beacons and audible signals
+10-06 Power supply monitoring and diagnostics;10-01 24 V battery and distribution / protection;E;Power supply monitoring is electrically connected to the monitored 24 V distribution
+10-01 24 V battery and distribution / protection;11-01 Main PLC / machine controller;E;PLC powered from the 24 V system
+10-01 24 V battery and distribution / protection;11-02 Remote I/O modules and CAN networks;E;I/O modules powered from the 24 V system
+10-01 24 V battery and distribution / protection;11-03 Operator HMI / display and controls;E;HMI powered from the 24 V system
+10-01 24 V battery and distribution / protection;11-04 Radio remote-control transmitter and receiver;E;radio receiver powered from the 24 V system
+10-01 24 V battery and distribution / protection;11-05 Position, speed, pressure and load sensors;E;The low-voltage distribution supplies powered sensors through their electrical supply circuit
+10-01 24 V battery and distribution / protection;12-01 Emergency-stop devices and stop logic;E;stop circuit powered from the 24 V system
+10-03 Machine wiring harnesses and connectors;10-02 Control cabinet(s), junction boxes and enclosures;E;Cabinet and junction box terminals connect to power wiring harnesses
+10-03 Machine wiring harnesses and connectors;10-02 Control cabinet(s), junction boxes and enclosures;S;Harness connectors and cable glands attach to cabinet or junction box enclosures
+10-05 Grounding, bonding and EMC provisions;10-02 Control cabinet(s), junction boxes and enclosures;E;Metal cabinet and enclosure bonding provides electrical protection and EMC continuity
+10-06 Power supply monitoring and diagnostics;10-02 Control cabinet(s), junction boxes and enclosures;S;Supply monitoring hardware mounts inside the control cabinet
+10-02 Control cabinet(s), junction boxes and enclosures;11-01 Main PLC / machine controller;S;PLC is mounted in the control cabinet
+10-02 Control cabinet(s), junction boxes and enclosures;11-02 Remote I/O modules and CAN networks;S;I/O modules mounted in the junction boxes
+10-04 Lighting, warning beacons and audible signals;10-03 Machine wiring harnesses and connectors;E;Machine wiring carries power to lighting and warning devices
+10-05 Grounding, bonding and EMC provisions;10-03 Machine wiring harnesses and connectors;E;Harness grounding and shielding termination connect to bonding and EMC provisions
+10-06 Power supply monitoring and diagnostics;10-03 Machine wiring harnesses and connectors;E;Wiring provides power and electrical measurement connections to supply monitoring hardware
+10-03 Machine wiring harnesses and connectors;10-06 Power supply monitoring and diagnostics;I;Supply monitoring diagnostic signals are carried by the wiring harness if hardwired
+10-03 Machine wiring harnesses and connectors;11-01 Main PLC / machine controller;E;The wiring harness supplies power to the main controller
+10-03 Machine wiring harnesses and connectors;11-01 Main PLC / machine controller;I;The wiring harness conveys controller communication and control signals
+10-03 Machine wiring harnesses and connectors;11-02 Remote I/O modules and CAN networks;E;I/O signals and supply run through the machine harnesses
+10-03 Machine wiring harnesses and connectors;11-02 Remote I/O modules and CAN networks;I;CAN and remote I/O data travel through the communication wiring
+10-03 Machine wiring harnesses and connectors;11-03 Operator HMI / display and controls;E;Operator HMI electrical supply is carried by the wiring harness
+10-03 Machine wiring harnesses and connectors;11-03 Operator HMI / display and controls;I;Operator HMI exchanges control and display data through wired communication
+10-03 Machine wiring harnesses and connectors;11-04 Radio remote-control transmitter and receiver;E;The machine-side radio receiver connects to low-voltage wiring for power
+10-03 Machine wiring harnesses and connectors;11-04 Radio remote-control transmitter and receiver;I;The machine-side radio receiver passes commands to the control system through the wiring
+10-03 Machine wiring harnesses and connectors;11-05 Position, speed, pressure and load sensors;E;Powered position, speed, pressure and load sensors receive excitation or supply through the wiring
+10-03 Machine wiring harnesses and connectors;11-05 Position, speed, pressure and load sensors;I;Sensor measurement signals travel through the machine wiring
+10-03 Machine wiring harnesses and connectors;11-06 Proportional valve control and motion logic;I;Hardwired proportional valve commands pass through machine control wiring
+10-03 Machine wiring harnesses and connectors;12-01 Emergency-stop devices and stop logic;E;Emergency-stop electrical circuits connect to the machine safety wiring
+10-03 Machine wiring harnesses and connectors;12-01 Emergency-stop devices and stop logic;I;Emergency-stop signals travel through safety wiring or the wired safety network
+10-03 Machine wiring harnesses and connectors;12-02 Motion interlocks and limit switches;E;Powered interlock and limit circuits connect electrically to the machine wiring
+10-03 Machine wiring harnesses and connectors;12-02 Motion interlocks and limit switches;I;Limit and interlock signals travel through the machine wiring or wired safety network
+10-03 Machine wiring harnesses and connectors;12-06 HV isolation, discharge and electrical protection;I;The wiring carries HV safety interlock and electrical protection status signals
+10-03 Machine wiring harnesses and connectors;12-07 Drive fault response / safe torque-off interface;E;Hardwired drive safety interface connects electrically to the safety harness where fitted
+10-03 Machine wiring harnesses and connectors;12-07 Drive fault response / safe torque-off interface;I;Drive fault and safe torque-off command or feedback signals connect to the safety wiring
+10-04 Lighting, warning beacons and audible signals;11-01 Main PLC / machine controller;I;Machine alarm commands activate warning devices through the output circuit
+10-04 Lighting, warning beacons and audible signals;11-02 Remote I/O modules and CAN networks;E;I/O outputs switch the beacons and horn
+10-04 Lighting, warning beacons and audible signals;11-02 Remote I/O modules and CAN networks;I;Remote I/O issues warning beacon and horn activation commands
+10-05 Grounding, bonding and EMC provisions;11-01 Main PLC / machine controller;E;The machine controller interfaces with signal reference and EMC bonding provisions
+10-05 Grounding, bonding and EMC provisions;11-02 Remote I/O modules and CAN networks;E;CAN and remote I/O shielding and reference arrangements interface with EMC provisions
+10-05 Grounding, bonding and EMC provisions;12-06 HV isolation, discharge and electrical protection;E;protective earth uses the grounding and bonding system
+10-06 Power supply monitoring and diagnostics;11-01 Main PLC / machine controller;I;Power supply monitoring conveys supply status and faults to the main controller
+10-06 Power supply monitoring and diagnostics;11-02 Remote I/O modules and CAN networks;I;Supply diagnostic status is communicated through remote I/O where connected
+10-06 Power supply monitoring and diagnostics;11-08 Diagnostics, alarms and event logging;I;power supply faults logged
+
+
+07-06 Engine starter, alternator and engine ECU;11-01 Main PLC / machine controller;I;engine data and fault codes over CAN
+08-06 Main motor inverter / controller;11-01 Main PLC / machine controller;I;inverter status and fault codes over CAN
 11-01 Main PLC / machine controller;11-02 Remote I/O modules and CAN networks;I;PLC sends commands to the I/O modules over CAN
 11-01 Main PLC / machine controller;11-03 Operator HMI / display and controls;I;PLC sends machine status to the HMI display
 11-01 Main PLC / machine controller;11-06 Proportional valve control and motion logic;I;PLC runs the motion logic and valve control
@@ -222,82 +400,98 @@ source;target;kind;
 11-01 Main PLC / machine controller;11-08 Diagnostics, alarms and event logging;I;PLC faults and events go to diagnostics and the event log
 11-01 Main PLC / machine controller;12-01 Emergency-stop devices and stop logic;I;a PLC fault can trigger the stop logic
 11-01 Main PLC / machine controller;12-02 Motion interlocks and limit switches;I;PLC reads and acts on the interlock status
-11-02 Remote I/O modules and CAN networks;05-02 Winch hydraulic drive and brake;E;brake release output from the I/O modules
-11-02 Remote I/O modules and CAN networks;06-06 Main proportional valve manifolds;E;I/O outputs drive the valve coils
-11-02 Remote I/O modules and CAN networks;06-07 Auxiliary / function-selection manifolds;E;I/O outputs drive the valve coils
-11-02 Remote I/O modules and CAN networks;10-01 24 V battery and distribution / protection;E;I/O modules powered from the 24 V system
-11-02 Remote I/O modules and CAN networks;10-02 Control cabinet(s), junction boxes and enclosures;S;I/O modules mounted in the junction boxes
-11-02 Remote I/O modules and CAN networks;10-03 Machine wiring harnesses and connectors;E;I/O signals and supply run through the machine harnesses
-11-02 Remote I/O modules and CAN networks;10-04 Lighting, warning beacons and audible signals;E;I/O outputs switch the beacons and horn
+05-02 Winch hydraulic drive and brake;11-02 Remote I/O modules and CAN networks;E;brake release output from the I/O modules
+06-06 Main proportional valve manifolds;11-02 Remote I/O modules and CAN networks;E;I/O outputs drive the valve coils
+06-07 Auxiliary / function-selection manifolds;11-02 Remote I/O modules and CAN networks;E;I/O outputs drive the valve coils
 11-02 Remote I/O modules and CAN networks;11-01 Main PLC / machine controller;I;I/O modules send input status back to the PLC
-11-03 Operator HMI / display and controls;02-01 Main welded upper frame and mounting interfaces;S;operator console mounted on the upper frame
-11-03 Operator HMI / display and controls;10-01 24 V battery and distribution / protection;E;HMI powered from the 24 V system
+02-01 Main welded upper frame and mounting interfaces;11-03 Operator HMI / display and controls;S;operator console mounted on the upper frame
 11-03 Operator HMI / display and controls;11-01 Main PLC / machine controller;I;operator inputs from the HMI go to the PLC
-11-04 Radio remote-control transmitter and receiver;10-01 24 V battery and distribution / protection;E;radio receiver powered from the 24 V system
 11-04 Radio remote-control transmitter and receiver;11-01 Main PLC / machine controller;I;radio receiver passes operator commands to the PLC
 11-04 Radio remote-control transmitter and receiver;12-01 Emergency-stop devices and stop logic;I;emergency stop signal from the radio remote
-11-05 Position, speed, pressure and load sensors;02-03 Front and rear stabilisers / outriggers;I;outrigger position and ground contact measured
-11-05 Position, speed, pressure and load sensors;03-01 Leader base / tilting piece and pivot joints;S;leader inclination sensors mounted on the leader base
-11-05 Position, speed, pressure and load sensors;04-01 Rotary head / drill drive assembly;I;rotary head speed and torque pressure measured
-11-05 Position, speed, pressure and load sensors;04-04 Rotary head carriage and guide rollers;S;depth encoder mounted on the rotary head carriage
-11-05 Position, speed, pressure and load sensors;05-01 Main / auxiliary winch assembly (as configured);I;winch rope payout and line pull measured
-11-05 Position, speed, pressure and load sensors;06-10 Hydraulic pressure / temperature monitoring;I;hydraulic pressure and temperature values
-11-05 Position, speed, pressure and load sensors;09-08 Temperature sensors and thermal alarms;I;temperature values from the thermal sensors
+02-03 Front and rear stabilisers / outriggers;11-05 Position, speed, pressure and load sensors;I;outrigger position and ground contact measured
+03-01 Leader base / tilting piece and pivot joints;11-05 Position, speed, pressure and load sensors;S;leader inclination sensors mounted on the leader base
+04-01 Rotary head / drill drive assembly;11-05 Position, speed, pressure and load sensors;I;rotary head speed and torque pressure measured
+04-04 Rotary head carriage and guide rollers;11-05 Position, speed, pressure and load sensors;S;depth encoder mounted on the rotary head carriage
+05-01 Main / auxiliary winch assembly (as configured);11-05 Position, speed, pressure and load sensors;I;winch rope payout and line pull measured
+06-10 Hydraulic pressure / temperature monitoring;11-05 Position, speed, pressure and load sensors;I;hydraulic pressure and temperature values
 11-05 Position, speed, pressure and load sensors;11-01 Main PLC / machine controller;I;sensor signals go to the PLC
 11-05 Position, speed, pressure and load sensors;11-06 Proportional valve control and motion logic;I;position and pressure feedback used in the motion logic
 11-05 Position, speed, pressure and load sensors;11-07 Prime mover / power management software;I;speed, pressure and load feedback used for power management
 11-05 Position, speed, pressure and load sensors;12-04 Stability / operating envelope supervision;I;load, position and tilt data for the envelope supervision
-11-06 Proportional valve control and motion logic;06-01 Main hydraulic pump set;I;pump control signal (flow / displacement)
-11-06 Proportional valve control and motion logic;06-06 Main proportional valve manifolds;I;valve currents / commands for the main proportional valves
-11-06 Proportional valve control and motion logic;06-07 Auxiliary / function-selection manifolds;I;function selection commands for the auxiliary manifolds
+06-01 Main hydraulic pump set;11-06 Proportional valve control and motion logic;I;pump control signal (flow / displacement)
+06-06 Main proportional valve manifolds;11-06 Proportional valve control and motion logic;I;valve currents / commands for the main proportional valves
+06-07 Auxiliary / function-selection manifolds;11-06 Proportional valve control and motion logic;I;function selection commands for the auxiliary manifolds
 11-06 Proportional valve control and motion logic;12-02 Motion interlocks and limit switches;I;motion logic is blocked by the interlocks
 11-06 Proportional valve control and motion logic;12-04 Stability / operating envelope supervision;I;motion logic is limited by the envelope supervision
-11-07 Prime mover / power management software;06-01 Main hydraulic pump set;I;pump torque limit so the prime mover does not stall
-11-07 Prime mover / power management software;07-06 Engine starter, alternator and engine ECU;I;speed and torque request to the engine ECU
-11-07 Prime mover / power management software;08-03 Active front end (AC/DC converter);I;grid power limit for the active front end
-11-07 Prime mover / power management software;08-06 Main motor inverter / controller;I;speed and torque setpoint to the motor inverter
-11-07 Prime mover / power management software;08-09 Battery interface / battery pack and energy management;I;energy management setpoints for the battery
-11-08 Diagnostics, alarms and event logging;10-06 Power supply monitoring and diagnostics;I;power supply faults logged
+06-01 Main hydraulic pump set;11-07 Prime mover / power management software;I;pump torque limit so the prime mover does not stall
+07-06 Engine starter, alternator and engine ECU;11-07 Prime mover / power management software;I;speed and torque request to the engine ECU
+08-03 Active front end (AC/DC converter);11-07 Prime mover / power management software;I;grid power limit for the active front end
+08-06 Main motor inverter / controller;11-07 Prime mover / power management software;I;speed and torque setpoint to the motor inverter
+08-09 Battery interface / battery pack and energy management;11-07 Prime mover / power management software;I;energy management setpoints for the battery
 11-08 Diagnostics, alarms and event logging;11-03 Operator HMI / display and controls;I;alarms shown on the HMI
 11-08 Diagnostics, alarms and event logging;11-09 Remote access / telemetry interface;I;diagnostic and event data sent to the remote access / telemetry interface
 11-09 Remote access / telemetry interface;11-01 Main PLC / machine controller;I;remote access to the machine controller
 
-12-01 Emergency-stop devices and stop logic;05-02 Winch hydraulic drive and brake;E;winch brake applies on a stop
-12-01 Emergency-stop devices and stop logic;06-06 Main proportional valve manifolds;E;removes the power from the valve coils
-12-01 Emergency-stop devices and stop logic;07-06 Engine starter, alternator and engine ECU;I;stop request to the engine ECU
-12-01 Emergency-stop devices and stop logic;08-04 DC link, precharge and contactors;E;opens the contactors in the DC link
-12-01 Emergency-stop devices and stop logic;10-01 24 V battery and distribution / protection;E;stop circuit powered from the 24 V system
-12-01 Emergency-stop devices and stop logic;11-01 Main PLC / machine controller;I;stop signal to the PLC
-12-01 Emergency-stop devices and stop logic;11-04 Radio remote-control transmitter and receiver;I;stop status returned to the radio remote
+05-02 Winch hydraulic drive and brake;12-01 Emergency-stop devices and stop logic;E;winch brake applies on a stop
+06-06 Main proportional valve manifolds;12-01 Emergency-stop devices and stop logic;E;removes the power from the valve coils
+07-06 Engine starter, alternator and engine ECU;12-01 Emergency-stop devices and stop logic;I;stop request to the engine ECU
+08-04 DC link, precharge and contactors;12-01 Emergency-stop devices and stop logic;E;opens the contactors in the DC link
 12-01 Emergency-stop devices and stop logic;12-03 Load holding and safe hydraulic states;I;stop signal puts the hydraulics in a safe state
 12-01 Emergency-stop devices and stop logic;12-07 Drive fault response / safe torque-off interface;I;emergency stop triggers the drive fault response / safe torque-off
-12-02 Motion interlocks and limit switches;02-06 Sliding table and guide mechanism;I;end positions of the sliding table detected
-12-02 Motion interlocks and limit switches;03-05 Leader guide rails / wear elements;S;limit switches mounted along the leader guide rails
-12-02 Motion interlocks and limit switches;04-04 Rotary head carriage and guide rollers;I;end positions of the rotary head carriage are detected
-12-02 Motion interlocks and limit switches;11-01 Main PLC / machine controller;I;interlock and limit-switch status to the PLC
-12-02 Motion interlocks and limit switches;11-06 Proportional valve control and motion logic;I;blocks motions in the motion logic
+02-06 Sliding table and guide mechanism;12-02 Motion interlocks and limit switches;I;end positions of the sliding table detected
+03-05 Leader guide rails / wear elements;12-02 Motion interlocks and limit switches;S;limit switches mounted along the leader guide rails
+04-04 Rotary head carriage and guide rollers;12-02 Motion interlocks and limit switches;I;end positions of the rotary head carriage are detected
 12-02 Motion interlocks and limit switches;12-03 Load holding and safe hydraulic states;I;interlock trip holds the hydraulics in a safe state
-12-03 Load holding and safe hydraulic states;02-04 Outrigger cylinders, feet and locking devices;H;outrigger cylinders are held and locked
-12-03 Load holding and safe hydraulic states;03-03 Leader raising / tilting cylinders;H;load on the leader cylinders is held
-12-03 Load holding and safe hydraulic states;04-06 Clamping jaws, sliders and cylinders;H;clamping cylinders stay closed on the casing
-12-03 Load holding and safe hydraulic states;05-02 Winch hydraulic drive and brake;L;winch brake holds the suspended load
-12-03 Load holding and safe hydraulic states;06-08 Load-holding, relief and check valves;H;load is held by the load-holding valves
-12-04 Stability / operating envelope supervision;02-03 Front and rear stabilisers / outriggers;I;outrigger status used for the stability check
-12-04 Stability / operating envelope supervision;03-01 Leader base / tilting piece and pivot joints;I;leader angle used for the stability check
-12-04 Stability / operating envelope supervision;11-05 Position, speed, pressure and load sensors;I;envelope supervision depends on the sensor data
-12-04 Stability / operating envelope supervision;11-06 Proportional valve control and motion logic;I;motions are limited outside the safe envelope
+02-04 Outrigger cylinders, feet and locking devices;12-03 Load holding and safe hydraulic states;H;outrigger cylinders are held and locked
+04-06 Clamping jaws, sliders and cylinders;12-03 Load holding and safe hydraulic states;H;clamping cylinders stay closed on the casing
+05-02 Winch hydraulic drive and brake;12-03 Load holding and safe hydraulic states;L;winch brake holds the suspended load
+06-08 Load-holding, relief and check valves;12-03 Load holding and safe hydraulic states;H;load is held by the load-holding valves
+02-03 Front and rear stabilisers / outriggers;12-04 Stability / operating envelope supervision;I;outrigger status used for the stability check
+03-01 Leader base / tilting piece and pivot joints;12-04 Stability / operating envelope supervision;I;leader angle used for the stability check
 12-04 Stability / operating envelope supervision;12-02 Motion interlocks and limit switches;I;envelope supervision triggers the motion interlocks
-12-05 Guards, access protection and warning labels;02-08 Guards, access panels and service supports;S;guards are fitted to the access panels and supports
-12-05 Guards, access protection and warning labels;05-04 Sheaves, rope guides and guards;S;guards are fitted to the sheaves and rope guides
+02-08 Guards, access panels and service supports;12-05 Guards, access protection and warning labels;S;guards are fitted to the access panels and supports
+05-04 Sheaves, rope guides and guards;12-05 Guards, access protection and warning labels;S;guards are fitted to the sheaves and rope guides
 12-05 Guards, access protection and warning labels;12-02 Motion interlocks and limit switches;I;guard and access switches feed the interlocks
-12-06 HV isolation, discharge and electrical protection;08-01 400 Vac supply inlet and main isolation;E;isolates the supply
-12-06 HV isolation, discharge and electrical protection;08-04 DC link, precharge and contactors;E;discharges the DC link
-12-06 HV isolation, discharge and electrical protection;08-07 High-voltage cabling, connectors and EMC bonding;E;protective earth and insulation monitoring on the HV cabling
-12-06 HV isolation, discharge and electrical protection;10-05 Grounding, bonding and EMC provisions;E;protective earth uses the grounding and bonding system
-12-07 Drive fault response / safe torque-off interface;08-06 Main motor inverter / controller;I;safe torque-off input of the inverter
+08-01 400 Vac supply inlet and main isolation;12-06 HV isolation, discharge and electrical protection;E;isolates the supply
+08-04 DC link, precharge and contactors;12-06 HV isolation, discharge and electrical protection;E;discharges the DC link
+08-07 High-voltage cabling, connectors and EMC bonding;12-06 HV isolation, discharge and electrical protection;E;protective earth and insulation monitoring on the HV cabling
+08-06 Main motor inverter / controller;12-07 Drive fault response / safe torque-off interface;I;safe torque-off input of the inverter
 12-07 Drive fault response / safe torque-off interface;12-06 HV isolation, discharge and electrical protection;I;drive fault triggers HV isolation and discharge
-12-08 Emergency recovery / manual lowering provisions;06-08 Load-holding, relief and check valves;H;manual lowering opens the load-holding valves
+06-08 Load-holding, relief and check valves;12-08 Emergency recovery / manual lowering provisions;H;manual lowering opens the load-holding valves
 12-08 Emergency recovery / manual lowering provisions;12-03 Load holding and safe hydraulic states;H;manual lowering opens the load-holding valves
+11-01 Main PLC / machine controller;Hydrauvision - Industrial automation and software;R;writes the machine control software in the PLC
+11-01 Main PLC / machine controller;Technotron - Automation and controls;R;selects and configures the PLC hardware
+11-01 Main PLC / machine controller;Technotron - Panels and commissioning;R;builds the PLC into the control cabinet
+11-02 Remote I/O modules and CAN networks;Technotron - Automation and controls;R;designs the remote I/O and CAN network
+11-02 Remote I/O modules and CAN networks;Technotron - Electrical and instrumentation engineering;R;engineers the I/O wiring and field connections
+11-03 Operator HMI / display and controls;Hydrauvision - Industrial automation and software;R;designs the HMI screens and operator functions
+11-03 Operator HMI / display and controls;Fundex - Engineering;R;defines the operator controls and cab layout
+11-04 Radio remote-control transmitter and receiver;Technotron - Automation and controls;R;selects and integrates the radio remote control
+11-04 Radio remote-control transmitter and receiver;Fundex - Engineering;R;defines which machine functions are on the remote
+11-05 Position, speed, pressure and load sensors;Technotron - Electrical and instrumentation engineering;R;selects and wires the instrumentation
+11-05 Position, speed, pressure and load sensors;Hydrauvision - Hydraulic systems;R;places pressure sensors in the hydraulic circuit
+11-06 Proportional valve control and motion logic;Hydrauvision - Industrial automation and software;R;writes the valve control and motion logic
+11-06 Proportional valve control and motion logic;Hydrauvision - Hydraulic systems;R;sets the hydraulic requirements for the valve control
+11-07 Prime mover / power management software;Hydrauvision - Drive and power systems;R;designs the prime mover and power management
+11-07 Prime mover / power management software;XYZ Dynamics - Electrification and mechatronics;R;designs the energy management for the electric version
+11-08 Diagnostics, alarms and event logging;Hydrauvision - Industrial automation and software;R;designs the diagnostics, alarms and event log
+11-08 Diagnostics, alarms and event logging;Fundex - Commissioning and service;R;uses the diagnostics for commissioning and service
+11-09 Remote access / telemetry interface;Hydrauvision - Industrial automation and software;R;designs the remote access and telemetry interface
+11-09 Remote access / telemetry interface;Fundex - Commissioning and service;R;uses remote access for field service
+12-01 Emergency-stop devices and stop logic;Technotron - Electrical and instrumentation engineering;R;designs the emergency-stop circuit
+12-01 Emergency-stop devices and stop logic;Hydrauvision - Industrial automation and software;R;programs the stop logic
+12-02 Motion interlocks and limit switches;Hydrauvision - Industrial automation and software;R;programs the motion interlocks
+12-02 Motion interlocks and limit switches;Fundex - Engineering;R;places the limit switches on the machine
+12-03 Load holding and safe hydraulic states;Hydrauvision - Hydraulic systems;R;designs the load-holding valves and safe hydraulic states
+12-04 Stability / operating envelope supervision;Fundex - Engineering;R;defines the stability limits of the machine
+12-04 Stability / operating envelope supervision;Hydrauvision - Industrial automation and software;R;programs the envelope supervision
+12-05 Guards, access protection and warning labels;Fundex - Engineering;R;designs the guards, access protection and warning labels
+12-06 HV isolation, discharge and electrical protection;Technotron - Electrical and instrumentation engineering;R;designs the HV isolation and electrical protection
+12-06 HV isolation, discharge and electrical protection;XYZ Dynamics - Electrification and mechatronics;R;specifies HV safety for the battery and drivetrain
+12-07 Drive fault response / safe torque-off interface;XYZ Dynamics - Electrification and mechatronics;R;designs the drive fault response of the electric drivetrain
+12-07 Drive fault response / safe torque-off interface;Hydrauvision - Drive and power systems;R;integrates safe torque-off in the drive system
+12-08 Emergency recovery / manual lowering provisions;Hydrauvision - Hydraulic systems;R;designs the manual lowering provisions
+12-08 Emergency recovery / manual lowering provisions;Fundex - Engineering;R;defines the emergency recovery procedure
 
 Fundex - Engineering;Fundex - Manufacturing and assembly;I;Provides engineering drawings and assembly specifications
 Fundex - Engineering;Fundex - Commissioning and service;I;Provides functional requirements and testing specifications
