@@ -105,6 +105,7 @@ source;target;kind;motivation
 02-07 Sliding-table hydraulic cylinders;Hydrauvision - Hydraulic systems;R;specifies the hydraulic requirements and where the supply and return lines connect
 02-08 Guards, access panels and service supports;Fundex - Engineering;R;designs the guards, panels and supports so equipment is protected and can be reached for service
 02-08 Guards, access panels and service supports;Fundex - Manufacturing and assembly;R;fits the guards, panels and supports and checks they are secure and allow access
+
 03-01 Leader base / tilting piece and pivot joints;03-02 Leader sections and bolted joints;S;leader sections are bolted to the base and tilting piece
 03-01 Leader base / tilting piece and pivot joints;03-04 Leader alignment and positioning linkages;S;leader base and tilting piece are connected to the alignment linkages
 03-02 Leader sections and bolted joints;03-03 Leader raising / tilting cylinders;S;leader sections are connected to the raising and tilting cylinders
@@ -149,6 +150,8 @@ source;target;kind;motivation
 03-05 Leader guide rails / wear elements;Fundex - Manufacturing and assembly;R;
 03-06 Top jib / crown structure and sheaves;Fundex - Manufacturing and assembly;R;
 03-07 Leader transport supports and locking provisions;Fundex - Manufacturing and assembly;R;
+03-05 Leader guide rails / wear elements;04-04 Rotary head carriage and guide rollers;S;guide the carriage rollers along the leader 
+
 04-01 Rotary head / drill drive assembly;04-02 Rotary head hydraulic motors and gearing;L;rotary head is driven by the hydraulic motors
 04-01 Rotary head / drill drive assembly;04-03 Rack-and-pinion feed / pull-down drive;L;feeds the drill
 04-01 Rotary head / drill drive assembly;04-03 Rack-and-pinion feed / pull-down drive;S;bolted on the head
@@ -190,6 +193,8 @@ source;target;kind;motivation
 04-07 Drilling tools, casing and adapters;Hydrauvision - System engineering and integration;R;
 04-08 Grout / concrete connection and tooling interfaces;Hydrauvision - System engineering and integration;R;
 04-02 Rotary head hydraulic motors and gearing;Technotron - Automation and controls;R;
+04-04 Rotary head carriage and guide rollers;03-05 Leader guide rails / wear elements;L;transfer side loads from the carriage into the guide rails 
+04-01 Rotary head / drill drive assembly;04-07 Drilling tools, casing and adapters;L;transfers torque to drill holes through the drive adapter
 
 05-01 Main / auxiliary winch assembly (as configured);05-03 Wire rope, hook and termination;L;pulls the rope
 05-03 Wire rope, hook and termination;05-04 Sheaves, rope guides and guards;L;rope tension to sheaves
@@ -222,6 +227,7 @@ source;target;kind;motivation
 05-05 Winch holding and overload protection interfaces;Hydrauvision - Hydraulic systems;R;designs the load holding circuit
 05-05 Winch holding and overload protection interfaces;Hydrauvision - Industrial automation and software;R;implements overload protection logic
 05-05 Winch holding and overload protection interfaces;Fundex - Commissioning and service;R;tests winch safety functions
+05-03 Wire rope, hook and termination;03-06 Top jib / crown structure and sheaves;L;provides tension to the top-jib sheaves by wire rope
 
 06-02 Pump drive gearbox / mechanical coupling;06-01 Main hydraulic pump set;S; provides the mounting flange for the hydraulic pump
 06-02 Pump drive gearbox / mechanical coupling;06-01 Main hydraulic pump set;L;drives the hydraulic pump
