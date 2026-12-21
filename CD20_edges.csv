@@ -1,64 +1,110 @@
 source;target;kind;motivation
-01-01 Crawler chassis and cross-frame;01-02 Left and right track assemblies (chains, shoes, rollers, idlers);S;The crawler chassis provides mounting points for the left and right track assemblies
-01-01 Crawler chassis and cross-frame;01-03 Track tensioning assemblies;S;The undercarriage structure provides mounting and reaction points for the track tensioners
-01-01 Crawler chassis and cross-frame;01-04 Track drive motors and reduction gears;S;The undercarriage supports the fixed drive motor and reduction gear housings
-01-01 Crawler chassis and cross-frame;01-05 Slewing ring and mounting interface;S;The cross-frame provides the lower mounting face for the slewing ring
-01-01 Crawler chassis and cross-frame;01-06 Hydraulic rotary swivel / centre joint;S;The undercarriage provides a fixed reference for the lower side of the rotary swivel
-01-01 Crawler chassis and cross-frame;06-09 Pipes, hoses, fittings and bulkhead interfaces;S;The undercarriage provides clamp points for the travel hoses routed to the track motors
-01-01 Crawler chassis and cross-frame;10-05 Grounding, bonding and EMC provisions;E;The undercarriage is a chassis bonding point where a bonding connection is fitted
-01-02 Left and right track assemblies (chains, shoes, rollers, idlers);01-01 Crawler chassis and cross-frame;L;Ground support and traction forces pass from the tracks to the crawler chassis
-01-02 Left and right track assemblies (chains, shoes, rollers, idlers);12-04 Stability / operating envelope supervision;I;The track contact footprint defines the support boundary for stability checks in track-supported mode, if this mode is supervised
-01-03 Track tensioning assemblies;01-02 Left and right track assemblies (chains, shoes, rollers, idlers);L;The tensioner loads the idler to maintain track-chain tension
-01-04 Track drive motors and reduction gears;01-01 Crawler chassis and cross-frame;L;Drive torque produces a reaction through the fixed gearbox mounts into the undercarriage
-01-04 Track drive motors and reduction gears;01-02 Left and right track assemblies (chains, shoes, rollers, idlers);L;The reduction gear transmits torque to the track drive sprocket
-01-04 Track drive motors and reduction gears;01-06 Hydraulic rotary swivel / centre joint;H;Travel motor return oil passes back through the rotary swivel if the travel circuit is routed through it
-01-04 Track drive motors and reduction gears;11-05 Position, speed, pressure and load sensors;I;Track motor or gearbox speed is measured for travel feedback where speed sensing is fitted
-01-05 Slewing ring and mounting interface;01-01 Crawler chassis and cross-frame;L;The slewing ring transfers upper structure forces and overturning moments to the cross-frame
-01-05 Slewing ring and mounting interface;11-05 Position, speed, pressure and load sensors;I;Slew angle is measured at the ring or rotating joint where a position sensor is fitted
-01-06 Hydraulic rotary swivel / centre joint;01-04 Track drive motors and reduction gears;H;The rotary swivel routes pressurised hydraulic oil to the track drive motors across the rotating joint
-01-06 Hydraulic rotary swivel / centre joint;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;Travel pressure and return lines connect to the upper ports of the hydraulic swivel
-01-06 Hydraulic rotary swivel / centre joint;06-09 Pipes, hoses, fittings and bulkhead interfaces;S;Hose fittings fasten to the hydraulic swivel ports and seal the line connections
-
-02-01 Main welded upper frame and mounting interfaces;02-02 Slew drive motor, gearbox and pinion;S;The upper frame provides the mounting points for the slew drive motor and gearbox
-02-01 Main welded upper frame and mounting interfaces;02-03 Front and rear stabilisers / outriggers;S;The upper frame provides attachment points for the stabiliser assemblies
-02-01 Main welded upper frame and mounting interfaces;02-05 Ballast / counterweight and retainers;S;The upper frame provides mounting and retention points for the ballast
-02-01 Main welded upper frame and mounting interfaces;02-06 Sliding table and guide mechanism;S;The upper frame supports the sliding-table guide mechanism
-02-01 Main welded upper frame and mounting interfaces;02-07 Sliding-table hydraulic cylinders;S;The upper frame provides the fixed-side attachment for the sliding-table cylinders
-02-01 Main welded upper frame and mounting interfaces;01-05 Slewing ring and mounting interface;S;The upper frame bolts to the rotating side of the slewing ring
-02-01 Main welded upper frame and mounting interfaces;01-05 Slewing ring and mounting interface;L;The upper frame transmits its weight and operating loads into the slewing ring
-02-01 Main welded upper frame and mounting interfaces;03-01 Leader base / tilting piece and pivot joints;S;The upper frame provides the mounting interface for the leader-base pivot
-02-01 Main welded upper frame and mounting interfaces;03-01 Leader base / tilting piece and pivot joints;L;The upper frame reacts the working forces and moments at the leader-base pivot
-02-01 Main welded upper frame and mounting interfaces;03-03 Leader raising / tilting cylinders;S;The upper frame carries the fixed-end mounts for the leader tilting cylinders where they are frame-mounted
-02-01 Main welded upper frame and mounting interfaces;03-07 Leader transport supports and locking provisions;S;Transport supports for the stowed leader attach to the upper frame where fitted there
-02-01 Main welded upper frame and mounting interfaces;05-01 Main / auxiliary winch assembly (as configured);S;The upper frame provides mounting points for a frame-mounted winch, if configured
-02-01 Main welded upper frame and mounting interfaces;06-04 Hydraulic reservoir, breathers and level indication;S;The upper frame supports the hydraulic reservoir through its mounting brackets
-02-01 Main welded upper frame and mounting interfaces;06-09 Pipes, hoses, fittings and bulkhead interfaces;S;The upper frame provides clamp points and bulkhead mounts for hydraulic lines
-02-01 Main welded upper frame and mounting interfaces;07-01 Diesel engine and engine mounting;S;The upper frame supports the diesel engine through its mounts on the diesel version
-02-01 Main welded upper frame and mounting interfaces;07-02 Fuel tank, supply and return circuit;S;The upper frame supports and retains the fuel tank where it is frame-mounted on the diesel version
-02-01 Main welded upper frame and mounting interfaces;08-05 PM electric motor and mounting;S;The upper frame supports the main electric motor through its mounting points on the electric version
-02-01 Main welded upper frame and mounting interfaces;08-09 Battery interface / battery pack and energy management;S;The upper frame supports the battery enclosure if the electric version has an onboard frame-mounted pack
-02-01 Main welded upper frame and mounting interfaces;09-01 Hydraulic oil cooler and fan;S;The upper frame supports the hydraulic oil cooler and fan where the cooler assembly is frame-mounted
-02-01 Main welded upper frame and mounting interfaces;10-02 Control cabinet(s), junction boxes and enclosures;S;Electrical cabinets and junction boxes fasten to brackets on the upper frame
-02-01 Main welded upper frame and mounting interfaces;10-03 Machine wiring harnesses and connectors;S;Harness clips and cable supports fasten to the upper frame along the wiring route
-02-01 Main welded upper frame and mounting interfaces;10-05 Grounding, bonding and EMC provisions;E;Bonding straps connect the conductive upper frame to the machine bonding system
-02-02 Slew drive motor, gearbox and pinion;02-01 Main welded upper frame and mounting interfaces;L;Slewing torque produces a reaction at the gearbox mounts on the upper frame
-02-02 Slew drive motor, gearbox and pinion;01-05 Slewing ring and mounting interface;L;The slew pinion meshes with the slewing ring gear to transmit turning torque
-02-02 Slew drive motor, gearbox and pinion;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;Pressure and return hoses connect to the slew drive if it uses a hydraulic motor
-02-03 Front and rear stabilisers / outriggers;02-01 Main welded upper frame and mounting interfaces;L;Ground reactions pass from the deployed outriggers into the frame through their mounting points
-02-03 Front and rear stabilisers / outriggers;02-04 Outrigger cylinders, feet and locking devices;S;The outrigger structure locates and supports the cylinders and locking hardware
-02-03 Front and rear stabilisers / outriggers;11-05 Position, speed, pressure and load sensors;S;Outrigger-mounted position or contact sensors attach at the stabiliser assembly
-02-04 Outrigger cylinders, feet and locking devices;02-03 Front and rear stabilisers / outriggers;L;Ground reactions from the deployed feet pass through the cylinder or locking assembly into the outrigger structure
-02-04 Outrigger cylinders, feet and locking devices;06-08 Load-holding, relief and check valves;H;Port-mounted load-holding valves control oil leaving the outrigger cylinders where fitted
-02-04 Outrigger cylinders, feet and locking devices;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;Hydraulic hoses carry oil to and from the outrigger cylinder ports
-02-05 Ballast / counterweight and retainers;02-01 Main welded upper frame and mounting interfaces;L;Ballast weight and inertial forces pass into the upper frame through its supports and retainers
-02-05 Ballast / counterweight and retainers;12-04 Stability / operating envelope supervision;I;Ballast configuration is an input to the stability envelope if the control system uses selectable ballast settings
-02-06 Sliding table and guide mechanism;02-01 Main welded upper frame and mounting interfaces;L;The sliding table transfers guide reaction forces into the upper frame
-02-06 Sliding table and guide mechanism;02-07 Sliding-table hydraulic cylinders;S;The moving table provides the attachment point for the moving end of the hydraulic cylinders
-02-06 Sliding table and guide mechanism;12-02 Motion interlocks and limit switches;S;Table-mounted limit-switch brackets or trip targets attach to the sliding-table assembly where fitted
-02-07 Sliding-table hydraulic cylinders;02-06 Sliding table and guide mechanism;L;The cylinders apply push and pull forces to move the sliding table
-02-07 Sliding-table hydraulic cylinders;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;Hydraulic hoses supply and return oil at the sliding-table cylinder ports
-02-08 Guards, access panels and service supports;02-01 Main welded upper frame and mounting interfaces;S;The guards, access panels and service supports attach to the upper frame at mounting points
-
+01-01 Crawler chassis and cross-frame;01-02 Left and right track assemblies (chains, shoes, rollers, idlers);S;crawler chassis provides mounting points for the left and right track assemblies
+01-01 Crawler chassis and cross-frame;01-03 Track tensioning assemblies;S;undercarriage structure provides mounting and reaction points for the track tensioners
+01-01 Crawler chassis and cross-frame;01-04 Track drive motors and reduction gears;S;undercarriage supports the fixed drive motor and reduction gear housings
+01-01 Crawler chassis and cross-frame;01-05 Slewing ring and mounting interface;S;cross-frame provides the lower mounting face for the slewing ring
+01-01 Crawler chassis and cross-frame;01-06 Hydraulic rotary swivel / centre joint;S;undercarriage provides a fixed reference for the lower side of the rotary swivel
+01-01 Crawler chassis and cross-frame;06-09 Pipes, hoses, fittings and bulkhead interfaces;S;undercarriage provides clamp points for the travel hoses routed to the track motors
+01-01 Crawler chassis and cross-frame;10-05 Grounding, bonding and EMC provisions;E;undercarriage is a chassis bonding point where a bonding connection is fitted
+01-02 Left and right track assemblies (chains, shoes, rollers, idlers);01-01 Crawler chassis and cross-frame;L;ground support and traction forces pass from the tracks to the crawler chassis
+01-02 Left and right track assemblies (chains, shoes, rollers, idlers);12-04 Stability / operating envelope supervision;I;track contact footprint defines the support boundary for stability checks in track-supported mode, if this mode is supervised
+01-03 Track tensioning assemblies;01-02 Left and right track assemblies (chains, shoes, rollers, idlers);L;tensioner loads the idler to maintain track-chain tension
+01-04 Track drive motors and reduction gears;01-01 Crawler chassis and cross-frame;L;drive torque produces a reaction through the fixed gearbox mounts into the undercarriage
+01-04 Track drive motors and reduction gears;01-02 Left and right track assemblies (chains, shoes, rollers, idlers);L;reduction gear transmits torque to the track drive sprocket
+01-04 Track drive motors and reduction gears;01-06 Hydraulic rotary swivel / centre joint;H;travel motor return oil passes back through the rotary swivel if the travel circuit is routed through it
+01-04 Track drive motors and reduction gears;11-05 Position, speed, pressure and load sensors;I;track motor or gearbox speed is measured for travel feedback where speed sensing is fitted
+01-05 Slewing ring and mounting interface;01-01 Crawler chassis and cross-frame;L;slewing ring transfers upper structure forces and overturning moments to the cross-frame
+01-05 Slewing ring and mounting interface;11-05 Position, speed, pressure and load sensors;I;slew angle is measured at the ring or rotating joint where a position sensor is fitted
+01-06 Hydraulic rotary swivel / centre joint;01-04 Track drive motors and reduction gears;H;rotary swivel routes pressurised hydraulic oil to the track drive motors across the rotating joint
+01-06 Hydraulic rotary swivel / centre joint;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;travel pressure and return lines connect to the upper ports of the hydraulic swivel
+01-06 Hydraulic rotary swivel / centre joint;06-09 Pipes, hoses, fittings and bulkhead interfaces;S;hose fittings fasten to the hydraulic swivel ports and seal the line connections
+01-06 Hydraulic rotary swivel / centre joint;02-01 Main welded upper frame and mounting interfaces;S;upper half of the swivel is mounted to the upper frame
+01-01 Crawler chassis and cross-frame;Fundex - Engineering;R;designs the chassis and the mounts for the tracks, slewing ring and swivel
+01-01 Crawler chassis and cross-frame;Fundex - Manufacturing and assembly;R;builds the chassis and prepares the mounting points
+01-01 Crawler chassis and cross-frame;Hydrauvision - Hydraulic systems;R;decides where the travel hoses and clamps go
+01-01 Crawler chassis and cross-frame;Technotron - Electrical and instrumentation engineering;R;specifies where the chassis bonding connection goes
+01-02 Left and right track assemblies (chains, shoes, rollers, idlers);Fundex - Engineering;R;specifies the tracks, how they mount and their contact area with the ground
+01-02 Left and right track assemblies (chains, shoes, rollers, idlers);Fundex - Manufacturing and assembly;R;fits and aligns both tracks on the chassis
+01-03 Track tensioning assemblies;Fundex - Engineering;R;sets where the tensioner mounts and how far it can move the idler
+01-03 Track tensioning assemblies;Fundex - Manufacturing and assembly;R;fits the tensioners and sets the initial track tension
+01-03 Track tensioning assemblies;Fundex - Commissioning and service;R;checks track tension during commissioning and service
+01-04 Track drive motors and reduction gears;Fundex - Engineering;R;designs the gearbox mounts to take drive torque and keep the sprocket aligned
+01-04 Track drive motors and reduction gears;Fundex - Manufacturing and assembly;R;fits and aligns the track motors and gearboxes
+01-04 Track drive motors and reduction gears;Fundex - Commissioning and service;R;checks how the machine travels and responds to the controls during commissioning
+01-04 Track drive motors and reduction gears;Hydrauvision - Hydraulic systems;R;sets the track motor pressure and flow and specifies the return connection to the swivel
+01-05 Slewing ring and mounting interface;Fundex - Engineering;R;specifies the slewing ring and how it mounts and carries loads between the frames
+01-05 Slewing ring and mounting interface;Fundex - Manufacturing and assembly;R;fits and aligns the slewing ring between the upper frame and chassis
+01-05 Slewing ring and mounting interface;Fundex - Commissioning and service;R;checks that the upper frame turns smoothly through its full range
+01-06 Hydraulic rotary swivel / centre joint;Fundex - Engineering;R;sets where the swivel mounts, how it is restrained and how much clearance it needs
+01-06 Hydraulic rotary swivel / centre joint;Fundex - Manufacturing and assembly;R;fits and aligns the swivel at the rotating joint
+01-06 Hydraulic rotary swivel / centre joint;Hydrauvision - Hydraulic systems;R;sets the swivel pressure rating and where the supply and return lines connect
+02-01 Main welded upper frame and mounting interfaces;02-02 Slew drive motor, gearbox and pinion;S;provides the mounting points for the slew drive motor and gearbox
+02-01 Main welded upper frame and mounting interfaces;02-03 Front and rear stabilisers / outriggers;S;provides attachment points for the stabiliser assemblies
+02-01 Main welded upper frame and mounting interfaces;02-05 Ballast / counterweight and retainers;S;provides mounting and retention points for the ballast
+02-01 Main welded upper frame and mounting interfaces;02-06 Sliding table and guide mechanism;S;supports the sliding-table guide mechanism
+02-01 Main welded upper frame and mounting interfaces;02-07 Sliding-table hydraulic cylinders;S;provides the fixed-side attachment for the sliding-table cylinders
+02-01 Main welded upper frame and mounting interfaces;01-05 Slewing ring and mounting interface;S;bolts to the rotating side of the slewing ring
+02-01 Main welded upper frame and mounting interfaces;01-05 Slewing ring and mounting interface;L;transmits its weight and operating loads into the slewing ring
+02-01 Main welded upper frame and mounting interfaces;03-01 Leader base / tilting piece and pivot joints;S;provides the mounting interface for the leader-base pivot
+02-01 Main welded upper frame and mounting interfaces;03-01 Leader base / tilting piece and pivot joints;L;reacts the working forces and moments at the leader-base pivot
+02-01 Main welded upper frame and mounting interfaces;03-03 Leader raising / tilting cylinders;S;carries the fixed-end mounts for the leader tilting cylinders where they are frame-mounted
+02-01 Main welded upper frame and mounting interfaces;03-07 Leader transport supports and locking provisions;S;supports for the stowed leader attach to the upper frame where fitted there
+02-01 Main welded upper frame and mounting interfaces;05-01 Main / auxiliary winch assembly (as configured);S;provides mounting points for a frame-mounted winch
+02-01 Main welded upper frame and mounting interfaces;06-04 Hydraulic reservoir, breathers and level indication;S;supports the hydraulic reservoir through its mounting brackets
+02-01 Main welded upper frame and mounting interfaces;06-09 Pipes, hoses, fittings and bulkhead interfaces;S;provides clamp points and bulkhead mounts for hydraulic lines
+02-01 Main welded upper frame and mounting interfaces;07-01 Diesel engine and engine mounting;S;supports the diesel engine through its mounts on the diesel version
+02-01 Main welded upper frame and mounting interfaces;07-02 Fuel tank, supply and return circuit;S;supports and retains the fuel tank where it is frame-mounted on the diesel version
+02-01 Main welded upper frame and mounting interfaces;08-05 PM electric motor and mounting;S;supports the main electric motor through its mounting points on the electric version
+02-01 Main welded upper frame and mounting interfaces;08-09 Battery interface / battery pack and energy management;S;supports the battery enclosure if the electric version has an onboard frame-mounted pack
+02-01 Main welded upper frame and mounting interfaces;09-01 Hydraulic oil cooler and fan;S;supports the hydraulic oil cooler and fan where the cooler assembly is frame-mounted
+02-01 Main welded upper frame and mounting interfaces;10-02 Control cabinet(s), junction boxes and enclosures;S;electrical cabinets and junction boxes fasten to brackets on the upper frame
+02-01 Main welded upper frame and mounting interfaces;10-03 Machine wiring harnesses and connectors;S;harness clips and cable supports fasten to the upper frame along the wiring route
+02-01 Main welded upper frame and mounting interfaces;10-05 Grounding, bonding and EMC provisions;E;bonding straps connect the conductive upper frame to the machine bonding system
+02-02 Slew drive motor, gearbox and pinion;02-01 Main welded upper frame and mounting interfaces;L;slewing torque produces a reaction at the gearbox mounts on the upper frame
+02-02 Slew drive motor, gearbox and pinion;01-05 Slewing ring and mounting interface;L;slew pinion meshes with the slewing ring gear to transmit turning torque
+02-02 Slew drive motor, gearbox and pinion;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;pressure and return hoses connect to the slew drive if it uses a hydraulic motor
+02-03 Front and rear stabilisers / outriggers;02-01 Main welded upper frame and mounting interfaces;L;ground reactions pass from the deployed outriggers into the frame through their mounting points
+02-03 Front and rear stabilisers / outriggers;02-04 Outrigger cylinders, feet and locking devices;S;outrigger structure locates and supports the cylinders and locking hardware
+02-03 Front and rear stabilisers / outriggers;11-05 Position, speed, pressure and load sensors;S;outrigger-mounted position or contact sensors attach at the stabiliser assembly
+02-04 Outrigger cylinders, feet and locking devices;02-03 Front and rear stabilisers / outriggers;L;ground reactions from the deployed feet pass through the cylinder or locking assembly into the outrigger structure
+02-04 Outrigger cylinders, feet and locking devices;06-08 Load-holding, relief and check valves;H;load-holding valves control oil leaving the outrigger cylinders where fitted
+02-04 Outrigger cylinders, feet and locking devices;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;hydraulic hoses carry oil to and from the outrigger cylinder ports
+02-05 Ballast / counterweight and retainers;02-01 Main welded upper frame and mounting interfaces;L;ballast weight and inertial forces pass into the upper frame through its supports and retainers
+02-05 Ballast / counterweight and retainers;12-04 Stability / operating envelope supervision;I;input to the stability envelope if the control system uses selectable ballast settings
+02-06 Sliding table and guide mechanism;02-01 Main welded upper frame and mounting interfaces;L;sliding table transfers guide reaction forces into the upper frame
+02-06 Sliding table and guide mechanism;02-07 Sliding-table hydraulic cylinders;S;moving table provides the attachment point for the moving end of the hydraulic cylinders
+02-06 Sliding table and guide mechanism;12-02 Motion interlocks and limit switches;S;limit-switch brackets or trip targets attach to the sliding-table assembly where fitted
+02-07 Sliding-table hydraulic cylinders;02-06 Sliding table and guide mechanism;L;cylinders apply push and pull forces to move the sliding table
+02-07 Sliding-table hydraulic cylinders;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;hydraulic hoses supply and return oil at the sliding-table cylinder ports
+02-08 Guards, access panels and service supports;02-01 Main welded upper frame and mounting interfaces;S;guards, access panels and service supports attach to the upper frame at mounting points
+02-01 Main welded upper frame and mounting interfaces;Fundex - Engineering;R;designs the frame to carry the loads and sets where equipment mounts, including the diesel package on the diesel version
+02-01 Main welded upper frame and mounting interfaces;Fundex - Manufacturing and assembly;R;builds the upper frame and mounts the equipment during assembly
+02-01 Main welded upper frame and mounting interfaces;Hydrauvision - Hydraulic systems;R;sets the mounting and routing requirements for the hydraulic tank, oil cooler and hoses
+02-01 Main welded upper frame and mounting interfaces;Hydrauvision - Drive and power systems;R;sets the mounting and cooling needs for the electric drive equipment fitted to the frame
+02-01 Main welded upper frame and mounting interfaces;Hydrauvision - System engineering and integration;R;makes sure the hydraulics and electric drive have enough space on the frame
+02-01 Main welded upper frame and mounting interfaces;Technotron - Electrical and instrumentation engineering;R;sets cabinet mounts, cable routes and bonding points on the frame
+02-02 Slew drive motor, gearbox and pinion;Fundex - Engineering;R;sets how the gearbox mounts, how the pinion meshes with the ring and how the frame takes the torque
+02-02 Slew drive motor, gearbox and pinion;Fundex - Manufacturing and assembly;R;fits the slew drive and sets the pinion alignment and gear clearance
+02-02 Slew drive motor, gearbox and pinion;Hydrauvision - Hydraulic systems;R;specifies the pressure and return lines if the slew drive uses a hydraulic motor
+02-03 Front and rear stabilisers / outriggers;Fundex - Engineering;R;sets the outrigger shape, mounting points and loads used in the stability checks
+02-03 Front and rear stabilisers / outriggers;Fundex - Manufacturing and assembly;R;fits and aligns the outriggers on the frame
+02-03 Front and rear stabilisers / outriggers;Fundex - Commissioning and service;R;checks that the outriggers extend, retract and show the right status at commissioning
+02-03 Front and rear stabilisers / outriggers;Hydrauvision - Industrial automation and software;R;uses outrigger position or ground contact to check machine stability
+02-03 Front and rear stabilisers / outriggers;Technotron - Electrical and instrumentation engineering;R;selects and wires the outrigger position or ground contact sensors
+02-04 Outrigger cylinders, feet and locking devices;Fundex - Engineering;R;designs the cylinder mounts and defines how the feet and locks carry the load
+02-04 Outrigger cylinders, feet and locking devices;Fundex - Manufacturing and assembly;R;fits the outrigger cylinders, feet and locks
+02-04 Outrigger cylinders, feet and locking devices;Fundex - Commissioning and service;R;checks that the cylinders work and the outriggers hold and lock during commissioning
+02-04 Outrigger cylinders, feet and locking devices;Hydrauvision - Hydraulic systems;R;sets the cylinder connections, load-holding valves and safe state for the hydraulics
+02-05 Ballast / counterweight and retainers;Fundex - Engineering;R;sets the counterweight mass, position and how it is secured to keep the machine stable
+02-05 Ballast / counterweight and retainers;Fundex - Manufacturing and assembly;R;fits and secures the specified counterweight
+02-06 Sliding table and guide mechanism;Fundex - Engineering;R;sets the guides, travel limits and cylinder mounts, plus switch targets 
+02-06 Sliding table and guide mechanism;Fundex - Manufacturing and assembly;R;fits and aligns the table and guides
+02-06 Sliding table and guide mechanism;Hydrauvision - Industrial automation and software;R;uses the table end-position signals for the motion interlocks where fitted
+02-07 Sliding-table hydraulic cylinders;Fundex - Engineering;R;sets where the cylinders attach and how much force they need to move the table
+02-07 Sliding-table hydraulic cylinders;Fundex - Manufacturing and assembly;R;fits and aligns the cylinders between the frame and sliding table
+02-07 Sliding-table hydraulic cylinders;Hydrauvision - Hydraulic systems;R;specifies the hydraulic requirements and where the supply and return lines connect
+02-08 Guards, access panels and service supports;Fundex - Engineering;R;designs the guards, panels and supports so equipment is protected and can be reached for service
+02-08 Guards, access panels and service supports;Fundex - Manufacturing and assembly;R;fits the guards, panels and supports and checks they are secure and allow access
 03-01 Leader base / tilting piece and pivot joints;03-02 Leader sections and bolted joints;S;leader sections are bolted to the base and tilting piece
 03-01 Leader base / tilting piece and pivot joints;03-04 Leader alignment and positioning linkages;S;leader base and tilting piece are connected to the alignment linkages
 03-02 Leader sections and bolted joints;03-03 Leader raising / tilting cylinders;S;leader sections are connected to the raising and tilting cylinders
@@ -103,7 +149,6 @@ source;target;kind;motivation
 03-05 Leader guide rails / wear elements;Fundex - Manufacturing and assembly;R;
 03-06 Top jib / crown structure and sheaves;Fundex - Manufacturing and assembly;R;
 03-07 Leader transport supports and locking provisions;Fundex - Manufacturing and assembly;R;
-
 04-01 Rotary head / drill drive assembly;04-02 Rotary head hydraulic motors and gearing;L;rotary head is driven by the hydraulic motors
 04-01 Rotary head / drill drive assembly;04-03 Rack-and-pinion feed / pull-down drive;L;feeds the drill
 04-01 Rotary head / drill drive assembly;04-03 Rack-and-pinion feed / pull-down drive;S;bolted on the head
@@ -145,7 +190,6 @@ source;target;kind;motivation
 04-07 Drilling tools, casing and adapters;Hydrauvision - System engineering and integration;R;
 04-08 Grout / concrete connection and tooling interfaces;Hydrauvision - System engineering and integration;R;
 04-02 Rotary head hydraulic motors and gearing;Technotron - Automation and controls;R;
-
 05-01 Main / auxiliary winch assembly (as configured);05-03 Wire rope, hook and termination;L;pulls the rope
 05-03 Wire rope, hook and termination;05-04 Sheaves, rope guides and guards;L;rope tension to sheaves
 05-01 Main / auxiliary winch assembly (as configured);05-02 Winch hydraulic drive and brake;L; turns the winch drum
@@ -156,7 +200,6 @@ source;target;kind;motivation
 05-01 Main / auxiliary winch assembly (as configured);02-01 Main welded upper frame and mounting interfaces;L;transfers winch reaction forces to the upper frame
 05-05 Winch holding and overload protection interfaces;12-01 Emergency-stop devices and stop logic;I; winch overload switch is monitored by the emergency-stop logic
 05-05 Winch holding and overload protection interfaces;12-03 Load holding and safe hydraulic states;I; winch holding valves are monitored by the load-holding logic
-
 06-05 Pressure, return and case-drain filtration;06-04 Hydraulic reservoir, breathers and level indication;H; returns filtered oil directly to the reservoir
 06-02 Pump drive gearbox / mechanical coupling;06-01 Main hydraulic pump set;S; provides the mounting flange for the hydraulic pump
 06-03 Pilot / auxiliary hydraulic pump circuit;06-06 Main proportional valve manifolds;H; supplies pilot oil to operate the main manifold valves
@@ -183,7 +226,6 @@ source;target;kind;motivation
 06-05 Pressure, return and case-drain filtration;06-04 Hydraulic reservoir, breathers and level indication;H; returns filtered oil to the reservoir
 06-01 Main hydraulic pump set;06-04 Hydraulic reservoir, breathers and level indication;H; pumps oil from the reservoir to the system
 06-04 Hydraulic reservoir, breathers and level indication;06-09 Pipes, hoses, fittings and bulkhead interfaces;H; feeds oil to suction line
-
 07-01 Diesel engine and engine mounting;07-02 Fuel tank, supply and return circuit;S;Fuel pump and filter mounts to the engine
 07-01 Diesel engine and engine mounting;07-02 Fuel tank, supply and return circuit;H; supplies fuel
 07-01 Diesel engine and engine mounting;07-03 Engine air intake and filtration;S; mounts to engine
@@ -202,7 +244,6 @@ source;target;kind;motivation
 07-03 Engine air intake and filtration;07-06 Engine starter, alternator and engine ECU;I; air temp sensor in intake
 07-04 Exhaust / aftertreatment assembly;07-06 Engine starter, alternator and engine ECU;I; Lambda sensor in exhaust
 07-05 Engine cooling and ventilation;07-06 Engine starter, alternator and engine ECU;I; coolant temp signal, cooling fan controll
-
 08-01 400 Vac supply inlet and main isolation;08-02 AC protection / distribution and LCL filter;E; 400 V from inlet into distribution part 8 is still work in progress
 08-01 400 Vac supply inlet and main isolation;08-07 High-voltage cabling, connectors and EMC bonding;E; supply cables carry power from inlet
 08-02 AC protection / distribution and LCL filter;08-03 Active front end (AC/DC converter);E; filtered AC to front end
@@ -222,7 +263,6 @@ source;target;kind;motivation
 08-06 Main motor inverter / controller;08-07 High-voltage cabling, connectors and EMC bonding;E; cables carry power from inverter
 08-07 High-voltage cabling, connectors and EMC bonding;08-08 DC/DC converters for low-voltage supply;E; cables carry power to DC/DC
 08-07 High-voltage cabling, connectors and EMC bonding;08-09 Battery interface / battery pack and energy management;E; cables carry power to and from battery
-
 09-01 Hydraulic oil cooler and fan;09-02 Hydraulic cooling bypass / temperature control;H;Cooling bypass directs hydraulic oil through or around the oil cooler
 09-01 Hydraulic oil cooler and fan;09-02 Hydraulic cooling bypass / temperature control;T;Bypass regulates oil temperature by controlling flow through the cooler
 09-01 Hydraulic oil cooler and fan;09-08 Temperature sensors and thermal alarms;T;Oil temperature sensing at cooler or associated oil line 
@@ -233,7 +273,6 @@ source;target;kind;motivation
 09-04 Glycol coolant pump, reservoir and piping;09-08 Temperature sensors and thermal alarms;T;Glycol temperature sensing in coolant piping
 09-05 Electric motor / drive liquid cooling circuit;09-06 Glycol cooler and fan;T;Heat from the motor and drive coolant circuit is rejected through the glycol cooler
 09-05 Electric motor / drive liquid cooling circuit;09-08 Temperature sensors and thermal alarms;T;Motor or drive coolant temperature sensing
-
 10-01 24 V battery and distribution / protection;10-02 Control cabinet(s), junction boxes and enclosures;E;24 V distribution feeds low-voltage cabinet equipment
 10-01 24 V battery and distribution / protection;10-03 Machine wiring harnesses and connectors;E;24 V distribution supplies power through machine wiring harnesses
 10-01 24 V battery and distribution / protection;10-04 Lighting, warning beacons and audible signals;E;Low-voltage distribution powers lights, warning beacons and audible signals
@@ -246,7 +285,6 @@ source;target;kind;motivation
 10-03 Machine wiring harnesses and connectors;10-05 Grounding, bonding and EMC provisions;E;Harness grounding and shielding termination connect to bonding and EMC provisions
 10-03 Machine wiring harnesses and connectors;10-06 Power supply monitoring and diagnostics;E;Wiring provides power and electrical measurement connections to supply monitoring hardware 
 10-06 Power supply monitoring and diagnostics;10-03 Machine wiring harnesses and connectors;I;Supply monitoring diagnostic signals are carried by the wiring harness if hardwired
-
 10-05 Grounding, bonding and EMC provisions;01-01 Crawler chassis and cross-frame;E;The undercarriage is a chassis bonding point where a bonding connection is fitted
 09-01 Hydraulic oil cooler and fan;02-01 Main welded upper frame and mounting interfaces;S;The upper frame supports the hydraulic oil cooler and fan where the cooler assembly is frame-mounted
 02-01 Main welded upper frame and mounting interfaces;09-03 Engine coolant loop and radiator;S;The engine radiator assembly is supported by its machine mounting points, verify radiator mounting
@@ -428,7 +466,6 @@ source;target;kind;motivation
 10-06 Power supply monitoring and diagnostics;11-01 Main PLC / machine controller;I;Power supply monitoring conveys supply status and faults to the main controller
 10-06 Power supply monitoring and diagnostics;11-02 Remote I/O modules and CAN networks;I;Supply diagnostic status is communicated through remote I/O where connected
 10-06 Power supply monitoring and diagnostics;11-08 Diagnostics, alarms and event logging;I;power supply faults logged
-
 09-01 Hydraulic oil cooler and fan;Hydrauvision - Hydraulic systems;R;sizes and selects the hydraulic oil cooler and fan for the hydraulic heat load
 09-01 Hydraulic oil cooler and fan;Fundex - Engineering;R;defines the cooler mounting and airflow integration within the machine
 09-02 Hydraulic cooling bypass / temperature control;Hydrauvision - Hydraulic systems;R;designs the hydraulic cooling bypass and temperature control circuit
@@ -462,7 +499,6 @@ source;target;kind;motivation
 10-06 Power supply monitoring and diagnostics;Technotron - Electrical and instrumentation engineering;R;designs the low-voltage supply monitoring and measurement circuits
 10-06 Power supply monitoring and diagnostics;Hydrauvision - Industrial automation and software;R;implements power supply diagnostics and fault reporting
 10-06 Power supply monitoring and diagnostics;Fundex - Commissioning and service;R;uses supply diagnostics for commissioning and fault finding
-
 07-06 Engine starter, alternator and engine ECU;11-01 Main PLC / machine controller;I;engine data and fault codes over CAN
 08-06 Main motor inverter / controller;11-01 Main PLC / machine controller;I;inverter status and fault codes over CAN
 11-01 Main PLC / machine controller;11-02 Remote I/O modules and CAN networks;I;PLC sends commands to the I/O modules over CAN
@@ -503,7 +539,6 @@ source;target;kind;motivation
 11-08 Diagnostics, alarms and event logging;11-03 Operator HMI / display and controls;I;alarms shown on the HMI
 11-08 Diagnostics, alarms and event logging;11-09 Remote access / telemetry interface;I;diagnostic and event data sent to the remote access / telemetry interface
 11-09 Remote access / telemetry interface;11-01 Main PLC / machine controller;I;remote access to the machine controller
-
 05-02 Winch hydraulic drive and brake;12-01 Emergency-stop devices and stop logic;E;winch brake applies on a stop
 06-06 Main proportional valve manifolds;12-01 Emergency-stop devices and stop logic;E;removes the power from the valve coils
 07-06 Engine starter, alternator and engine ECU;12-01 Emergency-stop devices and stop logic;I;stop request to the engine ECU
@@ -564,14 +599,12 @@ source;target;kind;motivation
 12-07 Drive fault response / safe torque-off interface;Hydrauvision - Drive and power systems;R;integrates safe torque-off in the drive system
 12-08 Emergency recovery / manual lowering provisions;Hydrauvision - Hydraulic systems;R;designs the manual lowering provisions
 12-08 Emergency recovery / manual lowering provisions;Fundex - Engineering;R;defines the emergency recovery procedure
-
 Fundex - Engineering;Fundex - Manufacturing and assembly;I;Provides engineering drawings and assembly specifications
 Fundex - Engineering;Fundex - Commissioning and service;I;Provides functional requirements and testing specifications
 Fundex - Manufacturing and assembly;Fundex - Engineering;I;Reports manufacturing and assembly difficulties
 Fundex - Manufacturing and assembly;Fundex - Commissioning and service;I;Provides assembly status and machine configuration
 Fundex - Commissioning and service;Fundex - Engineering;I;Reports testing results and design problems
 Fundex - Commissioning and service;Fundex - Manufacturing and assembly;I;Reports assembly defects requiring correction
-
 Hydrauvision - Hydraulic systems;Hydrauvision - Mechanical and structural engineering;I;Provides hydraulic component dimensions and mounting requirements
 Hydrauvision - Hydraulic systems;Hydrauvision - Industrial automation and software;I;Provides hydraulic control requirements and operating parameters
 Hydrauvision - Hydraulic systems;Hydrauvision - Drive and power systems;I;Provides hydraulic power and torque requirements
@@ -592,7 +625,6 @@ Hydrauvision - Assembly and service;Hydrauvision - Mechanical and structural eng
 Hydrauvision - Assembly and service;Hydrauvision - System engineering and integration;I;Reports integration problems and testing results
 Hydrauvision - Assembly and service;Hydrauvision - Group shared services;I;Provides material and component requests
 Hydrauvision - Group shared services;Hydrauvision - Assembly and service;I;Provides material availability and delivery information
-
 Technotron - Electrical and instrumentation engineering;Technotron - Automation and controls;I; Provides wiring diagrams, sensor list, etc...
 Technotron - Electrical and instrumentation engineering;Technotron - Panels and commissioning;I; Provides wiring diagrams for the controll panels, function lists that need comissioning...
 Technotron - Automation and controls;Technotron - Panels and commissioning;I; Provides software for comissioning
