@@ -86,6 +86,23 @@ source;target;kind;motivation
 03-03 Leader raising / tilting cylinders;12-03 Load holding and safe hydraulic states;H;load holding valves maintain the leader position when the cylinders are not powered
 03-03 Leader raising / tilting cylinders;12-08 Emergency recovery / manual lowering provisions;S;manual lowering provisions are connected to the leader raising and tilting cylinders
 03-03 Leader raising / tilting cylinders;11-05 Position, speed, pressure and load sensors;I;leader raising and tilting cylinder pressure is measured for feedback where sensors are fitted
+03-01 Leader base / tilting piece and pivot joints;Hydrauvision - Mechanical and structural engineering;R;
+03-02 Leader sections and bolted joints;Hydrauvision - Mechanical and structural engineering;R;
+03-03 Leader raising / tilting cylinders;Hydrauvision - Mechanical and structural engineering;R;
+03-03 Leader raising / tilting cylinders;Hydrauvision - Drive and power systems;R;
+03-03 Leader raising / tilting cylinders;Technotron - Automation and controls;R;
+03-04 Leader alignment and positioning linkages;Hydrauvision - Mechanical and structural engineering;R;
+03-05 Leader guide rails / wear elements;Hydrauvision - Mechanical and structural engineering;R;
+03-06 Top jib / crown structure and sheaves;Hydrauvision - Mechanical and structural engineering;R;
+03-07 Leader transport supports and locking provisions;Hydrauvision - Mechanical and structural engineering;R;
+03-07 Leader transport supports and locking provisions;Hydrauvision - Drive and power systems;R;
+03-01 Leader base / tilting piece and pivot joints;Fundex - Manufacturing and assembly;R;
+03-02 Leader sections and bolted joints;Fundex - Manufacturing and assembly;R;
+03-03 Leader raising / tilting cylinders;Fundex - Manufacturing and assembly;R;
+03-04 Leader alignment and positioning linkages;Fundex - Manufacturing and assembly;R;
+03-05 Leader guide rails / wear elements;Fundex - Manufacturing and assembly;R;
+03-06 Top jib / crown structure and sheaves;Fundex - Manufacturing and assembly;R;
+03-07 Leader transport supports and locking provisions;Fundex - Manufacturing and assembly;R;
 
 04-01 Rotary head / drill drive assembly;04-02 Rotary head hydraulic motors and gearing;L;rotary head is driven by the hydraulic motors
 04-01 Rotary head / drill drive assembly;04-03 Rack-and-pinion feed / pull-down drive;L;feeds the drill
@@ -110,15 +127,35 @@ source;target;kind;motivation
 04-02 Rotary head hydraulic motors and gearing;11-05 Position, speed, pressure and load sensors;I;rotary head speed and torque pressure is measured for feedback where sensors are fitted
 04-02 Rotary head hydraulic motors and gearing;12-03 Load holding and safe hydraulic states;H;load holding valves maintain the rotary head position when the motors are not powered
 04-02 Rotary head hydraulic motors and gearing;12-08 Emergency recovery / manual lowering provisions;S;manual lowering provisions are connected to the rotary head motors
+04-01 Rotary head / drill drive assembly;Hydrauvision - Mechanical and structural engineering;R;
+04-01 Rotary head / drill drive assembly;Hydrauvision - Drive and power systems;R;
+04-01 Rotary head / drill drive assembly;Hydrauvision - System engineering and integration;R;
+04-02 Rotary head hydraulic motors and gearing;Hydrauvision - Mechanical and structural engineering;R;
+04-02 Rotary head hydraulic motors and gearing;Hydrauvision - Drive and power systems;R;
+04-02 Rotary head hydraulic motors and gearing;Hydrauvision - Hydraulic systems;R;
+04-03 Rack-and-pinion feed / pull-down drive;Hydrauvision - Mechanical and structural engineering;R;
+04-03 Rack-and-pinion feed / pull-down drive;Hydrauvision - Drive and power systems;R;
+04-03 Rack-and-pinion feed / pull-down drive;Hydrauvision - Hydraulic systems;R;
+04-04 Rotary head carriage and guide rollers;Hydrauvision - Mechanical and structural engineering;R;
+04-04 Rotary head carriage and guide rollers;Hydrauvision - System engineering and integration;R;
+04-05 Casing / tube clamping frame;Hydrauvision - Mechanical and structural engineering;R;
+04-06 Clamping jaws, sliders and cylinders;Hydrauvision - Mechanical and structural engineering;R;
+04-06 Clamping jaws, sliders and cylinders;Hydrauvision - Drive and power systems;R;
+04-07 Drilling tools, casing and adapters;Hydrauvision - Mechanical and structural engineering;R;
+04-07 Drilling tools, casing and adapters;Hydrauvision - System engineering and integration;R;
+04-08 Grout / concrete connection and tooling interfaces;Hydrauvision - System engineering and integration;R;
+04-02 Rotary head hydraulic motors and gearing;Technotron - Automation and controls;R;
 
 05-01 Main / auxiliary winch assembly (as configured);05-03 Wire rope, hook and termination;L;pulls the rope
 05-03 Wire rope, hook and termination;05-04 Sheaves, rope guides and guards;L;rope tension to sheaves
-05-02 Winch hydraulic drive and brake;05-01 Main / auxiliary winch assembly (as configured);L; turns the winch drum
-05-02 Winch hydraulic drive and brake;05-01 Main / auxiliary winch assembly (as configured);S; drive housing is mounted to the winch assembly
+05-01 Main / auxiliary winch assembly (as configured);05-02 Winch hydraulic drive and brake;L; turns the winch drum
+05-01 Main / auxiliary winch assembly (as configured);05-02 Winch hydraulic drive and brake;S; drive housing is mounted to the winch assembly
 05-02 Winch hydraulic drive and brake;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;returns hydraulic oil from the winch motor to the return line
 05-01 Main / auxiliary winch assembly (as configured);05-03 Wire rope, hook and termination;S; anchors the wire rope end to the winch drum
 05-01 Main / auxiliary winch assembly (as configured);05-04 Sheaves, rope guides and guards;S; winch frame supports the rope guide
 05-01 Main / auxiliary winch assembly (as configured);02-01 Main welded upper frame and mounting interfaces;L;transfers winch reaction forces to the upper frame
+05-05 Winch holding and overload protection interfaces;12-01 Emergency-stop devices and stop logic;I; winch overload switch is monitored by the emergency-stop logic
+05-05 Winch holding and overload protection interfaces;12-03 Load holding and safe hydraulic states;I; winch holding valves are monitored by the load-holding logic
 
 06-05 Pressure, return and case-drain filtration;06-04 Hydraulic reservoir, breathers and level indication;H; returns filtered oil directly to the reservoir
 06-02 Pump drive gearbox / mechanical coupling;06-01 Main hydraulic pump set;S; provides the mounting flange for the hydraulic pump
@@ -144,6 +181,8 @@ source;target;kind;motivation
 06-09 Pipes, hoses, fittings and bulkhead interfaces;06-05 Pressure, return and case-drain filtration;H; carries returning oil to the return filter
 06-05 Pressure, return and case-drain filtration;06-04 Hydraulic reservoir, breathers and level indication;H; returns filtered oil to the reservoir
 06-05 Pressure, return and case-drain filtration;06-04 Hydraulic reservoir, breathers and level indication;H; returns filtered oil to the reservoir
+06-01 Main hydraulic pump set;06-04 Hydraulic reservoir, breathers and level indication;H; pumps oil from the reservoir to the system
+06-04 Hydraulic reservoir, breathers and level indication;06-09 Pipes, hoses, fittings and bulkhead interfaces;H; feeds oil to suction line
 
 07-01 Diesel engine and engine mounting;07-02 Fuel tank, supply and return circuit;S;Fuel pump and filter mounts to the engine
 07-01 Diesel engine and engine mounting;07-02 Fuel tank, supply and return circuit;H; supplies fuel
