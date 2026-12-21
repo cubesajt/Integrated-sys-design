@@ -390,6 +390,39 @@ source;target;kind;motivation
 10-06 Power supply monitoring and diagnostics;11-02 Remote I/O modules and CAN networks;I;Supply diagnostic status is communicated through remote I/O where connected
 10-06 Power supply monitoring and diagnostics;11-08 Diagnostics, alarms and event logging;I;power supply faults logged
 
+09-01 Hydraulic oil cooler and fan;Hydrauvision - Hydraulic systems;R;sizes and selects the hydraulic oil cooler and fan for the hydraulic heat load
+09-01 Hydraulic oil cooler and fan;Fundex - Engineering;R;defines the cooler mounting and airflow integration within the machine
+09-02 Hydraulic cooling bypass / temperature control;Hydrauvision - Hydraulic systems;R;designs the hydraulic cooling bypass and temperature control circuit
+09-02 Hydraulic cooling bypass / temperature control;Hydrauvision - Industrial automation and software;R;implements electronic cooling bypass control where fitted
+09-03 Engine coolant loop and radiator;Fundex - Engineering;R;defines the diesel engine coolant and radiator integration in the machine
+09-03 Engine coolant loop and radiator;Fundex - Manufacturing and assembly;R;installs the engine radiator and coolant connections during machine assembly
+09-04 Glycol coolant pump, reservoir and piping;Hydrauvision - Drive and power systems;R;defines the glycol circulation requirements for the electric drive cooling system
+09-04 Glycol coolant pump, reservoir and piping;Hydrauvision - Assembly and service;R;assembles and connects the coolant pump reservoir and piping
+09-05 Electric motor / drive liquid cooling circuit;Hydrauvision - Drive and power systems;R;designs the liquid cooling interfaces for the electric motor and drives
+09-05 Electric motor / drive liquid cooling circuit;XYZ Dynamics - Electrification and mechatronics;R;specifies the thermal requirements of the electric drivetrain
+09-06 Glycol cooler and fan;Hydrauvision - Drive and power systems;R;selects the glycol cooler and fan to meet the electric drive heat rejection requirements
+09-06 Glycol cooler and fan;Fundex - Engineering;R;defines the cooler mounting and airflow integration within the machine
+09-07 Variable-speed drives for cooling and auxiliary pumps;Hydrauvision - Drive and power systems;R;selects and integrates the variable-speed drives for cooling and auxiliary pumps
+09-07 Variable-speed drives for cooling and auxiliary pumps;Technotron - Electrical and instrumentation engineering;R;engineers the drive power and control wiring
+09-07 Variable-speed drives for cooling and auxiliary pumps;Hydrauvision - Industrial automation and software;R;implements the cooling and auxiliary pump speed control
+09-08 Temperature sensors and thermal alarms;Technotron - Electrical and instrumentation engineering;R;selects and wires temperature instrumentation
+09-08 Temperature sensors and thermal alarms;Hydrauvision - Hydraulic systems;R;defines hydraulic oil temperature monitoring requirements
+09-08 Temperature sensors and thermal alarms;Hydrauvision - Industrial automation and software;R;implements temperature monitoring and thermal alarms
+10-01 24 V battery and distribution / protection;Technotron - Electrical and instrumentation engineering;R;designs the 24 V battery supply distribution and protection circuits
+10-01 24 V battery and distribution / protection;Technotron - Panels and commissioning;R;assembles and tests the low-voltage supply and protection equipment
+10-02 Control cabinet(s), junction boxes and enclosures;Technotron - Electrical and instrumentation engineering;R;designs the control cabinet and junction box electrical layout
+10-02 Control cabinet(s), junction boxes and enclosures;Technotron - Panels and commissioning;R;builds wires and tests the control cabinets and junction boxes
+10-02 Control cabinet(s), junction boxes and enclosures;Fundex - Manufacturing and assembly;R;installs the cabinets and enclosures on the machine
+10-03 Machine wiring harnesses and connectors;Technotron - Electrical and instrumentation engineering;R;designs the machine wiring harnesses and connector interfaces
+10-03 Machine wiring harnesses and connectors;Technotron - Panels and commissioning;R;installs and tests the machine electrical wiring
+10-03 Machine wiring harnesses and connectors;Fundex - Engineering;R;defines cable routing and mounting constraints within the machine
+10-04 Lighting, warning beacons and audible signals;Technotron - Electrical and instrumentation engineering;R;selects and engineers the electrical connections for lights beacons and horn
+10-04 Lighting, warning beacons and audible signals;Fundex - Engineering;R;defines the location and required functions of lighting and warning devices
+10-05 Grounding, bonding and EMC provisions;Technotron - Electrical and instrumentation engineering;R;designs protective grounding bonding and EMC provisions for the electrical installation
+10-05 Grounding, bonding and EMC provisions;Hydrauvision - Drive and power systems;R;defines grounding and EMC interfaces for the electric drive installation
+10-06 Power supply monitoring and diagnostics;Technotron - Electrical and instrumentation engineering;R;designs the low-voltage supply monitoring and measurement circuits
+10-06 Power supply monitoring and diagnostics;Hydrauvision - Industrial automation and software;R;implements power supply diagnostics and fault reporting
+10-06 Power supply monitoring and diagnostics;Fundex - Commissioning and service;R;uses supply diagnostics for commissioning and fault finding
 
 07-06 Engine starter, alternator and engine ECU;11-01 Main PLC / machine controller;I;engine data and fault codes over CAN
 08-06 Main motor inverter / controller;11-01 Main PLC / machine controller;I;inverter status and fault codes over CAN
