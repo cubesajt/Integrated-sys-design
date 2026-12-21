@@ -190,19 +190,40 @@ source;target;kind;motivation
 04-07 Drilling tools, casing and adapters;Hydrauvision - System engineering and integration;R;
 04-08 Grout / concrete connection and tooling interfaces;Hydrauvision - System engineering and integration;R;
 04-02 Rotary head hydraulic motors and gearing;Technotron - Automation and controls;R;
+
 05-01 Main / auxiliary winch assembly (as configured);05-03 Wire rope, hook and termination;L;pulls the rope
 05-03 Wire rope, hook and termination;05-04 Sheaves, rope guides and guards;L;rope tension to sheaves
 05-01 Main / auxiliary winch assembly (as configured);05-02 Winch hydraulic drive and brake;L; turns the winch drum
 05-01 Main / auxiliary winch assembly (as configured);05-02 Winch hydraulic drive and brake;S; drive housing is mounted to the winch assembly
 05-02 Winch hydraulic drive and brake;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;returns hydraulic oil from the winch motor to the return line
 05-01 Main / auxiliary winch assembly (as configured);05-03 Wire rope, hook and termination;S; anchors the wire rope end to the winch drum
-05-01 Main / auxiliary winch assembly (as configured);05-04 Sheaves, rope guides and guards;S; winch frame supports the rope guide
 05-01 Main / auxiliary winch assembly (as configured);02-01 Main welded upper frame and mounting interfaces;L;transfers winch reaction forces to the upper frame
-05-05 Winch holding and overload protection interfaces;12-01 Emergency-stop devices and stop logic;I; winch overload switch is monitored by the emergency-stop logic
-05-05 Winch holding and overload protection interfaces;12-03 Load holding and safe hydraulic states;I; winch holding valves are monitored by the load-holding logic
-06-05 Pressure, return and case-drain filtration;06-04 Hydraulic reservoir, breathers and level indication;H; returns filtered oil directly to the reservoir
+05-01 Main / auxiliary winch assembly (as configured);05-05 Winch holding and overload protection interfaces;L;winch drum loading determines the required holding capacity
+05-02 Winch hydraulic drive and brake;05-05 Winch holding and overload protection interfaces;I;overload protection prevents further lifting when the permitted load is exceeded
+05-02 Winch hydraulic drive and brake;06-01 Main hydraulic pump set;H;main hydraulic pump supplies the flow and pressure required by the winch motor
+05-02 Winch hydraulic drive and brake;06-06 Main proportional valve manifolds;H;proportional valves regulate winch speed and direction
+05-02 Winch hydraulic drive and brake;06-08 Load-holding, relief and check valves;H;load holding valves prevent uncontrolled lowering of the suspended load
+05-02 Winch hydraulic drive and brake;11-06 Proportional valve control and motion logic;I;motion logic coordinates winch operation and brake release
+05-03 Wire rope, hook and termination;03-06 Top jib / crown structure and sheaves;L;rope tension applies reaction forces to the crown sheaves
+05-03 Wire rope, hook and termination;05-05 Winch holding and overload protection interfaces;L;allowable rope tension determines the overload protection limit
+05-04 Sheaves, rope guides and guards;03-06 Top jib / crown structure and sheaves;L;sheave supports transfer rope reaction forces to the crown structure
+05-04 Sheaves, rope guides and guards;05-03 Wire rope, hook and termination;S;sheave grooves and rope guides constrain the rope path
+05-05 Winch holding and overload protection interfaces;06-08 Load-holding, relief and check valves;H;hydraulic protection valves maintain the suspended load and limit excessive pressure
+05-05 Winch holding and overload protection interfaces;11-06 Proportional valve control and motion logic;I;overload protection restricts unsafe winch motion commands
+05-05 Winch holding and overload protection interfaces;11-08 Diagnostics, alarms and event logging;I;winch overload conditions generate operator warnings
+05-01 Main / auxiliary winch assembly (as configured);Fundex - Engineering;R;defines winch capacity and mounting requirements
+05-01 Main / auxiliary winch assembly (as configured);Fundex - Manufacturing and assembly;R;installs the winch assembly
+05-02 Winch hydraulic drive and brake;Hydrauvision - Hydraulic systems;R;designs the hydraulic drive and brake circuit
+05-02 Winch hydraulic drive and brake;Hydrauvision - Industrial automation and software;R;controls winch movement and braking
+05-03 Wire rope, hook and termination;Fundex - Engineering;R;specifies rope and hook capacity
+05-03 Wire rope, hook and termination;Fundex - Manufacturing and assembly;R;installs the wire rope and hook
+05-04 Sheaves, rope guides and guards;Fundex - Engineering;R;design of sheave and rope guiding
+05-04 Sheaves, rope guides and guards;Fundex - Manufacturing and assembly;R;installs sheaves, guides and guards
+05-05 Winch holding and overload protection interfaces;Hydrauvision - Hydraulic systems;R;designs the load holding circuit
+05-05 Winch holding and overload protection interfaces;Hydrauvision - Industrial automation and software;R;implements overload protection logic
+05-05 Winch holding and overload protection interfaces;Fundex - Commissioning and service;R;tests winch safety functions
+
 06-02 Pump drive gearbox / mechanical coupling;06-01 Main hydraulic pump set;S; provides the mounting flange for the hydraulic pump
-06-03 Pilot / auxiliary hydraulic pump circuit;06-06 Main proportional valve manifolds;H; supplies pilot oil to operate the main manifold valves
 06-02 Pump drive gearbox / mechanical coupling;06-01 Main hydraulic pump set;L;drives the hydraulic pump
 06-04 Hydraulic reservoir, breathers and level indication;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;feeds oil to suction line
 06-04 Hydraulic reservoir, breathers and level indication;02-01 Main welded upper frame and mounting interfaces;L;transfers the weight of the reservoir and hydraulic oil to the upper frame
@@ -223,9 +244,67 @@ source;target;kind;motivation
 06-09 Pipes, hoses, fittings and bulkhead interfaces;06-06 Main proportional valve manifolds;S; inlet fitting is mechanically fastened to the manifold port
 06-09 Pipes, hoses, fittings and bulkhead interfaces;06-05 Pressure, return and case-drain filtration;H; carries returning oil to the return filter
 06-05 Pressure, return and case-drain filtration;06-04 Hydraulic reservoir, breathers and level indication;H; returns filtered oil to the reservoir
-06-05 Pressure, return and case-drain filtration;06-04 Hydraulic reservoir, breathers and level indication;H; returns filtered oil to the reservoir
-06-01 Main hydraulic pump set;06-04 Hydraulic reservoir, breathers and level indication;H; pumps oil from the reservoir to the system
-06-04 Hydraulic reservoir, breathers and level indication;06-09 Pipes, hoses, fittings and bulkhead interfaces;H; feeds oil to suction line
+06-01 Main hydraulic pump set;06-05 Pressure, return and case-drain filtration;H;filtration removes contamination from hydraulic pump discharge and drain oil
+06-01 Main hydraulic pump set;06-06 Main proportional valve manifolds;H;supplies pressurised hydraulic oil to the main valve manifolds
+06-01 Main hydraulic pump set;06-08 Load-holding, relief and check valves;H;pressure relief valves protect the hydraulic circuit against excessive pump pressure
+06-01 Main hydraulic pump set;09-01 Hydraulic oil cooler and fan;T;pump inefficiency generates heat that must be removed from the hydraulic oil
+06-02 Pump drive gearbox / mechanical coupling;07-01 Diesel engine and engine mounting;L;diesel engine supplies mechanical torque to the pump gearbox on the CD20D
+06-02 Pump drive gearbox / mechanical coupling;07-01 Diesel engine and engine mounting;S;gearbox mounting interface maintains alignment with the diesel engine
+06-02 Pump drive gearbox / mechanical coupling;08-05 PM electric motor and mounting;L;electric motor supplies mechanical torque to the pump coupling on the CD20E
+06-02 Pump drive gearbox / mechanical coupling;08-05 PM electric motor and mounting;S;mechanical coupling connects the electric motor shaft to the pump drive
+06-03 Pilot / auxiliary hydraulic pump circuit;06-04 Hydraulic reservoir, breathers and level indication;H;draws hydraulic oil from the reservoir
+06-03 Pilot / auxiliary hydraulic pump circuit;06-05 Pressure, return and case-drain filtration;H;filtration protects hydraulic pilot components against contamination
+06-03 Pilot / auxiliary hydraulic pump circuit;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;hydraulic lines distribute pilot oil to the hydraulic control circuit
+06-05 Pressure, return and case-drain filtration;06-06 Main proportional valve manifolds;H;pressure filtration protects proportional valves against hydraulic contamination
+06-05 Pressure, return and case-drain filtration;06-07 Auxiliary / function-selection manifolds;H;filtered hydraulic oil protects auxiliary valve passages against contamination
+06-06 Main proportional valve manifolds;01-06 Hydraulic rotary swivel / centre joint;H;controls hydraulic flow to the travel circuit through the rotary swivel
+06-06 Main proportional valve manifolds;03-03 Leader raising / tilting cylinders;H;regulates hydraulic flow for leader raising and tilting
+06-06 Main proportional valve manifolds;04-02 Rotary head hydraulic motors and gearing;H;regulates hydraulic flow and direction for rotary head operation
+06-06 Main proportional valve manifolds;06-08 Load-holding, relief and check valves;H;valve work ports connect to hydraulic pressure protection and load holding circuits
+06-06 Main proportional valve manifolds;09-01 Hydraulic oil cooler and fan;T;pressure losses across proportional valves generate heat in the hydraulic oil
+06-06 Main proportional valve manifolds;12-03 Load holding and safe hydraulic states;H;neutral valve positions restrict hydraulic movement during a safe stop
+06-07 Auxiliary / function-selection manifolds;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;hydraulic lines distribute oil between auxiliary manifolds and connected functions
+06-08 Load-holding, relief and check valves;03-03 Leader raising / tilting cylinders;H;load-holding valves prevent uncontrolled lowering of the leader
+06-08 Load-holding, relief and check valves;06-04 Hydraulic reservoir, breathers and level indication;H;relief valves discharge excess hydraulic oil to the reservoir through the return circuit
+06-08 Load-holding, relief and check valves;06-09 Pipes, hoses, fittings and bulkhead interfaces;H;hydraulic lines connect protection valves to actuators and return circuits
+06-09 Pipes, hoses, fittings and bulkhead interfaces;03-02 Leader sections and bolted joints;S;leader provides mounting points for hydraulic hose guides and clamps
+06-09 Pipes, hoses, fittings and bulkhead interfaces;05-02 Winch hydraulic drive and brake;S;hydraulic fittings are mechanically fastened to the winch motor ports
+06-09 Pipes, hoses, fittings and bulkhead interfaces;06-01 Main hydraulic pump set;S;hydraulic fittings connect mechanically to pump suction and discharge ports
+06-09 Pipes, hoses, fittings and bulkhead interfaces;06-04 Hydraulic reservoir, breathers and level indication;S;hydraulic fittings connect mechanically to reservoir ports
+06-09 Pipes, hoses, fittings and bulkhead interfaces;06-05 Pressure, return and case-drain filtration;S;hydraulic fittings connect to the filter housing ports
+06-09 Pipes, hoses, fittings and bulkhead interfaces;06-07 Auxiliary / function-selection manifolds;S;hydraulic fittings are mechanically fastened to auxiliary manifold ports
+06-09 Pipes, hoses, fittings and bulkhead interfaces;06-10 Hydraulic pressure / temperature monitoring;H;hydraulic lines provide pressure measurement connections
+06-10 Hydraulic pressure / temperature monitoring;09-08 Temperature sensors and thermal alarms;I;hydraulic oil temperature measurements provide input to thermal alarms
+06-10 Hydraulic pressure / temperature monitoring;11-02 Remote I/O modules and CAN networks;I;hydraulic pressure and temperature measurements are transmitted through remote I/O
+06-10 Hydraulic pressure / temperature monitoring;11-08 Diagnostics, alarms and event logging;I;abnormal hydraulic pressure and temperature generate diagnostic alarms
+06-01 Main hydraulic pump set;Hydrauvision - Hydraulic systems;R;selects pumps and determines pressure and flow requirements
+06-01 Main hydraulic pump set;Hydrauvision - Drive and power systems;R;matches pump requirements to the prime mover
+06-01 Main hydraulic pump set;Hydrauvision - Industrial automation and software;R;develops pump control logic
+06-02 Pump drive gearbox / mechanical coupling;Hydrauvision - Drive and power systems;R;determines torque and coupling requirements
+06-02 Pump drive gearbox / mechanical coupling;Hydrauvision - Mechanical and structural engineering;R;designs mounting and alignment interfaces
+06-03 Pilot / auxiliary hydraulic pump circuit;Hydrauvision - Hydraulic systems;R;designs the pilot and auxiliary circuits
+06-03 Pilot / auxiliary hydraulic pump circuit;Hydrauvision - Assembly and service;R;installs and tests the circuits
+06-04 Hydraulic reservoir, breathers and level indication;Hydrauvision - Hydraulic systems;R;determines reservoir capacity and connections
+06-04 Hydraulic reservoir, breathers and level indication;Fundex - Engineering;R;determines reservoir location
+06-04 Hydraulic reservoir, breathers and level indication;Fundex - Manufacturing and assembly;R;installs the reservoir
+06-05 Pressure, return and case-drain filtration;Hydrauvision - Hydraulic systems;R;selects filters and filtration requirements
+06-05 Pressure, return and case-drain filtration;Hydrauvision - Assembly and service;R;installs and maintains filters
+06-06 Main proportional valve manifolds;Hydrauvision - Hydraulic systems;R;designs the main valve manifolds
+06-06 Main proportional valve manifolds;Hydrauvision - Industrial automation and software;R;develops proportional valve control logic
+06-06 Main proportional valve manifolds;Technotron - Electrical and instrumentation engineering;R;specifies valve electrical connections
+06-07 Auxiliary / function-selection manifolds;Hydrauvision - Hydraulic systems;R;designs auxiliary valve circuits
+06-07 Auxiliary / function-selection manifolds;Hydrauvision - Industrial automation and software;R;develops function selection logic
+06-08 Load-holding, relief and check valves;Hydrauvision - Hydraulic systems;R;selects valves and determines pressure settings
+06-08 Load-holding, relief and check valves;Fundex - Commissioning and service;R;tests hydraulic safety functions
+06-09 Pipes, hoses, fittings and bulkhead interfaces;Hydrauvision - Hydraulic systems;R;determines pipe dimensions and pressure ratings
+06-09 Pipes, hoses, fittings and bulkhead interfaces;Hydrauvision - Mechanical and structural engineering;R;designs pipe supports and routing
+06-09 Pipes, hoses, fittings and bulkhead interfaces;Hydrauvision - Assembly and service;R;fabricates and installs hydraulic piping
+06-09 Pipes, hoses, fittings and bulkhead interfaces;Fundex - Engineering;R;provides machine layout and routing constraints
+06-09 Pipes, hoses, fittings and bulkhead interfaces;Fundex - Manufacturing and assembly;R;integrates piping during machine assembly
+06-10 Hydraulic pressure / temperature monitoring;Hydrauvision - Hydraulic systems;R;defines measurement locations and ranges
+06-10 Hydraulic pressure / temperature monitoring;Hydrauvision - Industrial automation and software;R;processes measurements and alarm signals
+06-10 Hydraulic pressure / temperature monitoring;Technotron - Electrical and instrumentation engineering;R;specifies sensors and electrical connections
+
 07-01 Diesel engine and engine mounting;07-02 Fuel tank, supply and return circuit;S;Fuel pump and filter mounts to the engine
 07-01 Diesel engine and engine mounting;07-02 Fuel tank, supply and return circuit;H; supplies fuel
 07-01 Diesel engine and engine mounting;07-03 Engine air intake and filtration;S; mounts to engine
