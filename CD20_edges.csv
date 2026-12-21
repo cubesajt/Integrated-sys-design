@@ -164,7 +164,7 @@ source;target;kind;motivation
 07-04 Exhaust / aftertreatment assembly;07-06 Engine starter, alternator and engine ECU;I; Lambda sensor in exhaust
 07-05 Engine cooling and ventilation;07-06 Engine starter, alternator and engine ECU;I; coolant temp signal, cooling fan controll
 
-08-01 400 Vac supply inlet and main isolation;08-02 AC protection / distribution and LCL filter;E; 400 V from inlet into distribution part 8 is still work in progress
+08-01 400 Vac supply inlet and main isolation;08-02 AC protection / distribution and LCL filter;E; 400 V from inlet into distribution part
 08-01 400 Vac supply inlet and main isolation;08-07 High-voltage cabling, connectors and EMC bonding;E; supply cables carry power from inlet
 08-02 AC protection / distribution and LCL filter;08-03 Active front end (AC/DC converter);E; filtered AC to front end
 08-02 AC protection / distribution and LCL filter;08-07 High-voltage cabling, connectors and EMC bonding;E; cables carry power from distribution
@@ -183,6 +183,73 @@ source;target;kind;motivation
 08-06 Main motor inverter / controller;08-07 High-voltage cabling, connectors and EMC bonding;E; cables carry power from inverter
 08-07 High-voltage cabling, connectors and EMC bonding;08-08 DC/DC converters for low-voltage supply;E; cables carry power to DC/DC
 08-07 High-voltage cabling, connectors and EMC bonding;08-09 Battery interface / battery pack and energy management;E; cables carry power to and from battery
+
+07-01 Diesel engine and engine mounting;02-01 Main welded upper frame and mounting interfaces;L; engine weight
+07-01 Diesel engine and engine mounting;06-02 Pump drive gearbox / mechanical coupling;S; pump gearbox bolted to the engine flywheel housing
+07-01 Diesel engine and engine mounting;06-02 Pump drive gearbox / mechanical coupling;L; engine drives the hydraulic pumps through the gearbox
+07-02 Fuel tank, supply and return circuit;02-01 Main welded upper frame and mounting interfaces;S; Fuel tank mounting
+08-05 PM electric motor and mounting;02-01 Main welded upper frame and mounting interfaces;L; motor weight
+08-05 PM electric motor and mounting;06-02 Pump drive gearbox / mechanical coupling;S; pump gearbox bolted to the motor
+08-05 PM electric motor and mounting;06-02 Pump drive gearbox / mechanical coupling;L; motor drives the hydraulic pumps through the gearbox
+08-09 Battery interface / battery pack and energy management;02-01 Main welded upper frame and mounting interfaces;L; battery weight load on the frame
+08-09 Battery interface / battery pack and energy management;02-01 Main welded upper frame and mounting interfaces;S; battery mounting
+09-03 Engine coolant loop and radiator;07-01 Diesel engine and engine mounting;H; coolant flows between engine and radiator
+09-03 Engine coolant loop and radiator;07-01 Diesel engine and engine mounting;T; engine heat taken away by the coolant
+09-03 Engine coolant loop and radiator;07-05 Engine cooling and ventilation;H; coolant flows between engine and radiator
+09-05 Electric motor / drive liquid cooling circuit;08-03 Active front end (AC/DC converter);T; front end cooled by the drive cooling circuit
+09-05 Electric motor / drive liquid cooling circuit;08-05 PM electric motor and mounting;T; motor cooled by the drive cooling circuit
+09-05 Electric motor / drive liquid cooling circuit;08-06 Main motor inverter / controller;T; inverter cooled by the drive cooling circuit
+10-01 24 V battery and distribution / protection;07-06 Engine starter, alternator and engine ECU;E; alternator charges the battery, battery powers the starter
+10-01 24 V battery and distribution / protection;08-06 Main motor inverter / controller;E; inverter control board powered from 24 V
+10-01 24 V battery and distribution / protection;08-08 DC/DC converters for low-voltage supply;E; DC/DC charges the 24 V battery and feeds the distribution
+10-01 24 V battery and distribution / protection;08-09 Battery interface / battery pack and energy management;E; battery management powered from 24 V
+10-03 Machine wiring harnesses and connectors;07-06 Engine starter, alternator and engine ECU;I; engine harness connects to the machine wiring
+10-05 Grounding, bonding and EMC provisions;07-01 Diesel engine and engine mounting;E; ground strap from engine block to machine ground
+10-05 Grounding, bonding and EMC provisions;08-01 400 Vac supply inlet and main isolation;E; protective earth from the supply to the machine ground
+10-05 Grounding, bonding and EMC provisions;08-07 High-voltage cabling, connectors and EMC bonding;E; HV cable shields bonded to machine ground
+11-02 Remote I/O modules and CAN networks;07-06 Engine starter, alternator and engine ECU;I; engine data on the CAN bus
+
+07-01 Diesel engine and engine mounting;Hydrauvision - Drive and power systems;R; selects the engine
+07-01 Diesel engine and engine mounting;Fundex - Engineering;R; integrates the engine into the machine
+07-01 Diesel engine and engine mounting;Fundex - Manufacturing and assembly;R; installs the engine in the machine
+07-01 Diesel engine and engine mounting;Fundex - Commissioning and service;R; starts up and services the engine
+07-02 Fuel tank, supply and return circuit;Fundex - Engineering;R; specifies the fuel tank and fuel lines
+07-02 Fuel tank, supply and return circuit;Fundex - Manufacturing and assembly;R; installs the fuel tank and lines
+07-03 Engine air intake and filtration;Fundex - Engineering;R; selects the air filter and routes the intake
+07-03 Engine air intake and filtration;Fundex - Manufacturing and assembly;R; installs the air intake and filter
+07-04 Exhaust / aftertreatment assembly;Hydrauvision - Drive and power systems;R;selects the exhaust
+07-04 Exhaust / aftertreatment assembly;Fundex - Engineering;R;routs the exhaust in the machine
+07-04 Exhaust / aftertreatment assembly;Fundex - Manufacturing and assembly;R;installs the exhaust
+07-05 Engine cooling and ventilation;Fundex - Engineering;R;selects and lays out the engine cooling parts
+07-05 Engine cooling and ventilation;Fundex - Manufacturing and assembly;R;installs the engine cooling
+07-06 Engine starter, alternator and engine ECU;Hydrauvision - Drive and power systems;R;selects the starter and alternator
+07-06 Engine starter, alternator and engine ECU;Hydrauvision - Industrial automation and software;R;programs the CAN link between ECU and the machine computer
+07-06 Engine starter, alternator and engine ECU;Technotron - Electrical and instrumentation engineering;R;wires the ECU into the machine computer
+
+08-01 400 Vac supply inlet and main isolation;Technotron - Electrical and instrumentation engineering;R;specifies the supply inlet and main isolation
+08-01 400 Vac supply inlet and main isolation;Technotron - Panels and commissioning;R;builds and tests the supply inlet
+08-02 AC protection / distribution and LCL filter;Technotron - Electrical and instrumentation engineering;R;designs the AC protection and distribution
+08-02 AC protection / distribution and LCL filter;Technotron - Panels and commissioning;R;builds the AC distribution panel
+08-03 Active front end (AC/DC converter);Technotron - Electrical and instrumentation engineering;R;selects the active front end
+08-03 Active front end (AC/DC converter);XYZ Dynamics - Electrification and mechatronics;R;matches the front end to the battery and energy management
+08-03 Active front end (AC/DC converter);Technotron - Panels and commissioning;R;builds the front end into the cabinet
+08-04 DC link, precharge and contactors;XYZ Dynamics - Electrification and mechatronics;R;designs the DC link and precharge
+08-04 DC link, precharge and contactors;Technotron - Panels and commissioning;R;builds the DC link into the cabinet
+08-05 PM electric motor and mounting;XYZ Dynamics - Electrification and mechatronics;R;selects the electric motor
+08-05 PM electric motor and mounting;Hydrauvision - Hydraulic systems;R;sets the pump power and speed the motor must deliver
+08-05 PM electric motor and mounting;Fundex - Engineering;R;integrates the motor into the machine
+08-05 PM electric motor and mounting;Fundex - Manufacturing and assembly;R;installs the motor in the machine
+08-05 PM electric motor and mounting;Fundex - Commissioning and service;R;tests the electric drive in the finished machine
+08-06 Main motor inverter / controller;Technotron - Electrical and instrumentation engineering;R;selects the inverter
+08-06 Main motor inverter / controller;Technotron - Automation and controls;R;sets up the inverter parameters and CAN link
+08-06 Main motor inverter / controller;XYZ Dynamics - Electrification and mechatronics;R;specifies the electric drivetrain control
+08-06 Main motor inverter / controller;Technotron - Panels and commissioning;R;builds and commissions the inverter
+08-07 High-voltage cabling, connectors and EMC bonding;Technotron - Electrical and instrumentation engineering;R;specifies the HV cabling and bonding
+08-07 High-voltage cabling, connectors and EMC bonding;Technotron - Panels and commissioning;R;installs the HV cabling on the machine
+08-08 DC/DC converters for low-voltage supply;Technotron - Electrical and instrumentation engineering;R;selects the DC/DC converter for the 24 V supply
+08-08 DC/DC converters for low-voltage supply;Technotron - Panels and commissioning;R;builds the DC/DC converter into the cabinet
+08-09 Battery interface / battery pack and energy management;XYZ Dynamics - Electrification and mechatronics;R;specifies the battery pack and designs the energy management
+08-09 Battery interface / battery pack and energy management;Fundex - Engineering;R;integrates the battery into the machine
 
 09-01 Hydraulic oil cooler and fan;09-02 Hydraulic cooling bypass / temperature control;H;Cooling bypass directs hydraulic oil through or around the oil cooler
 09-01 Hydraulic oil cooler and fan;09-02 Hydraulic cooling bypass / temperature control;T;Bypass regulates oil temperature by controlling flow through the cooler
